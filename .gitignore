@@ -1,0 +1,9 @@
+*.jou
+*.str
+*.dcp
+*.pb
+*.joblib
+*.mp4
+__pycache__/
+*.pyc
+.Xil/
