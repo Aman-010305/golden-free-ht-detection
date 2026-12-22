@@ -1,0 +1,14 @@
+﻿Simulation run 2026-12-02 00:26 (Vivado xsim, behavioural)
+name | result | checks | errors | tool warnings
+tb_sync_fifo | PASS | 228 | 0 | 0
+tb_axi4_lite_slave | PASS | 67 | 0 | 1
+tb_sync_fifo_full | PASS | 12183 | 0 | 0
+tb_axi4_lite_slave_full | PASS | 8536 | 0 | 1
+axi_demo_trojan_built_in | PASS | 67 | 0 | 1
+axi_full_trojan_built_in | PASS | 8536 | 0 | 1
+tb_trojan | PASS | 16 | 0 | 0
+tb_trojan_full | PASS | 114 | 0 | 0
+tb_trojan_noforce | PASS | 108 | 0 | 0
+tb_trojan_off | PASS | 19 | 0 | 0
+tb_ro_monitor | PASS | 58 | 0 | 0
+tb_system | PASS | 16 | 0 | 0

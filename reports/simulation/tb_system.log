@@ -1,0 +1,80 @@
+﻿INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/sync_fifo.v" into library work
+INFO: [VRFC 10-311] analyzing module sync_fifo
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/register_bank.v" into library work
+INFO: [VRFC 10-311] analyzing module register_bank
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_ctrl.v" into library work
+INFO: [VRFC 10-311] analyzing module trojan_ctrl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_toggle_bank.v" into library work
+INFO: [VRFC 10-311] analyzing module trojan_toggle_bank
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_bram_hammer.v" into library work
+INFO: [VRFC 10-311] analyzing module trojan_bram_hammer
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/axi4_lite_slave.v" into library work
+INFO: [VRFC 10-311] analyzing module axi4_lite_slave
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_cell.v" into library work
+INFO: [VRFC 10-311] analyzing module ro_cell
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_sensor.v" into library work
+INFO: [VRFC 10-311] analyzing module ro_sensor
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_scan_ctrl.v" into library work
+INFO: [VRFC 10-311] analyzing module ro_scan_ctrl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/monitor_axi_slave.v" into library work
+INFO: [VRFC 10-311] analyzing module monitor_axi_slave
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/tb/tb_system.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_system
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/Xilinx_Vivado/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe tb_system -s s -debug typical 
+Multi-threading is on. Using 14 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.sync_fifo_default
+Compiling module work.trojan_ctrl
+Compiling module work.trojan_toggle_bank(GROUP_FF=16)
+Compiling module work.trojan_bram_hammer(NUM_BRAM=4)
+Compiling module work.register_bank(ADDR_WIDTH=12)
+Compiling module work.axi4_lite_slave(ADDR_WIDTH=12,TR...
+Compiling module work.ro_cell(SIM_HALF_PS=1500)
+Compiling module work.ro_sensor(SIM_HALF_PS=1500)
+Compiling module work.ro_cell(SIM_HALF_PS=1580)
+Compiling module work.ro_sensor(SIM_HALF_PS=1580)
+Compiling module work.ro_cell(SIM_HALF_PS=1660)
+Compiling module work.ro_sensor(SIM_HALF_PS=1660)
+Compiling module work.ro_cell(SIM_HALF_PS=1740)
+Compiling module work.ro_sensor(SIM_HALF_PS=1740)
+Compiling module work.ro_cell(SIM_HALF_PS=1820)
+Compiling module work.ro_sensor(SIM_HALF_PS=1820)
+Compiling module work.ro_cell(SIM_HALF_PS=1900)
+Compiling module work.ro_sensor(SIM_HALF_PS=1900)
+Compiling module work.ro_cell(SIM_HALF_PS=1980)
+Compiling module work.ro_sensor(SIM_HALF_PS=1980)
+Compiling module work.ro_cell(SIM_HALF_PS=2060)
+Compiling module work.ro_sensor(SIM_HALF_PS=2060)
+Compiling module work.ro_scan_ctrl_default
+Compiling module work.monitor_axi_slave
+Compiling module work.tb_system
+Built simulation snapshot s
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed Dec  9 10:38:01 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/s/xsim_script.tcl
+# xsim {s} -wdb {tb_system.wdb} -autoloadwcfg -tclbatch {run.tcl}
+Time resolution is 1 ps
+source run.tcl
+## log_wave -r /tb_system
+## run all
+---- System test: controller + monitor ----
+Checks: 16   Errors: 0
+RESULT: ALL TESTS PASSED
+$finish called at time : 336930 ns : File "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/tb/tb_system.v" Line 120
+## exit
+INFO: [Common 17-206] Exiting xsim at Wed Dec  9 10:38:03 2026...

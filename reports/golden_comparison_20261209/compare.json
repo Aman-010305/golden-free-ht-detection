@@ -1,0 +1,40 @@
+{
+ "note": "Real recorded board data, software-only comparison (no Trojan-free bitstream was run on the board; a golden chip is emulated by Trojan-free data). T3 detection of the golden-free detector relies on the sensors only.",
+ "rows": [
+  {
+   "name": "This project: calibrated GMM (golden-free)",
+   "golden": "no",
+   "fa": "0.000",
+   "t1": "0.995",
+   "t2": "0.720",
+   "t3": "1.000",
+   "t4": "1.000"
+  },
+  {
+   "name": "Golden-reference, golden measured in the same session (best case)",
+   "golden": "yes, same moment",
+   "fa": "0.000",
+   "t1": "0.995",
+   "t2": "0.820",
+   "t3": "1.000",
+   "t4": "1.000"
+  },
+  {
+   "name": "Golden-reference, golden from 2026-12-07 (two days earlier)",
+   "golden": "yes, older reference",
+   "fa": "0.990",
+   "t1": "1.000",
+   "t2": "1.000",
+   "t3": "1.000",
+   "t4": "1.000"
+  }
+ ],
+ "verdict": "Computed on the recorded pilot (counts of samples per condition: T1 400, T2 400, T3 400, T4 400, normal 200). Cells are alarm rates (3-of-5 or FIFO check): the normal column is the false-alarm rate (lower is better), T1-T4 the detection rate (higher is better). Reading: with a same-session golden the classic method is similar (T2 slightly better, 0.82 against 0.72; both 0.000 false alarms) but needs a Trojan-free reference chip; with a golden from another day it false-alarms on almost every normal sample, because the sensors drift between sessions, while the golden-free calibrated GMM needs no golden and stays at 0.000. So this project is similar to the best-case golden method and better than a realistic one. Caveat: only 200 normal samples in this pilot, one board, and the golden chip is emulated, not a separate Trojan-free die.",
+ "samples": {
+  "normal": 200,
+  "T1": 400,
+  "T2": 400,
+  "T3": 400,
+  "T4": 400
+ }
+}

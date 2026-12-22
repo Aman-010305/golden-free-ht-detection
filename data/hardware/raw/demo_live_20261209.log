@@ -1,0 +1,2014 @@
+model: features B, K 3, threshold -15.447, filter 3 of 5
+seq  temp_C  log-likelihood  raw      filtered
+I,ps_collect ready: window 2^16, 400 samples per block
+I,session 0: press any key to start
+I,warm-up 60 s
+11441  44.8  calibrating (1/200)
+11442  44.8  calibrating (2/200)
+11444  45.3  calibrating (3/200)
+11446  44.8  calibrating (4/200)
+11447  45.2  calibrating (5/200)
+11449  45.0  calibrating (6/200)
+11451  44.9  calibrating (7/200)
+11452  44.9  calibrating (8/200)
+11454  44.9  calibrating (9/200)
+11456  44.8  calibrating (10/200)
+11457  45.0  calibrating (11/200)
+11459  45.0  calibrating (12/200)
+11461  45.2  calibrating (13/200)
+11463  44.8  calibrating (14/200)
+11464  44.9  calibrating (15/200)
+11466  45.0  calibrating (16/200)
+11468  44.9  calibrating (17/200)
+11469  44.7  calibrating (18/200)
+11471  44.9  calibrating (19/200)
+11473  45.0  calibrating (20/200)
+11474  45.0  calibrating (21/200)
+11476  45.2  calibrating (22/200)
+11478  45.4  calibrating (23/200)
+11480  45.0  calibrating (24/200)
+11481  45.0  calibrating (25/200)
+11483  45.0  calibrating (26/200)
+11485  45.0  calibrating (27/200)
+11486  44.9  calibrating (28/200)
+11488  45.2  calibrating (29/200)
+11490  44.7  calibrating (30/200)
+11491  44.9  calibrating (31/200)
+11493  45.0  calibrating (32/200)
+11495  44.9  calibrating (33/200)
+11497  45.0  calibrating (34/200)
+11498  44.8  calibrating (35/200)
+11500  44.9  calibrating (36/200)
+11502  44.8  calibrating (37/200)
+11503  45.0  calibrating (38/200)
+11505  45.0  calibrating (39/200)
+11507  45.2  calibrating (40/200)
+11508  45.2  calibrating (41/200)
+11510  45.0  calibrating (42/200)
+11512  45.2  calibrating (43/200)
+11514  45.2  calibrating (44/200)
+11515  44.9  calibrating (45/200)
+11517  44.9  calibrating (46/200)
+11519  44.9  calibrating (47/200)
+11520  44.9  calibrating (48/200)
+11522  44.9  calibrating (49/200)
+11524  44.9  calibrating (50/200)
+11525  45.0  calibrating (51/200)
+11527  45.0  calibrating (52/200)
+11529  44.7  calibrating (53/200)
+11531  44.7  calibrating (54/200)
+11532  45.2  calibrating (55/200)
+11534  45.0  calibrating (56/200)
+11536  45.0  calibrating (57/200)
+11537  44.7  calibrating (58/200)
+11539  44.7  calibrating (59/200)
+11541  44.9  calibrating (60/200)
+11542  45.2  calibrating (61/200)
+11544  44.8  calibrating (62/200)
+11546  44.9  calibrating (63/200)
+11548  45.0  calibrating (64/200)
+11549  44.9  calibrating (65/200)
+11551  44.8  calibrating (66/200)
+11553  44.9  calibrating (67/200)
+11554  44.8  calibrating (68/200)
+11556  44.7  calibrating (69/200)
+11558  44.8  calibrating (70/200)
+11559  45.0  calibrating (71/200)
+11561  44.9  calibrating (72/200)
+11563  44.9  calibrating (73/200)
+11565  45.0  calibrating (74/200)
+11566  44.9  calibrating (75/200)
+11568  44.9  calibrating (76/200)
+11570  45.0  calibrating (77/200)
+11571  44.8  calibrating (78/200)
+11573  44.8  calibrating (79/200)
+11575  44.9  calibrating (80/200)
+11576  44.7  calibrating (81/200)
+11578  44.7  calibrating (82/200)
+11580  44.4  calibrating (83/200)
+11582  45.0  calibrating (84/200)
+11583  44.7  calibrating (85/200)
+11585  45.2  calibrating (86/200)
+11587  44.9  calibrating (87/200)
+11588  44.7  calibrating (88/200)
+11590  44.9  calibrating (89/200)
+11592  44.9  calibrating (90/200)
+11593  44.8  calibrating (91/200)
+11595  44.9  calibrating (92/200)
+11597  45.0  calibrating (93/200)
+11599  45.0  calibrating (94/200)
+11600  44.8  calibrating (95/200)
+11602  44.9  calibrating (96/200)
+11604  44.8  calibrating (97/200)
+11605  44.7  calibrating (98/200)
+11607  44.8  calibrating (99/200)
+11609  44.9  calibrating (100/200)
+11610  44.8  calibrating (101/200)
+11612  44.7  calibrating (102/200)
+11614  44.7  calibrating (103/200)
+11616  44.8  calibrating (104/200)
+11617  44.8  calibrating (105/200)
+11619  44.9  calibrating (106/200)
+11621  45.0  calibrating (107/200)
+11622  44.9  calibrating (108/200)
+11624  44.9  calibrating (109/200)
+11626  44.9  calibrating (110/200)
+11627  45.2  calibrating (111/200)
+11629  44.9  calibrating (112/200)
+11631  44.9  calibrating (113/200)
+11633  45.2  calibrating (114/200)
+11634  44.7  calibrating (115/200)
+11636  44.9  calibrating (116/200)
+11638  44.8  calibrating (117/200)
+11639  44.8  calibrating (118/200)
+11641  45.3  calibrating (119/200)
+11643  44.8  calibrating (120/200)
+11644  44.3  calibrating (121/200)
+11646  44.8  calibrating (122/200)
+11648  44.9  calibrating (123/200)
+11650  44.7  calibrating (124/200)
+11651  44.5  calibrating (125/200)
+11653  44.9  calibrating (126/200)
+11655  44.8  calibrating (127/200)
+11656  44.3  calibrating (128/200)
+11658  44.9  calibrating (129/200)
+11660  44.9  calibrating (130/200)
+11661  44.9  calibrating (131/200)
+11663  44.8  calibrating (132/200)
+11665  44.8  calibrating (133/200)
+11667  44.8  calibrating (134/200)
+11668  44.9  calibrating (135/200)
+11670  45.0  calibrating (136/200)
+11672  44.9  calibrating (137/200)
+11673  44.8  calibrating (138/200)
+11675  44.8  calibrating (139/200)
+11677  44.8  calibrating (140/200)
+11678  45.2  calibrating (141/200)
+11680  44.8  calibrating (142/200)
+11682  44.4  calibrating (143/200)
+11684  45.0  calibrating (144/200)
+11685  44.7  calibrating (145/200)
+11687  44.8  calibrating (146/200)
+11689  44.8  calibrating (147/200)
+11690  44.7  calibrating (148/200)
+11692  44.9  calibrating (149/200)
+11694  44.9  calibrating (150/200)
+11695  44.8  calibrating (151/200)
+11697  44.5  calibrating (152/200)
+11699  44.8  calibrating (153/200)
+11701  44.8  calibrating (154/200)
+11702  44.7  calibrating (155/200)
+11704  45.0  calibrating (156/200)
+11706  45.0  calibrating (157/200)
+11707  44.8  calibrating (158/200)
+11709  44.9  calibrating (159/200)
+11711  44.9  calibrating (160/200)
+11712  45.0  calibrating (161/200)
+11714  44.8  calibrating (162/200)
+11716  44.9  calibrating (163/200)
+11718  44.9  calibrating (164/200)
+11719  45.2  calibrating (165/200)
+11721  44.7  calibrating (166/200)
+11723  45.2  calibrating (167/200)
+11724  45.0  calibrating (168/200)
+11726  44.9  calibrating (169/200)
+11728  45.0  calibrating (170/200)
+11729  44.8  calibrating (171/200)
+11731  44.5  calibrating (172/200)
+11733  44.9  calibrating (173/200)
+11735  44.8  calibrating (174/200)
+11736  45.0  calibrating (175/200)
+11738  44.9  calibrating (176/200)
+11740  44.7  calibrating (177/200)
+11741  45.0  calibrating (178/200)
+11743  44.9  calibrating (179/200)
+11745  44.8  calibrating (180/200)
+11746  45.0  calibrating (181/200)
+11748  44.5  calibrating (182/200)
+11750  44.8  calibrating (183/200)
+11752  45.0  calibrating (184/200)
+11753  44.8  calibrating (185/200)
+11755  44.7  calibrating (186/200)
+11757  44.9  calibrating (187/200)
+11758  44.9  calibrating (188/200)
+11760  45.0  calibrating (189/200)
+11762  44.9  calibrating (190/200)
+11763  44.7  calibrating (191/200)
+11765  44.8  calibrating (192/200)
+11767  44.5  calibrating (193/200)
+11769  45.2  calibrating (194/200)
+11770  44.8  calibrating (195/200)
+11772  44.8  calibrating (196/200)
+11774  44.9  calibrating (197/200)
+11775  44.8  calibrating (198/200)
+11777  44.7  calibrating (199/200)
+calibration done for group ('s0', 0, 3): largest offset removed 4197 counts
+11780  45.0          -10.64  normal   -
+11782  44.7           -9.95  normal   -
+11784  45.0          -11.35  normal   -
+11786  44.9           -8.19  normal   -
+11787  44.7           -8.06  normal   -
+11789  44.9           -9.67  normal   -
+11791  44.9           -7.79  normal   -
+11792  45.0           -7.49  normal   -
+11794  44.8           -7.23  normal   -
+11796  45.2           -8.23  normal   -
+11797  44.9           -8.93  normal   -
+11799  45.2           -9.71  normal   -
+11801  45.2          -10.49  normal   -
+11803  44.9           -9.79  normal   -
+11804  45.0           -9.71  normal   -
+11806  44.8           -6.90  normal   -
+11808  44.7           -8.59  normal   -
+11809  45.0           -8.16  normal   -
+11811  44.9           -9.02  normal   -
+11813  44.8           -8.98  normal   -
+11814  44.8           -7.05  normal   -
+11816  44.8           -9.03  normal   -
+11818  44.9           -8.23  normal   -
+11820  45.0          -10.64  normal   -
+11821  44.7          -12.26  normal   -
+11823  45.2           -7.04  normal   -
+11825  44.7           -9.88  normal   -
+11826  45.2           -8.44  normal   -
+11828  45.0          -11.50  normal   -
+11830  45.0          -13.40  normal   -
+11831  45.0           -9.51  normal   -
+11833  45.0           -9.81  normal   -
+11835  44.9           -7.44  normal   -
+11837  45.0           -7.35  normal   -
+11838  44.8          -10.36  normal   -
+11840  44.9           -8.08  normal   -
+11842  45.2           -8.94  normal   -
+11843  44.9           -8.08  normal   -
+11845  44.8           -7.99  normal   -
+11847  45.0           -6.43  normal   -
+11848  44.8           -9.31  normal   -
+11850  44.9          -10.38  normal   -
+11852  44.5           -6.58  normal   -
+11854  44.9           -8.61  normal   -
+11855  44.8           -9.20  normal   -
+11857  44.8           -7.08  normal   -
+11859  44.9          -10.02  normal   -
+11860  44.9          -10.93  normal   -
+11862  44.9           -7.40  normal   -
+11864  44.8          -11.23  normal   -
+11865  45.0          -10.27  normal   -
+11867  44.8           -9.45  normal   -
+11869  45.0           -7.81  normal   -
+11871  44.9           -9.47  normal   -
+11872  45.0           -8.38  normal   -
+11874  44.8           -8.00  normal   -
+11876  44.7          -11.95  normal   -
+11877  44.9           -7.43  normal   -
+11879  44.8           -7.87  normal   -
+11881  44.7           -9.86  normal   -
+11882  44.7           -8.07  normal   -
+11884  44.8           -7.92  normal   -
+11886  44.8           -7.22  normal   -
+11888  45.0           -8.32  normal   -
+11889  45.0           -8.73  normal   -
+11891  44.9           -7.54  normal   -
+11893  44.9           -7.85  normal   -
+11894  44.9           -7.41  normal   -
+11896  44.9           -6.81  normal   -
+11898  44.9           -8.18  normal   -
+11899  44.5           -6.54  normal   -
+11901  44.8          -10.37  normal   -
+11903  45.2           -9.12  normal   -
+11905  44.8           -7.76  normal   -
+11906  44.8           -9.99  normal   -
+11908  45.2           -7.95  normal   -
+11910  45.0          -10.63  normal   -
+11911  45.0           -6.92  normal   -
+11913  44.9           -6.97  normal   -
+11915  44.8           -7.95  normal   -
+11916  44.5          -10.92  normal   -
+11918  44.7           -9.68  normal   -
+11920  45.0          -10.38  normal   -
+11922  44.8          -10.33  normal   -
+11923  44.9           -7.78  normal   -
+11925  45.0          -10.49  normal   -
+11927  44.9           -9.23  normal   -
+11928  44.8           -8.40  normal   -
+11930  44.8          -10.45  normal   -
+11932  44.8           -7.50  normal   -
+11933  44.9           -6.93  normal   -
+11935  45.0           -8.50  normal   -
+11937  44.8           -7.68  normal   -
+11939  44.9           -7.15  normal   -
+11940  45.0           -9.28  normal   -
+11942  44.8           -7.91  normal   -
+11944  44.8           -7.72  normal   -
+11945  44.9           -7.93  normal   -
+11947  44.4           -7.16  normal   -
+11949  44.7           -9.07  normal   -
+11950  44.7           -6.60  normal   -
+11952  44.9           -6.95  normal   -
+11954  44.8           -8.85  normal   -
+11956  45.2           -9.23  normal   -
+11957  44.9           -7.95  normal   -
+11959  44.9           -8.67  normal   -
+11961  44.8           -9.59  normal   -
+11962  44.9           -7.21  normal   -
+11964  44.8           -9.29  normal   -
+11966  44.8           -9.40  normal   -
+11967  44.9           -8.45  normal   -
+11969  45.2           -9.26  normal   -
+11971  44.9           -7.74  normal   -
+11973  44.8           -7.52  normal   -
+11974  44.9           -7.49  normal   -
+11976  44.9           -7.19  normal   -
+11978  44.9           -7.20  normal   -
+11979  44.8           -8.16  normal   -
+11981  44.8           -7.10  normal   -
+11983  44.9           -9.89  normal   -
+11984  44.7           -7.45  normal   -
+11986  45.3           -7.53  normal   -
+11988  44.9           -7.27  normal   -
+11990  44.8          -10.21  normal   -
+11991  44.9          -12.91  normal   -
+11993  44.8           -6.65  normal   -
+11995  44.8           -9.77  normal   -
+11996  44.8           -7.54  normal   -
+11998  44.9          -10.62  normal   -
+12000  45.0          -10.66  normal   -
+12001  45.0           -9.17  normal   -
+12003  45.0           -9.14  normal   -
+12005  44.5           -8.67  normal   -
+12007  44.8           -8.12  normal   -
+12008  44.7           -7.94  normal   -
+12010  44.8           -7.48  normal   -
+12012  44.9           -8.83  normal   -
+12013  44.5           -7.03  normal   -
+12015  44.9           -7.48  normal   -
+12017  45.3          -12.58  normal   -
+12018  44.9           -7.38  normal   -
+12020  45.0           -7.91  normal   -
+12022  44.8           -9.92  normal   -
+12024  44.7           -8.51  normal   -
+12025  44.7          -12.15  normal   -
+12027  44.8           -6.75  normal   -
+12029  44.5           -7.84  normal   -
+12030  44.4           -8.95  normal   -
+12032  44.8           -8.51  normal   -
+12034  44.8          -10.61  normal   -
+12035  45.0           -9.52  normal   -
+12037  44.8           -7.50  normal   -
+12039  44.8           -8.35  normal   -
+12041  45.0          -10.12  normal   -
+12042  44.7          -10.25  normal   -
+12044  44.9           -8.97  normal   -
+12046  44.7          -11.04  normal   -
+12047  44.5           -8.59  normal   -
+12049  44.9           -6.90  normal   -
+12051  44.9          -11.28  normal   -
+12052  45.0           -7.08  normal   -
+12054  44.8           -7.34  normal   -
+12056  44.9           -7.68  normal   -
+12058  44.8           -6.58  normal   -
+12059  44.8          -10.04  normal   -
+12061  44.8           -7.49  normal   -
+12063  44.9          -10.37  normal   -
+12064  45.0           -8.43  normal   -
+12066  44.8           -7.25  normal   -
+12068  44.4           -9.13  normal   -
+12069  44.8           -8.14  normal   -
+12071  44.8           -9.47  normal   -
+12073  45.0           -8.65  normal   -
+12075  44.7           -8.28  normal   -
+12076  44.8           -7.29  normal   -
+12078  45.0           -7.88  normal   -
+12080  44.5           -8.36  normal   -
+12081  44.8           -8.51  normal   -
+12083  44.8           -7.21  normal   -
+12085  44.8          -10.68  normal   -
+12086  44.5          -12.45  normal   -
+12088  44.8           -8.83  normal   -
+12090  44.8          -11.21  normal   -
+12092  45.0           -7.46  normal   -
+12093  45.2          -11.59  normal   -
+12095  44.8           -9.26  normal   -
+12097  44.9          -10.01  normal   -
+12098  44.9          -13.28  normal   -
+12100  44.9           -6.74  normal   -
+12102  44.8           -7.22  normal   -
+12103  45.2           -9.31  normal   -
+12105  45.0           -8.09  normal   -
+12107  45.2           -8.53  normal   -
+12109  45.0           -8.14  normal   -
+12110  44.9           -9.32  normal   -
+12112  44.7           -9.94  normal   -
+12114  44.7          -10.12  normal   -
+12115  44.9           -9.53  normal   -
+12117  44.8           -8.54  normal   -
+12119  44.7           -7.94  normal   -
+12121  45.0         -489.53  ANOMALY  -  likely: T2 0.86
+12122  44.9         -374.72  ANOMALY  -  likely: T2 0.70
+12124  44.9         -316.57  ANOMALY  ALARM  likely: T2 0.78
+12126  45.0         -342.83  ANOMALY  ALARM  likely: T2 0.75
+12128  45.0         -390.59  ANOMALY  ALARM  likely: T2 0.72
+12129  44.8         -357.70  ANOMALY  ALARM  likely: T2 0.68
+12131  45.2         -353.10  ANOMALY  ALARM  likely: T2 0.66
+12133  44.9         -306.24  ANOMALY  ALARM  likely: T2 0.63
+12135  45.0         -372.75  ANOMALY  ALARM  likely: T2 0.58
+12136  45.0         -331.12  ANOMALY  ALARM  likely: T2 0.62, T3 0.51
+12138  44.5         -298.06  ANOMALY  ALARM  likely: T2 0.65, T3 0.52
+12140  44.9         -347.84  ANOMALY  ALARM  likely: T2 0.59
+12142  44.8         -342.35  ANOMALY  ALARM  likely: T2 0.59
+12143  44.8         -326.52  ANOMALY  ALARM  likely: T2 0.59
+12145  44.9         -344.00  ANOMALY  ALARM  likely: T2 0.60
+12147  44.9         -264.02  ANOMALY  ALARM  likely: T2 0.64, T3 0.54
+12149  44.7         -291.74  ANOMALY  ALARM  likely: T2 0.62
+12151  44.8         -325.34  ANOMALY  ALARM  likely: T2 0.62
+12152  45.2         -278.44  ANOMALY  ALARM  likely: T2 0.69
+12154  45.3         -270.87  ANOMALY  ALARM  likely: T2 0.70, T3 0.54
+12156  44.9         -278.07  ANOMALY  ALARM  likely: T2 0.67
+12158  44.8         -373.80  ANOMALY  ALARM  likely: T2 0.70
+12159  44.9         -316.94  ANOMALY  ALARM  likely: T2 0.71
+12161  45.0         -282.58  ANOMALY  ALARM  likely: T2 0.70
+12163  44.8         -289.17  ANOMALY  ALARM  likely: T2 0.69
+12165  45.3         -307.99  ANOMALY  ALARM  likely: T2 0.69
+12166  44.5         -300.25  ANOMALY  ALARM  likely: T2 0.68
+12168  45.2         -288.95  ANOMALY  ALARM  likely: T2 0.73
+12170  44.7         -283.94  ANOMALY  ALARM  likely: T2 0.73, T3 0.53
+12172  45.0         -304.42  ANOMALY  ALARM  likely: T2 0.67
+12174  45.0         -307.45  ANOMALY  ALARM  likely: T2 0.73
+12175  45.0         -320.69  ANOMALY  ALARM  likely: T2 0.68
+12177  45.0         -278.93  ANOMALY  ALARM  likely: T2 0.70, T3 0.56
+12179  45.0         -270.80  ANOMALY  ALARM  likely: T2 0.70, T3 0.52
+12181  45.0         -327.12  ANOMALY  ALARM  likely: T2 0.68, T3 0.53
+12182  44.8         -304.45  ANOMALY  ALARM  likely: T2 0.67, T3 0.55
+12184  45.3         -270.93  ANOMALY  ALARM  likely: T2 0.71, T3 0.53
+12186  44.9         -262.32  ANOMALY  ALARM  likely: T2 0.72, T3 0.56
+12188  44.7         -290.64  ANOMALY  ALARM  likely: T2 0.71, T3 0.60
+12189  44.4         -291.80  ANOMALY  ALARM  likely: T2 0.68, T3 0.55
+12191  45.0         -267.62  ANOMALY  ALARM  likely: T2 0.72, T3 0.57
+12193  44.8         -284.74  ANOMALY  ALARM  likely: T2 0.66, T3 0.58
+12195  45.5         -305.80  ANOMALY  ALARM  likely: T2 0.67, T3 0.55
+12197  44.9         -302.43  ANOMALY  ALARM  likely: T2 0.68, T3 0.55
+12198  44.9         -305.76  ANOMALY  ALARM  likely: T2 0.64, T3 0.56
+12200  45.0         -287.61  ANOMALY  ALARM  likely: T2 0.64, T3 0.56
+12202  45.0         -272.24  ANOMALY  ALARM  likely: T2 0.65, T3 0.57
+12204  45.3         -329.74  ANOMALY  ALARM  likely: T2 0.64, T3 0.53
+12205  44.9         -293.06  ANOMALY  ALARM  likely: T2 0.65, T3 0.57
+12207  45.0         -279.13  ANOMALY  ALARM  likely: T2 0.71, T3 0.60
+12209  45.0         -292.63  ANOMALY  ALARM  likely: T2 0.67, T3 0.57
+12211  45.0         -331.91  ANOMALY  ALARM  likely: T2 0.60, T3 0.52
+12212  44.9         -295.53  ANOMALY  ALARM  likely: T2 0.66, T3 0.57
+12214  44.9         -273.53  ANOMALY  ALARM  likely: T2 0.68, T3 0.60
+12216  44.9         -284.20  ANOMALY  ALARM  likely: T2 0.65, T3 0.60
+12218  44.8         -311.10  ANOMALY  ALARM  likely: T2 0.61, T3 0.54
+12220  44.7         -331.76  ANOMALY  ALARM  likely: T2 0.64, T3 0.55
+12221  45.3         -299.22  ANOMALY  ALARM  likely: T2 0.66, T3 0.54
+12223  44.9         -325.39  ANOMALY  ALARM  likely: T2 0.64, T3 0.55
+12225  45.0         -277.93  ANOMALY  ALARM  likely: T2 0.67, T3 0.61
+12227  45.0         -270.66  ANOMALY  ALARM  likely: T2 0.69, T3 0.62
+12228  44.9         -304.30  ANOMALY  ALARM  likely: T2 0.66, T3 0.59
+12230  45.2         -247.25  ANOMALY  ALARM  likely: T2 0.70, T3 0.60
+12232  45.0         -282.31  ANOMALY  ALARM  likely: T2 0.68, T3 0.59
+12234  45.2         -303.27  ANOMALY  ALARM  likely: T2 0.70, T3 0.60
+12235  44.9         -332.12  ANOMALY  ALARM  likely: T2 0.72, T3 0.58
+12237  44.9         -280.93  ANOMALY  ALARM  likely: T2 0.73, T3 0.61
+12239  45.4         -271.48  ANOMALY  ALARM  likely: T2 0.73, T3 0.62
+12241  44.9         -281.81  ANOMALY  ALARM  likely: T2 0.71, T3 0.60
+12242  44.8         -285.85  ANOMALY  ALARM  likely: T2 0.70, T3 0.59
+12244  44.7         -279.39  ANOMALY  ALARM  likely: T2 0.71, T3 0.61
+12246  45.3         -283.09  ANOMALY  ALARM  likely: T2 0.73, T3 0.61
+12248  44.9         -265.19  ANOMALY  ALARM  likely: T2 0.71, T3 0.63
+12250  44.9         -332.07  ANOMALY  ALARM  likely: T2 0.70, T3 0.58
+12251  45.3         -276.25  ANOMALY  ALARM  likely: T2 0.72, T3 0.60
+12253  44.9         -247.83  ANOMALY  ALARM  likely: T2 0.75, T3 0.65
+12255  45.0         -272.65  ANOMALY  ALARM  likely: T2 0.65, T3 0.54
+12257  45.0         -322.32  ANOMALY  ALARM  likely: T2 0.68, T3 0.58
+12258  44.9         -287.38  ANOMALY  ALARM  likely: T2 0.63, T3 0.55
+12260  45.0         -247.25  ANOMALY  ALARM  likely: T2 0.70, T3 0.60
+12262  45.2         -289.31  ANOMALY  ALARM  likely: T2 0.66, T3 0.53
+12264  45.2         -322.19  ANOMALY  ALARM  likely: T2 0.66, T3 0.58
+12265  44.9         -300.83  ANOMALY  ALARM  likely: T2 0.66, T3 0.58
+12267  44.9         -294.03  ANOMALY  ALARM  likely: T2 0.66, T3 0.57
+12269  45.3         -257.03  ANOMALY  ALARM  likely: T2 0.75, T3 0.65
+12271  45.0         -275.18  ANOMALY  ALARM  likely: T2 0.67, T3 0.61
+12273  45.0         -325.25  ANOMALY  ALARM  likely: T2 0.74, T3 0.56
+12274  45.0         -285.55  ANOMALY  ALARM  likely: T2 0.73, T3 0.64
+12276  45.0         -302.25  ANOMALY  ALARM  likely: T2 0.72, T3 0.61
+12278  45.3         -275.64  ANOMALY  ALARM  likely: T2 0.74, T3 0.66
+12280  45.2         -366.33  ANOMALY  ALARM  likely: T2 0.72, T3 0.54
+12281  45.3         -302.30  ANOMALY  ALARM  likely: T2 0.66, T3 0.56
+12283  44.7         -262.06  ANOMALY  ALARM  likely: T2 0.72, T3 0.63
+12285  45.2         -262.30  ANOMALY  ALARM  likely: T2 0.69, T3 0.64
+12287  45.0         -340.15  ANOMALY  ALARM  likely: T2 0.64, T3 0.61
+12288  45.2         -364.11  ANOMALY  ALARM  likely: T2 0.61, T3 0.55
+12290  45.0         -270.89  ANOMALY  ALARM  likely: T2 0.72, T3 0.52
+12292  45.0         -277.40  ANOMALY  ALARM  likely: T2 0.69
+12294  44.9         -275.90  ANOMALY  ALARM  likely: T2 0.66
+12296  45.2         -328.10  ANOMALY  ALARM  likely: T2 0.71
+12297  45.0         -289.02  ANOMALY  ALARM  likely: T2 0.64, T3 0.58
+12299  44.8         -281.86  ANOMALY  ALARM  likely: T2 0.68, T3 0.62
+12301  45.0         -300.02  ANOMALY  ALARM  likely: T2 0.62, T3 0.51
+12303  45.2         -311.38  ANOMALY  ALARM  likely: T2 0.63, T3 0.53
+12304  45.0         -292.24  ANOMALY  ALARM  likely: T2 0.58, T3 0.55
+12306  44.7         -294.52  ANOMALY  ALARM  likely: T2 0.58, T3 0.54
+12308  45.0         -300.07  ANOMALY  ALARM  likely: none of T1-T4 (unknown cause)
+12310  45.0         -308.32  ANOMALY  ALARM  likely: T2 0.51, T3 0.52
+12311  45.0         -315.67  ANOMALY  ALARM  likely: T2 0.56, T3 0.52
+12313  45.0         -276.06  ANOMALY  ALARM  likely: T2 0.59, T3 0.56
+12315  45.0         -288.15  ANOMALY  ALARM  likely: T2 0.60, T3 0.57
+12317  45.3         -298.97  ANOMALY  ALARM  likely: T2 0.61, T3 0.57
+12319  45.0         -322.97  ANOMALY  ALARM  likely: T2 0.63, T3 0.53
+12320  45.4         -295.23  ANOMALY  ALARM  likely: T2 0.63, T3 0.59
+12322  45.0         -311.74  ANOMALY  ALARM  likely: T2 0.65, T3 0.59
+12324  44.9         -296.12  ANOMALY  ALARM  likely: T2 0.61, T3 0.59
+12326  44.9         -324.78  ANOMALY  ALARM  likely: T2 0.62, T3 0.56
+12327  44.8         -301.74  ANOMALY  ALARM  likely: T2 0.64, T3 0.61
+12329  45.0         -304.88  ANOMALY  ALARM  likely: T2 0.64, T3 0.59
+12331  44.9         -277.61  ANOMALY  ALARM  likely: T2 0.62, T3 0.59
+12333  45.0         -320.47  ANOMALY  ALARM  likely: T2 0.62, T3 0.61
+12334  45.0         -306.44  ANOMALY  ALARM  likely: T2 0.63, T3 0.55
+12336  44.9         -270.77  ANOMALY  ALARM  likely: T2 0.70, T3 0.62
+12338  44.8         -273.70  ANOMALY  ALARM  likely: T2 0.71, T3 0.61
+12340  45.2         -343.89  ANOMALY  ALARM  likely: T2 0.63, T3 0.54
+12341  45.2         -317.25  ANOMALY  ALARM  likely: T2 0.66, T3 0.57
+12343  44.9         -279.14  ANOMALY  ALARM  likely: T2 0.67, T3 0.57
+12345  45.2         -346.93  ANOMALY  ALARM  likely: T2 0.68
+12347  45.2         -308.02  ANOMALY  ALARM  likely: T2 0.60
+12349  45.3         -330.08  ANOMALY  ALARM  likely: T2 0.63, T3 0.51
+12350  45.2         -287.86  ANOMALY  ALARM  likely: T2 0.63, T3 0.60
+12352  44.7         -284.00  ANOMALY  ALARM  likely: T2 0.65, T3 0.61
+12354  44.9         -299.16  ANOMALY  ALARM  likely: T2 0.65, T3 0.59
+12356  44.9         -341.94  ANOMALY  ALARM  likely: T2 0.63, T3 0.59
+12357  45.0         -277.60  ANOMALY  ALARM  likely: T2 0.65, T3 0.59
+12359  45.4         -293.07  ANOMALY  ALARM  likely: T2 0.68, T3 0.62
+12361  45.0         -276.06  ANOMALY  ALARM  likely: T2 0.68, T3 0.57
+12363  45.0         -331.81  ANOMALY  ALARM  likely: T2 0.63, T3 0.56
+12364  44.9         -323.19  ANOMALY  ALARM  likely: T2 0.66, T3 0.54
+12366  45.2         -297.38  ANOMALY  ALARM  likely: T2 0.65, T3 0.58
+12368  45.3         -318.93  ANOMALY  ALARM  likely: T2 0.64, T3 0.54
+12370  45.3         -314.74  ANOMALY  ALARM  likely: T2 0.63, T3 0.54
+12372  45.2         -356.48  ANOMALY  ALARM  likely: T2 0.63, T3 0.54
+12373  45.2         -294.26  ANOMALY  ALARM  likely: T2 0.64, T3 0.61
+12375  45.0         -277.36  ANOMALY  ALARM  likely: T2 0.68, T3 0.60
+12377  45.0         -302.55  ANOMALY  ALARM  likely: T2 0.65, T3 0.58
+12379  45.3         -353.23  ANOMALY  ALARM  likely: T2 0.61, T3 0.53
+12380  44.8         -294.46  ANOMALY  ALARM  likely: T2 0.64, T3 0.58
+12382  45.4         -274.58  ANOMALY  ALARM  likely: T2 0.68, T3 0.59
+12384  45.0         -285.70  ANOMALY  ALARM  likely: T2 0.66, T3 0.57
+12386  44.7         -345.58  ANOMALY  ALARM  likely: T2 0.64, T3 0.53
+12387  44.8         -307.81  ANOMALY  ALARM  likely: T2 0.69, T3 0.57
+12389  45.0         -297.90  ANOMALY  ALARM  likely: T2 0.68, T3 0.53
+12391  45.5         -287.27  ANOMALY  ALARM  likely: T2 0.67, T3 0.56
+12393  45.3         -269.29  ANOMALY  ALARM  likely: T2 0.67, T3 0.61
+12395  45.3         -326.18  ANOMALY  ALARM  likely: T2 0.64
+12396  45.2         -276.38  ANOMALY  ALARM  likely: T2 0.67, T3 0.60
+12398  45.0         -263.46  ANOMALY  ALARM  likely: T2 0.68, T3 0.63
+12400  44.8         -294.39  ANOMALY  ALARM  likely: T2 0.65, T3 0.57
+12402  45.3         -346.62  ANOMALY  ALARM  likely: T2 0.65, T3 0.54
+12403  45.3         -284.30  ANOMALY  ALARM  likely: T2 0.63, T3 0.52
+12405  45.2         -264.24  ANOMALY  ALARM  likely: T2 0.67, T3 0.57
+12407  45.0         -270.57  ANOMALY  ALARM  likely: T2 0.65, T3 0.53
+12409  45.0         -292.70  ANOMALY  ALARM  likely: T2 0.67, T3 0.60
+12410  45.4         -295.65  ANOMALY  ALARM  likely: T2 0.67, T3 0.60
+12412  44.9         -275.82  ANOMALY  ALARM  likely: T2 0.68, T3 0.60
+12414  45.0         -302.70  ANOMALY  ALARM  likely: T2 0.69, T3 0.58
+12416  44.8         -309.43  ANOMALY  ALARM  likely: T2 0.63, T3 0.56
+12418  45.3         -299.42  ANOMALY  ALARM  likely: T2 0.71, T3 0.59
+12419  45.0         -294.35  ANOMALY  ALARM  likely: T2 0.64
+12421  45.2         -278.62  ANOMALY  ALARM  likely: T2 0.70, T3 0.60
+12423  45.4         -268.03  ANOMALY  ALARM  likely: T2 0.72, T3 0.59
+12425  45.2         -294.60  ANOMALY  ALARM  likely: T2 0.70, T3 0.56
+12426  45.0         -288.78  ANOMALY  ALARM  likely: T2 0.68, T3 0.56
+12428  45.2         -254.99  ANOMALY  ALARM  likely: T2 0.72, T3 0.61
+12430  44.9         -288.37  ANOMALY  ALARM  likely: T2 0.66, T3 0.53
+12432  45.2         -316.77  ANOMALY  ALARM  likely: T2 0.67, T3 0.57
+12433  44.9         -298.41  ANOMALY  ALARM  likely: T2 0.67, T3 0.54
+12435  45.4         -313.01  ANOMALY  ALARM  likely: T2 0.66, T3 0.54
+12437  45.3         -258.78  ANOMALY  ALARM  likely: T2 0.69, T3 0.62
+12439  45.2         -302.51  ANOMALY  ALARM  likely: T2 0.65, T3 0.55
+12440  45.2         -273.46  ANOMALY  ALARM  likely: T2 0.67, T3 0.58
+12442  44.9         -263.04  ANOMALY  ALARM  likely: T2 0.70, T3 0.60
+12444  45.0         -263.74  ANOMALY  ALARM  likely: T2 0.70, T3 0.63
+12446  45.2         -277.39  ANOMALY  ALARM  likely: T2 0.67, T3 0.56
+12448  45.2         -343.42  ANOMALY  ALARM  likely: T2 0.66, T3 0.52
+12449  45.2         -281.77  ANOMALY  ALARM  likely: T2 0.68, T3 0.59
+12451  45.0         -282.79  ANOMALY  ALARM  likely: T2 0.67, T3 0.59
+12453  45.0         -283.67  ANOMALY  ALARM  likely: T2 0.65, T3 0.56
+12455  45.0         -341.72  ANOMALY  ALARM  likely: T2 0.65, T3 0.58
+12456  45.2         -289.90  ANOMALY  ALARM  likely: T2 0.67, T3 0.62
+12458  45.4         -274.01  ANOMALY  ALARM  likely: T2 0.70, T3 0.59
+12460  44.8         -284.51  ANOMALY  ALARM  likely: T2 0.70, T3 0.60
+12462  45.2         -307.68  ANOMALY  ALARM  likely: T2 0.68, T3 0.61
+12463  45.2         -285.24  ANOMALY  ALARM  likely: T2 0.70, T3 0.61
+12465  44.9         -310.73  ANOMALY  ALARM  likely: T2 0.70, T3 0.57
+12467  45.3         -262.29  ANOMALY  ALARM  likely: T2 0.73, T3 0.57
+12469  45.3         -264.52  ANOMALY  ALARM  likely: T2 0.69, T3 0.53
+12471  45.0         -339.26  ANOMALY  ALARM  likely: T2 0.71, T3 0.51
+12472  45.0         -303.28  ANOMALY  ALARM  likely: T2 0.72, T3 0.55
+12474  45.0         -271.18  ANOMALY  ALARM  likely: T2 0.69, T3 0.58
+12476  45.3         -282.41  ANOMALY  ALARM  likely: T2 0.70, T3 0.55
+12478  44.5         -309.78  ANOMALY  ALARM  likely: T2 0.68, T3 0.51
+12479  45.0         -282.96  ANOMALY  ALARM  likely: T2 0.69, T3 0.56
+12481  44.9         -279.51  ANOMALY  ALARM  likely: T2 0.70, T3 0.55
+12483  45.3         -242.77  ANOMALY  ALARM  likely: T2 0.71, T3 0.56
+12485  45.2         -294.83  ANOMALY  ALARM  likely: T2 0.70, T3 0.56
+12486  45.2         -292.58  ANOMALY  ALARM  likely: T2 0.69, T3 0.58
+12488  45.3         -291.55  ANOMALY  ALARM  likely: T2 0.68, T3 0.58
+12490  45.2         -276.75  ANOMALY  ALARM  likely: T2 0.70, T3 0.59
+12492  45.3         -289.16  ANOMALY  ALARM  likely: T2 0.68, T3 0.60
+12494  45.0         -304.28  ANOMALY  ALARM  likely: T2 0.68, T3 0.53
+12495  45.2         -268.60  ANOMALY  ALARM  likely: T2 0.70, T3 0.60
+12497  45.3         -253.38  ANOMALY  ALARM  likely: T2 0.72, T3 0.62
+12499  45.0         -279.34  ANOMALY  ALARM  likely: T2 0.68, T3 0.53
+12501  45.3         -347.20  ANOMALY  ALARM  likely: T2 0.68, T3 0.54
+12502  45.5         -290.34  ANOMALY  ALARM  likely: T2 0.65, T3 0.51
+12504  45.3         -243.22  ANOMALY  ALARM  likely: T2 0.74, T3 0.55
+12506  44.9         -277.88  ANOMALY  ALARM  likely: T2 0.68
+12508  45.0         -322.48  ANOMALY  ALARM  likely: T2 0.69, T3 0.53
+12509  45.0         -289.67  ANOMALY  ALARM  likely: T2 0.70, T3 0.50
+12511  45.2         -271.35  ANOMALY  ALARM  likely: T2 0.73
+12513  45.2         -278.44  ANOMALY  ALARM  likely: T2 0.77, T3 0.54
+12515  45.4         -305.35  ANOMALY  ALARM  likely: T2 0.72, T3 0.53
+12517  45.3         -319.15  ANOMALY  ALARM  likely: T2 0.71
+12518  45.3         -267.54  ANOMALY  ALARM  likely: T2 0.75, T3 0.59
+12520  45.5         -239.26  ANOMALY  ALARM  likely: T2 0.74, T3 0.60
+12522  45.0         -276.35  ANOMALY  ALARM  likely: T2 0.72, T3 0.59
+12524  45.3         -303.31  ANOMALY  ALARM  likely: T2 0.71, T3 0.57
+12525  44.9         -278.43  ANOMALY  ALARM  likely: T2 0.70, T3 0.59
+12527  45.0         -289.18  ANOMALY  ALARM  likely: T2 0.71, T3 0.58
+12529  45.0         -257.85  ANOMALY  ALARM  likely: T2 0.67, T3 0.57
+12531  44.9         -320.06  ANOMALY  ALARM  likely: T2 0.66, T3 0.57
+12532  45.2         -310.95  ANOMALY  ALARM  likely: T2 0.67, T3 0.57
+12534  44.9         -278.73  ANOMALY  ALARM  likely: T2 0.67, T3 0.59
+12536  45.3         -265.01  ANOMALY  ALARM  likely: T2 0.71, T3 0.62
+12538  45.3         -315.36  ANOMALY  ALARM  likely: T2 0.66, T3 0.55
+12539  45.4         -319.25  ANOMALY  ALARM  likely: T2 0.67, T3 0.55
+12541  44.8         -286.19  ANOMALY  ALARM  likely: T2 0.70, T3 0.57
+12543  45.2         -290.39  ANOMALY  ALARM  likely: T2 0.71, T3 0.58
+12545  45.3         -313.79  ANOMALY  ALARM  likely: T2 0.69, T3 0.60
+12547  45.4         -347.73  ANOMALY  ALARM  likely: T2 0.69, T3 0.56
+12548  45.4         -296.72  ANOMALY  ALARM  likely: T2 0.69, T3 0.62
+12550  44.8         -265.87  ANOMALY  ALARM  likely: T2 0.72, T3 0.61
+12552  45.4         -302.09  ANOMALY  ALARM  likely: T2 0.71, T3 0.62
+12554  45.2         -299.37  ANOMALY  ALARM  likely: T2 0.68, T3 0.62
+12555  44.9         -307.42  ANOMALY  ALARM  likely: T2 0.72, T3 0.55
+12557  44.9         -294.26  ANOMALY  ALARM  likely: T2 0.72, T3 0.54
+12559  45.2         -301.52  ANOMALY  ALARM  likely: T2 0.68, T3 0.57
+12561  45.3         -346.57  ANOMALY  ALARM  likely: T2 0.70, T3 0.53
+12562  45.2         -342.24  ANOMALY  ALARM  likely: T2 0.71, T3 0.52
+12564  44.8         -314.46  ANOMALY  ALARM  likely: T2 0.70, T3 0.53
+12566  45.0         -267.86  ANOMALY  ALARM  likely: T2 0.72, T3 0.61
+12568  44.8         -286.31  ANOMALY  ALARM  likely: T2 0.69, T3 0.57
+12570  45.0         -385.54  ANOMALY  ALARM  likely: T2 0.69
+12571  45.2         -317.16  ANOMALY  ALARM  likely: T2 0.68, T3 0.57
+12573  45.3         -266.72  ANOMALY  ALARM  likely: T2 0.75, T3 0.60
+12575  45.2         -289.69  ANOMALY  ALARM  likely: T2 0.71, T3 0.64
+12577  45.3         -352.88  ANOMALY  ALARM  likely: T2 0.69, T3 0.54
+12578  45.2         -309.82  ANOMALY  ALARM  likely: T2 0.72, T3 0.58
+12580  45.0         -295.67  ANOMALY  ALARM  likely: T2 0.71, T3 0.55
+12582  45.0         -304.47  ANOMALY  ALARM  likely: T2 0.73, T3 0.59
+12584  44.9         -308.00  ANOMALY  ALARM  likely: T2 0.70, T3 0.60
+12585  45.3         -309.39  ANOMALY  ALARM  likely: T2 0.71, T3 0.57
+12587  45.0         -282.94  ANOMALY  ALARM  likely: T2 0.74, T3 0.63
+12589  45.0         -271.51  ANOMALY  ALARM  likely: T2 0.75, T3 0.65
+12591  45.3         -273.27  ANOMALY  ALARM  likely: T2 0.74, T3 0.64
+12593  45.0         -330.69  ANOMALY  ALARM  likely: T2 0.69, T3 0.55
+12594  44.9         -272.03  ANOMALY  ALARM  likely: T2 0.72, T3 0.61
+12596  45.0         -290.17  ANOMALY  ALARM  likely: T2 0.75, T3 0.64
+12598  44.9         -275.79  ANOMALY  ALARM  likely: T2 0.75, T3 0.65
+12600  45.0         -348.06  ANOMALY  ALARM  likely: T2 0.68, T3 0.53
+12601  45.3         -323.74  ANOMALY  ALARM  likely: T2 0.70, T3 0.56
+12603  45.0         -261.47  ANOMALY  ALARM  likely: T2 0.73, T3 0.63
+12605  45.3         -292.69  ANOMALY  ALARM  likely: T2 0.69, T3 0.62
+12607  45.0         -348.74  ANOMALY  ALARM  likely: T2 0.68, T3 0.55
+12608  45.4         -314.73  ANOMALY  ALARM  likely: T2 0.68, T3 0.56
+12610  45.4         -293.14  ANOMALY  ALARM  likely: T2 0.70, T3 0.62
+12612  45.2         -296.49  ANOMALY  ALARM  likely: T2 0.72, T3 0.61
+12614  45.2         -320.68  ANOMALY  ALARM  likely: T2 0.70, T3 0.61
+12616  44.9         -327.51  ANOMALY  ALARM  likely: T2 0.69, T3 0.58
+12617  45.2         -275.01  ANOMALY  ALARM  likely: T2 0.74, T3 0.62
+12619  45.2         -284.91  ANOMALY  ALARM  likely: T2 0.75, T3 0.64
+12621  44.9         -296.32  ANOMALY  ALARM  likely: T2 0.70, T3 0.58
+12623  45.0         -327.59  ANOMALY  ALARM  likely: T2 0.69, T3 0.59
+12624  45.0         -297.40  ANOMALY  ALARM  likely: T2 0.72, T3 0.62
+12626  44.9         -308.58  ANOMALY  ALARM  likely: T2 0.67, T3 0.56
+12628  44.7         -326.90  ANOMALY  ALARM  likely: T2 0.66, T3 0.56
+12630  45.3         -328.91  ANOMALY  ALARM  likely: T2 0.70, T3 0.58
+12631  45.3         -320.33  ANOMALY  ALARM  likely: T2 0.71, T3 0.59
+12633  45.3         -314.42  ANOMALY  ALARM  likely: T2 0.67, T3 0.55
+12635  45.2         -288.80  ANOMALY  ALARM  likely: T2 0.69, T3 0.60
+12637  45.4         -313.33  ANOMALY  ALARM  likely: T2 0.66, T3 0.56
+12638  45.2         -285.15  ANOMALY  ALARM  likely: T2 0.72, T3 0.60
+12640  45.2         -250.13  ANOMALY  ALARM  likely: T2 0.72, T3 0.56
+12642  45.4         -285.81  ANOMALY  ALARM  likely: T2 0.72, T3 0.63
+12644  45.0         -298.46  ANOMALY  ALARM  likely: T2 0.68, T3 0.57
+12646  45.0         -302.55  ANOMALY  ALARM  likely: T2 0.66, T3 0.56
+12647  45.2         -277.31  ANOMALY  ALARM  likely: T2 0.70, T3 0.57
+12649  44.7         -268.54  ANOMALY  ALARM  likely: T2 0.71, T3 0.59
+12651  45.0         -272.06  ANOMALY  ALARM  likely: T2 0.70, T3 0.59
+12653  45.4         -317.43  ANOMALY  ALARM  likely: T2 0.68, T3 0.59
+12654  45.0         -309.98  ANOMALY  ALARM  likely: T2 0.66, T3 0.58
+12656  45.0         -275.08  ANOMALY  ALARM  likely: T2 0.71, T3 0.53
+12658  45.0         -301.83  ANOMALY  ALARM  likely: T2 0.72, T3 0.56
+12660  44.9         -331.07  ANOMALY  ALARM  likely: T2 0.67, T3 0.56
+12661  45.0         -311.30  ANOMALY  ALARM  likely: T2 0.70, T3 0.59
+12663  44.9         -282.58  ANOMALY  ALARM  likely: T2 0.73, T3 0.57
+12665  45.0         -283.60  ANOMALY  ALARM  likely: T2 0.72, T3 0.58
+12667  45.5         -294.47  ANOMALY  ALARM  likely: T2 0.68, T3 0.55
+12669  45.3         -337.63  ANOMALY  ALARM  likely: T2 0.70, T3 0.53
+12670  45.6         -319.85  ANOMALY  ALARM  likely: T2 0.67, T3 0.51
+12672  45.0         -300.88  ANOMALY  ALARM  likely: T2 0.69, T3 0.60
+12674  45.2         -263.37  ANOMALY  ALARM  likely: T2 0.70, T3 0.63
+12676  45.3         -307.86  ANOMALY  ALARM  likely: T2 0.65, T3 0.57
+12677  44.7         -270.51  ANOMALY  ALARM  likely: T2 0.71, T3 0.62
+12679  45.0         -307.79  ANOMALY  ALARM  likely: T2 0.66, T3 0.53
+12681  45.3         -294.09  ANOMALY  ALARM  likely: T2 0.69, T3 0.58
+12683  44.8         -333.33  ANOMALY  ALARM  likely: T2 0.67, T3 0.61
+12684  44.8         -294.72  ANOMALY  ALARM  likely: T2 0.71, T3 0.63
+12686  45.0         -279.89  ANOMALY  ALARM  likely: T2 0.70, T3 0.64
+12688  45.0         -252.28  ANOMALY  ALARM  likely: T2 0.73, T3 0.67
+12690  45.0         -274.35  ANOMALY  ALARM  likely: T2 0.72, T3 0.66
+12692  45.3         -325.15  ANOMALY  ALARM  likely: T2 0.72, T3 0.59
+12693  44.9         -313.15  ANOMALY  ALARM  likely: T2 0.72, T3 0.63
+12695  45.3         -296.04  ANOMALY  ALARM  likely: T2 0.72, T3 0.64
+12697  45.0         -294.39  ANOMALY  ALARM  likely: T2 0.73, T3 0.66
+12699  44.8         -317.50  ANOMALY  ALARM  likely: T2 0.72, T3 0.65
+12700  45.4         -302.02  ANOMALY  ALARM  likely: T2 0.68, T3 0.64
+12702  45.0         -264.94  ANOMALY  ALARM  likely: T2 0.74, T3 0.68
+12704  45.3         -300.98  ANOMALY  ALARM  likely: T2 0.69, T3 0.62
+12706  44.9         -331.46  ANOMALY  ALARM  likely: T2 0.65, T3 0.64
+12707  45.4         -327.48  ANOMALY  ALARM  likely: T2 0.67, T3 0.56
+12709  45.0         -296.45  ANOMALY  ALARM  likely: T2 0.70, T3 0.57
+12711  45.2         -292.72  ANOMALY  ALARM  likely: T2 0.71, T3 0.63
+12713  45.2         -306.45  ANOMALY  ALARM  likely: T2 0.69, T3 0.61
+12715  44.8         -351.67  ANOMALY  ALARM  likely: T2 0.66, T3 0.51
+12716  45.3         -297.71  ANOMALY  ALARM  likely: T2 0.70, T3 0.61
+12718  45.2         -283.74  ANOMALY  ALARM  likely: T2 0.69, T3 0.62
+12720  45.4         -269.17  ANOMALY  ALARM  likely: T2 0.72, T3 0.60
+12722  45.3         -335.28  ANOMALY  ALARM  likely: T2 0.74, T3 0.52
+12723  45.2         -300.24  ANOMALY  ALARM  likely: T2 0.70, T3 0.63
+12725  45.2         -266.69  ANOMALY  ALARM  likely: T2 0.75, T3 0.66
+12727  45.2         -260.14  ANOMALY  ALARM  likely: T2 0.72, T3 0.65
+12729  45.2         -328.09  ANOMALY  ALARM  likely: T2 0.70, T3 0.63
+12730  45.3         -280.13  ANOMALY  ALARM  likely: T2 0.73, T3 0.66
+12732  45.4         -298.76  ANOMALY  ALARM  likely: T2 0.75, T3 0.66
+12734  45.2         -282.15  ANOMALY  ALARM  likely: T2 0.76, T3 0.67
+12736  45.0         -285.64  ANOMALY  ALARM  likely: T2 0.76, T3 0.67
+12737  45.2         -313.42  ANOMALY  ALARM  likely: T2 0.74, T3 0.67
+12739  45.2         -287.82  ANOMALY  ALARM  likely: T2 0.76, T3 0.66
+12741  45.3         -280.59  ANOMALY  ALARM  likely: T2 0.77, T3 0.70
+12743  45.3         -286.63  ANOMALY  ALARM  likely: T2 0.71, T3 0.66
+12745  45.2         -350.54  ANOMALY  ALARM  likely: T2 0.72, T3 0.63
+12746  45.4         -307.88  ANOMALY  ALARM  likely: T2 0.73, T3 0.66
+12748  45.4         -299.75  ANOMALY  ALARM  likely: T2 0.75, T3 0.69
+12750  45.3         -280.50  ANOMALY  ALARM  likely: T2 0.73, T3 0.69
+12752  45.2         -321.67  ANOMALY  ALARM  likely: T2 0.69, T3 0.67
+12753  44.9         -285.46  ANOMALY  ALARM  likely: T2 0.71, T3 0.67
+12755  45.0         -274.29  ANOMALY  ALARM  likely: T2 0.72, T3 0.67
+12757  45.3         -280.94  ANOMALY  ALARM  likely: T2 0.72, T3 0.64
+12759  45.0         -334.41  ANOMALY  ALARM  likely: T2 0.70, T3 0.68
+12760  45.0         -339.12  ANOMALY  ALARM  likely: T2 0.70, T3 0.65
+12762  45.4         -288.90  ANOMALY  ALARM  likely: T2 0.74, T3 0.68
+12764  44.9         -275.31  ANOMALY  ALARM  likely: T2 0.75, T3 0.70
+12766  45.0         -285.76  ANOMALY  ALARM  likely: T2 0.72, T3 0.67
+12768  45.2         -360.47  ANOMALY  ALARM  likely: T2 0.70, T3 0.62
+12769  45.2         -302.76  ANOMALY  ALARM  likely: T2 0.73, T3 0.68
+12771  45.2         -298.06  ANOMALY  ALARM  likely: T2 0.71, T3 0.63
+12773  44.8         -293.20  ANOMALY  ALARM  likely: T2 0.71, T3 0.64
+12775  44.5         -337.04  ANOMALY  ALARM  likely: T2 0.70, T3 0.65
+12776  45.2         -304.81  ANOMALY  ALARM  likely: T2 0.74, T3 0.62
+12778  45.2         -281.83  ANOMALY  ALARM  likely: T2 0.72, T3 0.64
+12780  45.0         -287.45  ANOMALY  ALARM  likely: T2 0.71, T3 0.64
+12782  45.0         -308.94  ANOMALY  ALARM  likely: T2 0.71, T3 0.65
+12783  45.5         -310.03  ANOMALY  ALARM  likely: T2 0.71, T3 0.60
+12785  45.2         -295.30  ANOMALY  ALARM  likely: T2 0.73, T3 0.60
+12787  45.3         -305.94  ANOMALY  ALARM  likely: T2 0.71, T3 0.61
+12789  45.2         -284.21  ANOMALY  ALARM  likely: T2 0.70, T3 0.60
+12791  45.4         -332.48  ANOMALY  ALARM  likely: T2 0.73, T3 0.60
+12792  45.2         -270.13  ANOMALY  ALARM  likely: T2 0.76, T3 0.65
+12794  45.2         -257.57  ANOMALY  ALARM  likely: T2 0.75, T3 0.67
+12796  45.4         -298.15  ANOMALY  ALARM  likely: T2 0.69, T3 0.59
+12798  45.3         -318.89  ANOMALY  ALARM  likely: T2 0.69, T3 0.60
+12799  44.9         -297.93  ANOMALY  ALARM  likely: T2 0.71, T3 0.61
+12801  45.2         -277.77  ANOMALY  ALARM  likely: T2 0.72, T3 0.61
+12803  45.3         -266.18  ANOMALY  ALARM  likely: T2 0.69, T3 0.60
+12805  45.2         -283.29  ANOMALY  ALARM  likely: T2 0.67, T3 0.60
+12806  44.9         -279.84  ANOMALY  ALARM  likely: T2 0.70, T3 0.61
+12808  45.3         -281.44  ANOMALY  ALARM  likely: T2 0.74, T3 0.57
+12810  45.3         -272.43  ANOMALY  ALARM  likely: T2 0.75, T3 0.61
+12812  45.4         -290.58  ANOMALY  ALARM  likely: T2 0.73, T3 0.60
+12814  45.2         -317.20  ANOMALY  ALARM  likely: T2 0.76, T3 0.55
+12815  45.4         -286.26  ANOMALY  ALARM  likely: T2 0.75, T3 0.67
+12817  45.3         -281.88  ANOMALY  ALARM  likely: T2 0.73, T3 0.66
+12819  45.2         -302.71  ANOMALY  ALARM  likely: T2 0.71, T3 0.62
+12821  44.9         -338.46  ANOMALY  ALARM  likely: T2 0.72, T3 0.58
+12822  45.4         -292.17  ANOMALY  ALARM  likely: T2 0.71, T3 0.61
+12824  45.2         -255.65  ANOMALY  ALARM  likely: T2 0.73, T3 0.63
+12826  45.3         -296.09  ANOMALY  ALARM  likely: T2 0.69, T3 0.59
+12829  45.4         -653.28  ANOMALY  -  likely: T2 0.82
+12830  45.2         -575.24  ANOMALY  -  likely: T2 0.83
+12832  45.0         -521.02  ANOMALY  ALARM  likely: T2 0.83
+12834  44.9         -560.55  ANOMALY  ALARM  likely: T2 0.83
+12836  45.2         -559.93  ANOMALY  ALARM  likely: T2 0.85
+12837  44.9          -24.31  ANOMALY  ALARM  likely: T2 0.97, T3 0.51
+12839  45.3          -11.44  normal   ALARM
+12841  45.5          -17.21  ANOMALY  ALARM  likely: T2 0.97, T3 0.58
+12843  45.3          -12.10  normal   ALARM
+12845  45.2         -639.61  ANOMALY  ALARM  likely: T2 1.00, T3 0.69
+12847  44.8         -602.30  ANOMALY  ALARM  likely: T2 1.00, T3 0.68
+12849  45.0         -624.75  ANOMALY  ALARM  likely: T2 1.00, T3 0.68
+12850  45.3         -584.93  ANOMALY  ALARM  likely: T2 1.00, T3 0.70
+12852  45.3         -561.35  ANOMALY  ALARM  likely: T2 0.99, T3 0.70
+12854  45.3          -16.94  ANOMALY  ALARM  likely: T2 0.97, T3 0.53
+12856  45.3          -12.76  normal   ALARM
+12858  44.7          -10.58  normal   ALARM
+12860  45.4          -11.56  normal   -
+12862  45.2           -9.57  normal   -
+12864  45.2          -11.79  normal   -
+12865  45.2           -9.81  normal   -
+12867  45.2           -9.27  normal   -
+12869  45.2         -635.36  ANOMALY  -  likely: T2 0.89
+12871  44.9         -629.56  ANOMALY  -  likely: T2 0.98, T3 0.54
+12873  45.3         -611.00  ANOMALY  ALARM  likely: T2 0.99, T3 0.65
+12875  45.2         -558.35  ANOMALY  ALARM  likely: T2 1.00, T3 0.71
+12877  45.2          -11.82  normal   ALARM
+12878  45.3          -12.94  normal   ALARM
+12880  45.3           -9.78  normal   -
+12882  44.9          -10.32  normal   -
+12884  44.8          -18.94  ANOMALY  -  likely: T2 0.98, T3 0.64
+12886  45.3         -572.19  ANOMALY  -  likely: T2 1.00, T3 0.59
+12888  44.8         -546.35  ANOMALY  ALARM  likely: T2 0.99, T3 0.60
+12890  45.0         -594.83  ANOMALY  ALARM  likely: T2 0.99, T3 0.58
+12892  45.0         -623.58  ANOMALY  ALARM  likely: T2 1.00, T3 0.68
+12893  45.3         -569.60  ANOMALY  ALARM  likely: T2 1.00, T3 0.71
+12895  44.8         -481.90  ANOMALY  ALARM  likely: T2 0.99, T3 0.69
+12897  45.2         -493.32  ANOMALY  ALARM  likely: T2 0.99, T3 0.50
+12899  45.2         -505.02  ANOMALY  ALARM  likely: T2 0.86
+12901  45.4          -23.83  ANOMALY  ALARM  likely: T2 0.97
+12903  45.0          -12.30  normal   ALARM
+12905  45.3          -12.62  normal   ALARM
+12906  45.2           -9.81  normal   -
+12908  45.0          -22.10  ANOMALY  -  likely: T2 0.98, T3 0.63
+12910  44.9         -584.35  ANOMALY  -  likely: T2 0.99, T3 0.61
+12912  45.3         -582.57  ANOMALY  ALARM  likely: T2 0.99, T3 0.60
+12914  45.2         -505.13  ANOMALY  ALARM  likely: T2 0.99, T3 0.60
+12916  45.3         -586.79  ANOMALY  ALARM  likely: T2 0.99, T3 0.59
+12918  45.0          -14.48  normal   ALARM
+12920  44.9          -14.71  normal   ALARM
+12921  44.9          -10.12  normal   -
+12923  45.2           -8.06  normal   -
+12925  44.9           -8.28  normal   -
+12927  45.0          -13.49  normal   -
+12929  45.2           -9.50  normal   -
+12931  45.2          -10.25  normal   -
+12933  45.3         -728.53  ANOMALY  -  likely: T2 0.92
+12934  45.3         -657.49  ANOMALY  -  likely: T2 0.99, T3 0.59
+12936  45.2         -594.52  ANOMALY  ALARM  likely: T2 0.99, T3 0.61
+12938  45.2         -563.08  ANOMALY  ALARM  likely: T2 0.99, T3 0.65
+12940  45.2         -581.67  ANOMALY  ALARM  likely: T2 0.99, T3 0.65
+12942  44.9          -13.24  normal   ALARM
+12944  45.4          -13.05  normal   ALARM
+12946  44.8          -12.90  normal   -
+12948  45.2          -29.04  ANOMALY  -  likely: T2 0.97, T3 0.65
+12949  44.9         -644.00  ANOMALY  -  likely: T2 1.00, T3 0.65
+12951  45.0         -563.49  ANOMALY  ALARM  likely: T2 0.99, T3 0.61
+12953  45.3         -555.41  ANOMALY  ALARM  likely: T2 0.99, T3 0.55
+12955  45.2         -526.02  ANOMALY  ALARM  likely: T2 0.99, T3 0.57
+12957  45.2         -528.24  ANOMALY  ALARM  likely: T2 0.99, T3 0.70
+12959  44.9         -555.52  ANOMALY  ALARM  likely: T2 1.00, T3 0.80
+12961  45.2         -640.61  ANOMALY  ALARM  likely: T2 0.99, T3 0.75
+12963  45.0         -631.73  ANOMALY  ALARM  likely: T2 0.84
+12964  45.0         -630.91  ANOMALY  ALARM  likely: T2 0.87
+12966  45.0          -11.63  normal   ALARM
+12968  45.0          -10.96  normal   ALARM
+12970  45.3          -18.54  ANOMALY  ALARM  likely: T2 0.96, T3 0.56
+12972  45.0          -60.21  ANOMALY  ALARM  likely: T2 0.95, T3 0.63
+12974  45.4         -567.30  ANOMALY  ALARM  likely: T2 1.00, T3 0.61
+12976  45.4         -551.06  ANOMALY  ALARM  likely: T2 0.99, T3 0.62
+12978  45.0         -604.39  ANOMALY  ALARM  likely: T2 0.99, T3 0.66
+12980  45.2         -704.05  ANOMALY  ALARM  likely: T2 0.99, T3 0.57
+12981  44.8          -20.66  ANOMALY  ALARM  likely: T2 0.95, T3 0.63
+12983  45.3          -11.52  normal   ALARM
+12985  44.9          -14.34  normal   ALARM
+12987  44.9          -10.48  normal   -
+12989  45.3           -8.62  normal   -
+12991  45.0          -10.04  normal   -
+12993  45.0          -11.30  normal   -
+12995  45.3           -6.84  normal   -
+12996  45.3          -43.34  ANOMALY  -  likely: none of T1-T4 (unknown cause)
+12998  45.0         -632.28  ANOMALY  -  likely: T2 0.93
+13000  44.9         -612.47  ANOMALY  ALARM  likely: T2 0.99, T3 0.58
+13002  45.2         -545.52  ANOMALY  ALARM  likely: T2 0.99, T3 0.60
+13004  45.3         -664.57  ANOMALY  ALARM  likely: T2 0.99, T3 0.62
+13006  45.0          -11.27  normal   ALARM
+13008  45.3           -9.26  normal   ALARM
+13010  44.9          -11.69  normal   -
+13012  45.3          -48.38  ANOMALY  -  likely: T2 0.98, T3 0.53
+13013  45.0         -705.14  ANOMALY  -  likely: T2 1.00, T3 0.66
+13015  45.0         -627.12  ANOMALY  ALARM  likely: T2 0.99, T3 0.66
+13017  44.9         -582.26  ANOMALY  ALARM  likely: T2 0.99, T3 0.64
+13019  45.2         -581.27  ANOMALY  ALARM  likely: T2 0.99, T3 0.64
+13021  45.5         -619.77  ANOMALY  ALARM  likely: T2 0.99, T3 0.77
+13023  45.3         -554.44  ANOMALY  ALARM  likely: T2 0.98, T3 0.74
+13025  45.0         -560.09  ANOMALY  ALARM  likely: T2 0.98, T3 0.53
+13027  45.3         -660.09  ANOMALY  ALARM  likely: T2 0.88
+13029  45.3          -11.38  normal   ALARM
+13030  45.0          -11.58  normal   ALARM
+13032  45.0           -7.43  normal   -
+13034  45.5          -10.18  normal   -
+13036  45.0          -50.21  ANOMALY  -  likely: T2 0.97, T3 0.61
+13038  44.8         -552.69  ANOMALY  -  likely: T2 0.99, T3 0.62
+13040  45.3         -588.12  ANOMALY  ALARM  likely: T2 0.99, T3 0.62
+13042  45.0         -574.61  ANOMALY  ALARM  likely: T2 1.00, T3 0.61
+13044  44.9         -730.61  ANOMALY  ALARM  likely: T2 1.00, T3 0.64
+13045  44.7          -13.45  normal   ALARM
+13047  44.9           -9.93  normal   ALARM
+13049  45.4           -9.21  normal   -
+13051  45.2           -9.13  normal   -
+13053  45.0           -9.30  normal   -
+13055  45.0           -9.77  normal   -
+13057  45.2           -7.99  normal   -
+13059  44.9          -12.65  normal   -
+13061  45.0         -697.73  ANOMALY  -  likely: T2 0.91
+13062  45.3         -652.75  ANOMALY  -  likely: T2 0.99, T3 0.58
+13064  45.0         -586.75  ANOMALY  ALARM  likely: T2 0.99, T3 0.63
+13066  45.0         -625.62  ANOMALY  ALARM  likely: T2 0.99, T3 0.71
+13068  44.9         -667.52  ANOMALY  ALARM  likely: T2 0.99, T3 0.73
+13070  45.4          -10.13  normal   ALARM
+13072  44.8           -7.98  normal   ALARM
+13074  45.2          -10.13  normal   -
+13076  45.0          -56.29  ANOMALY  -  likely: T2 0.97, T3 0.62
+13078  45.0         -667.87  ANOMALY  -  likely: T2 1.00, T3 0.71
+13079  45.2         -586.58  ANOMALY  ALARM  likely: T2 0.99, T3 0.68
+13081  45.4         -551.41  ANOMALY  ALARM  likely: T2 0.99, T3 0.68
+13083  45.0         -502.63  ANOMALY  ALARM  likely: T2 0.99, T3 0.56
+13085  44.8         -533.92  ANOMALY  ALARM  likely: T2 0.99, T3 0.72
+13087  44.9         -517.09  ANOMALY  ALARM  likely: T2 0.99, T3 0.78
+13089  45.2         -547.59  ANOMALY  ALARM  likely: T2 0.99, T3 0.53
+13091  45.4         -573.28  ANOMALY  ALARM  likely: T2 0.87
+13093  44.8          -13.81  normal   ALARM
+13094  44.9          -13.38  normal   ALARM
+13096  45.0           -9.00  normal   -
+13098  45.0           -9.65  normal   -
+13100  44.8          -93.04  ANOMALY  -  likely: T2 0.96, T3 0.59
+13102  45.3         -618.87  ANOMALY  -  likely: T2 0.99, T3 0.58
+13104  45.2         -555.25  ANOMALY  ALARM  likely: T2 0.99, T3 0.60
+13106  45.2         -626.23  ANOMALY  ALARM  likely: T2 1.00, T3 0.63
+13108  45.0         -777.41  ANOMALY  ALARM  likely: T2 1.00, T3 0.67
+13110  44.9          -11.11  normal   ALARM
+13111  45.4          -15.71  ANOMALY  ALARM  likely: T2 0.97, T3 0.63
+13113  45.3          -13.31  normal   ALARM
+13115  45.0          -13.46  normal   -
+13117  44.9          -10.06  normal   -
+13119  45.0           -8.67  normal   -
+13121  45.2           -7.09  normal   -
+13123  45.2           -7.68  normal   -
+13125  45.2         -690.04  ANOMALY  -  likely: T2 0.92
+13127  44.8         -675.33  ANOMALY  -  likely: T2 0.99, T3 0.59
+13128  45.0         -604.32  ANOMALY  ALARM  likely: T2 1.00, T3 0.65
+13130  45.0         -657.85  ANOMALY  ALARM  likely: T2 0.99, T3 0.70
+13132  44.8         -748.37  ANOMALY  ALARM  likely: T2 0.99, T3 0.70
+13134  44.9          -14.93  normal   ALARM
+13136  44.9          -10.64  normal   ALARM
+13138  45.2           -8.67  normal   -
+13140  44.8          -88.08  ANOMALY  -  likely: T2 0.96, T3 0.56
+13142  44.9         -703.36  ANOMALY  -  likely: T2 1.00, T3 0.69
+13143  44.9         -649.46  ANOMALY  ALARM  likely: T2 1.00, T3 0.70
+13145  45.2         -603.46  ANOMALY  ALARM  likely: T2 0.99, T3 0.65
+13147  45.2         -552.20  ANOMALY  ALARM  likely: T2 0.99, T3 0.62
+13149  45.3         -574.58  ANOMALY  ALARM  likely: T2 0.99, T3 0.69
+13151  45.2         -541.34  ANOMALY  ALARM  likely: T2 0.98, T3 0.65
+13153  45.2         -538.65  ANOMALY  ALARM  likely: T1 0.52, T2 1.00
+13155  45.0         -559.07  ANOMALY  ALARM  likely: T2 0.88
+13157  45.0          -12.06  normal   ALARM
+13159  45.2           -8.01  normal   ALARM
+13160  45.2          -10.92  normal   -
+13162  45.2           -8.09  normal   -
+13164  44.9         -104.68  ANOMALY  -  likely: T2 0.97, T3 0.59
+13166  45.5         -621.68  ANOMALY  -  likely: T2 0.99, T3 0.61
+13168  44.9         -540.18  ANOMALY  ALARM  likely: T2 0.99, T3 0.57
+13170  45.3         -571.71  ANOMALY  ALARM  likely: T2 1.00, T3 0.57
+13172  45.2         -792.08  ANOMALY  ALARM  likely: T2 1.00, T3 0.58
+13174  45.3          -11.64  normal   ALARM
+13176  45.2           -8.42  normal   ALARM
+13177  44.8          -10.59  normal   -
+13179  45.2           -9.70  normal   -
+13181  45.0           -8.11  normal   -
+13183  45.3           -8.94  normal   -
+13185  45.2           -8.07  normal   -
+13187  45.2           -6.48  normal   -
+13189  44.7         -662.33  ANOMALY  -  likely: T2 0.92
+13191  44.5         -667.98  ANOMALY  -  likely: T2 0.99, T3 0.54
+13192  45.3         -625.56  ANOMALY  ALARM  likely: T2 0.99, T3 0.65
+13194  45.0         -561.21  ANOMALY  ALARM  likely: T2 0.99, T3 0.69
+13196  44.8         -720.28  ANOMALY  ALARM  likely: T2 1.00, T3 0.65
+13198  45.0          -15.74  ANOMALY  ALARM  likely: T2 0.97, T3 0.51
+13200  45.0          -18.74  ANOMALY  ALARM  likely: T2 0.97, T3 0.51
+13202  45.2           -8.26  normal   ALARM
+13204  45.3          -69.63  ANOMALY  ALARM  likely: T2 0.96, T3 0.56
+13206  45.2         -638.71  ANOMALY  ALARM  likely: T2 0.99, T3 0.59
+13208  45.2         -645.74  ANOMALY  ALARM  likely: T2 0.99, T3 0.62
+13209  44.8         -616.43  ANOMALY  ALARM  likely: T2 0.99, T3 0.62
+13211  45.2         -575.38  ANOMALY  ALARM  likely: T2 0.99, T3 0.58
+13213  44.9         -602.35  ANOMALY  ALARM  likely: T2 0.99, T3 0.72
+13215  44.9         -559.94  ANOMALY  ALARM  likely: T2 0.99, T3 0.70
+13217  44.9         -553.20  ANOMALY  ALARM  likely: T1 0.51, T2 0.99
+13219  45.2         -532.27  ANOMALY  ALARM  likely: T2 0.88
+13221  45.2           -9.30  normal   ALARM
+13223  44.9           -9.57  normal   ALARM
+13225  45.2           -7.45  normal   -
+13226  44.9           -6.84  normal   -
+13228  45.4          -90.34  ANOMALY  -  likely: T2 1.00, T3 0.71
+13230  44.8         -641.42  ANOMALY  -  likely: T2 0.99, T3 0.70
+13232  45.0         -542.56  ANOMALY  ALARM  likely: T2 0.99, T3 0.61
+13234  45.0         -605.64  ANOMALY  ALARM  likely: T2 0.99, T3 0.64
+13236  45.2         -815.90  ANOMALY  ALARM  likely: T2 1.00, T3 0.53
+13238  45.2          -11.20  normal   ALARM
+13240  45.4           -9.62  normal   ALARM
+13241  45.4           -7.59  normal   -
+13243  45.0           -9.60  normal   -
+13245  44.9           -7.54  normal   -
+13247  44.9           -6.74  normal   -
+13249  45.0          -10.09  normal   -
+13251  45.0           -9.87  normal   -
+13253  45.3         -607.32  ANOMALY  -  likely: T2 0.91
+13255  44.9         -601.98  ANOMALY  -  likely: T2 0.99, T3 0.50
+13257  45.0         -645.30  ANOMALY  ALARM  likely: T2 0.99, T3 0.63
+13258  45.0         -598.84  ANOMALY  ALARM  likely: T2 1.00, T3 0.51
+13260  44.9         -822.24  ANOMALY  ALARM  likely: T2 1.00, T3 0.62
+13262  44.9          -11.32  normal   ALARM
+13264  45.0          -11.70  normal   ALARM
+13266  45.0          -11.70  normal   -
+13268  44.9          -85.83  ANOMALY  -  likely: T1 0.50, T2 0.98
+13270  44.9         -608.75  ANOMALY  -  likely: T2 0.99, T3 0.53
+13272  45.0         -639.44  ANOMALY  ALARM  likely: T2 1.00, T3 0.52
+13274  45.2         -589.71  ANOMALY  ALARM  likely: T2 0.99, T3 0.50
+13275  45.2         -561.37  ANOMALY  ALARM  likely: T1 0.54, T2 0.99
+13277  44.9         -563.40  ANOMALY  ALARM  likely: T2 0.99, T3 0.71
+13279  45.6         -552.26  ANOMALY  ALARM  likely: T2 0.99, T3 0.51
+13281  44.9         -574.72  ANOMALY  ALARM  likely: T1 0.57, T2 0.98
+13283  44.9         -598.25  ANOMALY  ALARM  likely: T2 0.91
+13285  44.7          -10.31  normal   ALARM
+13287  44.9          -16.97  ANOMALY  ALARM  likely: T2 0.97, T3 0.52
+13289  44.9          -12.03  normal   ALARM
+13290  45.0           -8.93  normal   -
+13292  45.3         -101.55  ANOMALY  -  likely: T2 0.97, T3 0.57
+13294  44.9         -610.93  ANOMALY  ALARM  likely: T2 0.99, T3 0.66
+13296  45.0         -598.76  ANOMALY  ALARM  likely: T2 0.99, T3 0.67
+13298  45.3         -517.77  ANOMALY  ALARM  likely: T2 0.99, T3 0.64
+13300  45.0         -872.99  ANOMALY  ALARM  likely: T1 0.51, T2 1.00
+13302  45.2          -10.10  normal   ALARM
+13304  45.2          -10.60  normal   ALARM
+13306  45.0           -9.43  normal   -
+13307  45.2          -10.03  normal   -
+13309  45.0           -7.84  normal   -
+13311  44.9           -9.92  normal   -
+13313  45.0          -10.54  normal   -
+13315  44.9           -7.63  normal   -
+13317  44.8         -663.02  ANOMALY  -  likely: T2 0.91
+13319  45.2         -602.17  ANOMALY  -  likely: T2 0.99, T3 0.55
+13321  45.3         -608.97  ANOMALY  ALARM  likely: T2 0.99, T3 0.64
+13323  44.8         -608.34  ANOMALY  ALARM  likely: T2 0.99, T3 0.59
+13324  45.4         -836.47  ANOMALY  ALARM  likely: T2 1.00, T3 0.62
+13326  44.9           -7.59  normal   ALARM
+13328  45.3           -8.65  normal   ALARM
+13330  44.7           -7.13  normal   -
+13332  45.3         -115.09  ANOMALY  -  likely: T2 0.98
+13334  44.8         -624.84  ANOMALY  -  likely: T2 0.99, T3 0.60
+13336  45.3         -618.23  ANOMALY  ALARM  likely: T2 0.99, T3 0.53
+13338  44.9         -631.69  ANOMALY  ALARM  likely: T2 0.99, T3 0.59
+13339  45.0         -541.91  ANOMALY  ALARM  likely: T2 0.99, T3 0.55
+13341  45.4         -622.41  ANOMALY  ALARM  likely: T2 0.99, T3 0.74
+13343  45.0         -578.32  ANOMALY  ALARM  likely: T2 0.99, T3 0.76
+13345  45.3         -492.14  ANOMALY  ALARM  likely: T2 0.98
+13347  45.2         -541.94  ANOMALY  ALARM  likely: T2 0.89
+13349  45.3          -15.54  ANOMALY  ALARM  likely: T2 0.97, T3 0.55
+13351  45.0           -8.94  normal   ALARM
+13353  45.0           -8.90  normal   ALARM
+13355  45.3           -8.21  normal   -
+13356  44.8         -132.79  ANOMALY  -  likely: T2 0.99, T3 0.72
+13358  45.3         -669.83  ANOMALY  -  likely: T2 0.99, T3 0.69
+13360  44.9         -600.17  ANOMALY  ALARM  likely: T2 0.99, T3 0.70
+13362  44.9         -589.65  ANOMALY  ALARM  likely: T2 0.99, T3 0.66
+13364  45.0         -887.06  ANOMALY  ALARM  likely: T2 1.00, T3 0.53
+13366  45.0          -12.30  normal   ALARM
+13368  45.3           -9.37  normal   ALARM
+13370  45.0          -10.29  normal   -
+13372  45.2          -11.77  normal   -
+13373  45.2          -11.02  normal   -
+13375  44.9           -7.37  normal   -
+13377  45.2           -8.05  normal   -
+13379  45.3           -7.92  normal   -
+13381  44.5         -682.41  ANOMALY  -  likely: T2 0.92
+13383  45.0         -652.83  ANOMALY  -  likely: T2 0.99, T3 0.59
+13385  45.0         -604.21  ANOMALY  ALARM  likely: T2 1.00, T3 0.63
+13387  44.9         -665.12  ANOMALY  ALARM  likely: T2 1.00, T3 0.68
+13388  45.4         -939.48  ANOMALY  ALARM  likely: T2 1.00, T3 0.58
+13390  44.9           -8.03  normal   ALARM
+13392  45.2          -10.98  normal   ALARM
+13394  44.9           -7.91  normal   -
+13396  45.2         -145.71  ANOMALY  -  likely: T2 1.00, T3 0.64
+13398  44.9         -624.77  ANOMALY  -  likely: T2 1.00, T3 0.60
+13400  45.2         -612.89  ANOMALY  ALARM  likely: T2 0.99, T3 0.64
+13402  45.2         -630.49  ANOMALY  ALARM  likely: T2 0.99, T3 0.65
+13404  44.8         -580.13  ANOMALY  ALARM  likely: T2 0.99, T3 0.64
+13405  45.0         -617.43  ANOMALY  ALARM  likely: T2 0.99, T3 0.78
+13407  45.2         -623.17  ANOMALY  ALARM  likely: T2 0.98, T3 0.71
+13409  45.0         -559.75  ANOMALY  ALARM  likely: T1 0.50, T2 0.98
+13411  45.0         -514.03  ANOMALY  ALARM  likely: T2 0.88
+13413  45.0          -13.29  normal   ALARM
+13415  44.9          -10.98  normal   ALARM
+13417  44.8           -9.29  normal   -
+13419  44.8           -7.48  normal   -
+13421  45.2         -688.22  ANOMALY  -  likely: T2 0.99, T3 0.63
+13422  45.0         -614.37  ANOMALY  -  likely: T2 0.99, T3 0.63
+13424  45.0         -643.00  ANOMALY  ALARM  likely: T2 0.99, T3 0.67
+13426  45.2         -577.18  ANOMALY  ALARM  likely: T2 0.99, T3 0.69
+13428  45.3        -1017.47  ANOMALY  ALARM  likely: T2 1.00, T3 0.58
+13430  45.2          -12.33  normal   ALARM
+13432  45.0          -11.11  normal   ALARM
+13434  45.2           -8.50  normal   -
+13436  44.9           -6.66  normal   -
+13437  44.7           -7.22  normal   -
+13439  45.2           -8.32  normal   -
+13441  44.9           -9.32  normal   -
+13443  45.0           -8.30  normal   -
+13445  45.2         -626.90  ANOMALY  -  likely: T2 0.92
+13447  44.8         -529.38  ANOMALY  -  likely: T2 0.99, T3 0.55
+13449  45.3         -633.34  ANOMALY  ALARM  likely: T2 1.00, T3 0.68
+13451  44.7         -627.95  ANOMALY  ALARM  likely: T2 0.99, T3 0.61
+13453  45.2          -17.45  ANOMALY  ALARM  likely: T2 0.96, T3 0.62
+13454  45.0          -11.52  normal   ALARM
+13456  45.5          -10.27  normal   ALARM
+13458  45.0          -10.08  normal   -
+13460  44.8         -216.27  ANOMALY  -  likely: T2 0.98, T3 0.62
+13462  45.2         -583.05  ANOMALY  -  likely: T2 0.99, T3 0.70
+13464  44.9         -594.25  ANOMALY  ALARM  likely: T2 0.99, T3 0.68
+13466  45.0         -605.50  ANOMALY  ALARM  likely: T2 0.99, T3 0.67
+13468  45.5         -604.30  ANOMALY  ALARM  likely: T2 0.99, T3 0.65
+13470  44.8         -630.10  ANOMALY  ALARM  likely: T2 0.99, T3 0.79
+13471  44.9         -545.38  ANOMALY  ALARM  likely: T2 0.99, T3 0.77
+13473  45.2         -560.83  ANOMALY  ALARM  likely: T2 0.99, T3 0.52
+13475  45.0         -527.30  ANOMALY  ALARM  likely: T2 0.87
+13477  45.0          -17.03  ANOMALY  ALARM  likely: T2 0.97, T3 0.51
+13479  44.8          -14.08  normal   ALARM
+13481  45.0          -11.42  normal   ALARM
+13483  45.0          -10.88  normal   -
+13485  45.2         -689.40  ANOMALY  -  likely: T2 1.00, T3 0.73
+13486  45.3         -607.89  ANOMALY  -  likely: T2 0.99, T3 0.71
+13488  44.9         -574.77  ANOMALY  ALARM  likely: T2 0.99, T3 0.70
+13490  45.0         -502.73  ANOMALY  ALARM  likely: T2 0.99, T3 0.64
+13492  45.0        -1083.78  ANOMALY  ALARM  likely: T2 1.00, T3 0.57
+13494  45.0          -13.60  normal   ALARM
+13496  45.2           -9.59  normal   ALARM
+13498  44.9           -7.91  normal   -
+13500  45.3           -8.34  normal   -
+13502  44.8           -6.75  normal   -
+13503  44.9           -7.55  normal   -
+13505  45.0           -7.85  normal   -
+13507  44.9          -10.65  normal   -
+13509  44.8         -572.98  ANOMALY  -  likely: T2 0.91
+13511  45.0         -570.18  ANOMALY  -  likely: T2 0.99, T3 0.57
+13513  45.3         -523.70  ANOMALY  ALARM  likely: T2 0.99, T3 0.62
+13515  45.0         -548.54  ANOMALY  ALARM  likely: T2 1.00, T3 0.65
+13517  45.0          -18.32  ANOMALY  ALARM  likely: T2 0.96, T3 0.57
+13519  45.2           -9.89  normal   ALARM
+13520  45.4          -12.02  normal   ALARM
+13522  45.2          -11.72  normal   -
+13524  45.5         -183.34  ANOMALY  -  likely: T2 0.95, T3 0.61
+13526  45.2         -594.86  ANOMALY  -  likely: T2 0.99, T3 0.72
+13528  45.0         -538.43  ANOMALY  ALARM  likely: T2 0.99, T3 0.68
+13530  45.4         -515.06  ANOMALY  ALARM  likely: T2 1.00, T3 0.69
+13532  45.2         -581.77  ANOMALY  ALARM  likely: T2 0.99, T3 0.69
+13534  45.3         -610.65  ANOMALY  ALARM  likely: T2 1.00, T3 0.76
+13535  45.2         -563.66  ANOMALY  ALARM  likely: T2 1.00, T3 0.82
+13537  45.0         -505.65  ANOMALY  ALARM  likely: T2 0.99, T3 0.59
+13539  45.3         -511.01  ANOMALY  ALARM  likely: T2 0.89
+13541  44.8          -26.84  ANOMALY  ALARM  likely: T2 0.97, T3 0.54
+13543  45.2          -15.54  ANOMALY  ALARM  likely: T2 0.97, T3 0.51
+13545  44.8          -11.66  normal   ALARM
+13547  44.9          -11.09  normal   ALARM
+13549  45.0         -651.61  ANOMALY  ALARM  likely: T2 1.00, T3 0.63
+13551  45.0         -606.25  ANOMALY  ALARM  likely: T2 1.00, T3 0.61
+13552  45.2         -564.42  ANOMALY  ALARM  likely: T2 1.00, T3 0.65
+13554  45.2         -548.52  ANOMALY  ALARM  likely: T2 0.99, T3 0.61
+13556  45.0        -1003.51  ANOMALY  ALARM  likely: T2 1.00, T3 0.67
+13558  45.6          -17.54  ANOMALY  ALARM  likely: T2 0.98, T3 0.51
+13560  44.9           -9.95  normal   ALARM
+13562  45.2           -9.22  normal   ALARM
+13564  45.2           -8.45  normal   -
+13566  45.0           -9.59  normal   -
+13568  45.2          -13.16  normal   -
+13569  45.0           -8.89  normal   -
+13571  45.2           -7.79  normal   -
+13573  45.3         -668.06  ANOMALY  -  likely: T2 0.89
+13575  45.2         -554.16  ANOMALY  -  likely: T2 0.98
+13577  45.2         -598.62  ANOMALY  ALARM  likely: T2 0.99, T3 0.55
+13579  45.2         -549.84  ANOMALY  ALARM  likely: T2 0.99, T3 0.57
+13582  44.9         -444.51  ANOMALY  -  likely: T2 0.54, T3 0.59
+13583  45.0         -381.19  ANOMALY  -  likely: T3 0.66
+13585  44.7         -364.58  ANOMALY  ALARM  likely: T3 0.70
+13587  44.9         -370.97  ANOMALY  ALARM  likely: T3 0.67
+13589  44.9         -381.42  ANOMALY  ALARM  likely: T3 0.78
+13591  45.0         -395.73  ANOMALY  ALARM  likely: T3 0.89
+13593  45.2         -409.12  ANOMALY  ALARM  likely: T3 0.91
+13595  45.0         -379.02  ANOMALY  ALARM  likely: T3 0.67
+13597  45.0         -397.71  ANOMALY  ALARM  likely: T3 0.74
+13598  45.4         -351.01  ANOMALY  ALARM  likely: T3 0.91
+13600  44.5         -353.96  ANOMALY  ALARM  likely: T3 0.92
+13602  45.3         -306.64  ANOMALY  ALARM  likely: T3 0.92
+13604  45.2         -321.67  ANOMALY  ALARM  likely: T3 1.00
+13606  45.2         -363.64  ANOMALY  ALARM  likely: T3 0.98
+13608  45.2         -397.93  ANOMALY  ALARM  likely: T3 0.99
+13610  45.2         -387.07  ANOMALY  ALARM  likely: T3 1.00
+13612  45.3         -357.26  ANOMALY  ALARM  likely: T3 0.99
+13613  45.3         -384.29  ANOMALY  ALARM  likely: T3 1.00
+13615  45.2         -378.38  ANOMALY  ALARM  likely: T3 1.00
+13617  45.5         -336.44  ANOMALY  ALARM  likely: T3 1.00
+13619  45.6         -305.77  ANOMALY  ALARM  likely: T3 0.93
+13621  44.9         -314.12  ANOMALY  ALARM  likely: T3 0.98
+13623  45.5         -357.96  ANOMALY  ALARM  likely: T3 0.98
+13625  45.2         -364.83  ANOMALY  ALARM  likely: T3 0.99
+13627  45.3         -401.81  ANOMALY  ALARM  likely: T3 0.98
+13629  45.2         -402.82  ANOMALY  ALARM  likely: T3 0.96
+13630  45.0         -350.74  ANOMALY  ALARM  likely: T3 0.99
+13632  45.3         -352.30  ANOMALY  ALARM  likely: T3 1.00
+13634  45.2         -355.00  ANOMALY  ALARM  likely: T3 1.00
+13636  45.2         -334.78  ANOMALY  ALARM  likely: T3 0.98
+13638  45.2         -334.31  ANOMALY  ALARM  likely: T3 0.99
+13640  45.5         -351.36  ANOMALY  ALARM  likely: T3 0.99
+13642  45.3         -352.21  ANOMALY  ALARM  likely: T3 1.00
+13644  45.3         -397.87  ANOMALY  ALARM  likely: T3 0.93
+13646  45.0         -393.92  ANOMALY  ALARM  likely: T3 1.00
+13647  45.3         -364.86  ANOMALY  ALARM  likely: T3 1.00
+13649  45.3         -346.40  ANOMALY  ALARM  likely: T3 0.99
+13651  45.3         -324.24  ANOMALY  ALARM  likely: T3 0.98
+13653  44.9         -343.14  ANOMALY  ALARM  likely: T3 1.00
+13655  45.5         -371.98  ANOMALY  ALARM  likely: T3 0.99
+13657  45.3         -361.05  ANOMALY  ALARM  likely: T3 1.00
+13659  45.3         -368.26  ANOMALY  ALARM  likely: T3 0.99
+13661  45.0         -340.85  ANOMALY  ALARM  likely: T3 0.99
+13662  45.4         -362.14  ANOMALY  ALARM  likely: T3 0.99
+13664  45.3         -339.18  ANOMALY  ALARM  likely: T3 1.00
+13666  45.3         -338.87  ANOMALY  ALARM  likely: T3 0.99
+13668  45.2         -309.20  ANOMALY  ALARM  likely: T3 0.97
+13670  45.3         -287.84  ANOMALY  ALARM  likely: T3 0.97
+13672  45.4         -360.59  ANOMALY  ALARM  likely: T3 0.96
+13674  45.4         -347.26  ANOMALY  ALARM  likely: T3 0.94
+13676  45.0         -352.34  ANOMALY  ALARM  likely: T3 0.93
+13678  44.9         -385.80  ANOMALY  ALARM  likely: T3 0.87
+13679  45.4         -336.41  ANOMALY  ALARM  likely: T3 0.91
+13681  44.7         -340.70  ANOMALY  ALARM  likely: T3 0.92
+13683  45.8         -319.93  ANOMALY  ALARM  likely: T3 0.91
+13685  45.4         -306.46  ANOMALY  ALARM  likely: T3 0.91
+13687  45.4         -338.19  ANOMALY  ALARM  likely: T3 0.94
+13689  45.0         -322.52  ANOMALY  ALARM  likely: T3 0.97
+13691  45.4         -332.85  ANOMALY  ALARM  likely: T3 0.98
+13693  45.0         -341.79  ANOMALY  ALARM  likely: T3 0.99
+13695  45.5         -339.79  ANOMALY  ALARM  likely: T3 0.93
+13696  45.2         -355.41  ANOMALY  ALARM  likely: T3 0.99
+13698  45.5         -362.66  ANOMALY  ALARM  likely: T3 0.99
+13700  45.0         -309.85  ANOMALY  ALARM  likely: T3 0.93
+13702  45.3         -290.82  ANOMALY  ALARM  likely: T3 0.98
+13704  45.3         -334.98  ANOMALY  ALARM  likely: T3 0.99
+13706  45.3         -347.98  ANOMALY  ALARM  likely: T3 0.99
+13708  45.4         -380.45  ANOMALY  ALARM  likely: T3 0.99
+13710  45.4         -352.37  ANOMALY  ALARM  likely: T3 0.99
+13711  45.5         -384.60  ANOMALY  ALARM  likely: T3 0.99
+13713  45.0         -344.68  ANOMALY  ALARM  likely: T3 1.00
+13715  45.3         -313.72  ANOMALY  ALARM  likely: T3 1.00
+13717  45.0         -311.05  ANOMALY  ALARM  likely: T3 0.99
+13719  45.2         -304.66  ANOMALY  ALARM  likely: T3 0.98
+13721  45.4         -332.38  ANOMALY  ALARM  likely: T3 0.98
+13723  45.0         -316.20  ANOMALY  ALARM  likely: T3 0.99
+13725  45.2         -337.98  ANOMALY  ALARM  likely: T3 0.99
+13727  45.4         -340.85  ANOMALY  ALARM  likely: T3 0.98
+13728  45.3         -335.27  ANOMALY  ALARM  likely: T3 0.97
+13730  45.2         -312.55  ANOMALY  ALARM  likely: T3 0.92
+13732  45.2         -268.69  ANOMALY  ALARM  likely: T3 0.95
+13734  45.3         -314.13  ANOMALY  ALARM  likely: T3 0.98
+13736  45.5         -337.99  ANOMALY  ALARM  likely: T3 0.98
+13738  45.2         -331.44  ANOMALY  ALARM  likely: T3 0.98
+13740  45.4         -347.62  ANOMALY  ALARM  likely: T3 0.99
+13742  45.4         -327.33  ANOMALY  ALARM  likely: T3 0.91
+13744  45.4         -337.02  ANOMALY  ALARM  likely: T3 0.98
+13745  45.5         -364.58  ANOMALY  ALARM  likely: T3 0.99
+13747  45.5         -327.97  ANOMALY  ALARM  likely: T3 0.96
+13749  45.4         -309.10  ANOMALY  ALARM  likely: T3 0.87
+13751  45.3         -308.76  ANOMALY  ALARM  likely: T3 0.93
+13753  45.3         -324.70  ANOMALY  ALARM  likely: T3 0.96
+13755  45.3         -311.03  ANOMALY  ALARM  likely: T3 0.96
+13757  45.6         -356.40  ANOMALY  ALARM  likely: T3 0.98
+13759  45.5         -382.73  ANOMALY  ALARM  likely: T3 0.94
+13760  45.4         -353.46  ANOMALY  ALARM  likely: T3 0.97
+13762  45.4         -340.20  ANOMALY  ALARM  likely: T3 0.95
+13764  45.2         -321.99  ANOMALY  ALARM  likely: T3 0.95
+13766  45.2         -295.86  ANOMALY  ALARM  likely: T3 0.98
+13768  45.0         -318.46  ANOMALY  ALARM  likely: T3 0.98
+13770  45.3         -353.11  ANOMALY  ALARM  likely: T3 1.00
+13772  45.2         -368.62  ANOMALY  ALARM  likely: T3 1.00
+13774  45.0         -369.00  ANOMALY  ALARM  likely: T3 0.98
+13776  45.4         -370.93  ANOMALY  ALARM  likely: T3 0.99
+13777  45.4         -332.33  ANOMALY  ALARM  likely: T3 0.99
+13779  45.9         -341.99  ANOMALY  ALARM  likely: T3 0.99
+13781  45.6         -339.71  ANOMALY  ALARM  likely: T3 0.99
+13783  45.5         -335.02  ANOMALY  ALARM  likely: T3 1.00
+13785  45.5         -361.69  ANOMALY  ALARM  likely: T3 0.98
+13787  45.5         -313.61  ANOMALY  ALARM  likely: T3 0.96
+13789  45.2         -333.59  ANOMALY  ALARM  likely: T3 0.98
+13791  45.3         -357.40  ANOMALY  ALARM  likely: T3 0.94
+13793  45.0         -370.35  ANOMALY  ALARM  likely: T3 0.91
+13794  45.6         -360.14  ANOMALY  ALARM  likely: T3 0.94
+13796  45.4         -314.18  ANOMALY  ALARM  likely: T3 0.96
+13798  45.2         -330.06  ANOMALY  ALARM  likely: T3 0.98
+13800  45.3         -295.29  ANOMALY  ALARM  likely: T3 0.87
+13802  45.4         -361.36  ANOMALY  ALARM  likely: T3 0.98
+13804  45.5         -332.04  ANOMALY  ALARM  likely: T3 0.99
+13806  45.5         -391.21  ANOMALY  ALARM  likely: T3 0.99
+13808  45.4         -365.39  ANOMALY  ALARM  likely: T3 0.99
+13809  45.2         -331.64  ANOMALY  ALARM  likely: T3 0.98
+13811  45.4         -351.14  ANOMALY  ALARM  likely: T3 0.98
+13813  45.6         -364.86  ANOMALY  ALARM  likely: T3 0.98
+13815  45.2         -329.34  ANOMALY  ALARM  likely: T3 0.95
+13817  45.5         -318.17  ANOMALY  ALARM  likely: T3 0.96
+13819  45.5         -344.70  ANOMALY  ALARM  likely: T3 0.98
+13821  45.4         -349.69  ANOMALY  ALARM  likely: T3 0.98
+13823  45.3         -363.72  ANOMALY  ALARM  likely: T3 0.98
+13825  45.3         -365.25  ANOMALY  ALARM  likely: T3 0.98
+13826  45.6         -332.76  ANOMALY  ALARM  likely: T3 0.97
+13828  45.4         -354.29  ANOMALY  ALARM  likely: T3 0.99
+13830  45.5         -317.84  ANOMALY  ALARM  likely: T3 0.94
+13832  45.2         -318.64  ANOMALY  ALARM  likely: T3 0.95
+13834  45.5         -312.99  ANOMALY  ALARM  likely: T3 0.95
+13836  45.4         -361.87  ANOMALY  ALARM  likely: T3 0.99
+13838  45.3         -356.52  ANOMALY  ALARM  likely: T3 0.98
+13840  45.4         -366.48  ANOMALY  ALARM  likely: T3 0.98
+13842  45.4         -377.25  ANOMALY  ALARM  likely: T3 0.98
+13843  45.5         -378.26  ANOMALY  ALARM  likely: T3 0.97
+13845  45.4         -345.92  ANOMALY  ALARM  likely: T3 0.98
+13847  45.4         -318.10  ANOMALY  ALARM  likely: T3 0.94
+13849  45.3         -284.40  ANOMALY  ALARM  likely: T3 0.92
+13851  44.9         -317.61  ANOMALY  ALARM  likely: T3 0.99
+13853  45.5         -315.98  ANOMALY  ALARM  likely: T3 0.98
+13855  45.4         -337.53  ANOMALY  ALARM  likely: T3 0.96
+13857  45.5         -353.08  ANOMALY  ALARM  likely: T3 0.97
+13858  45.6         -357.42  ANOMALY  ALARM  likely: T3 0.98
+13860  45.2         -335.05  ANOMALY  ALARM  likely: T3 0.98
+13862  45.4         -321.45  ANOMALY  ALARM  likely: T3 0.96
+13864  45.3         -286.46  ANOMALY  ALARM  likely: T3 0.96
+13866  45.4         -262.70  ANOMALY  ALARM  likely: T3 0.90
+13868  45.4         -312.67  ANOMALY  ALARM  likely: T3 0.98
+13870  45.3         -300.15  ANOMALY  ALARM  likely: T3 0.99
+13872  45.6         -304.72  ANOMALY  ALARM  likely: T3 0.95
+13874  45.4         -352.98  ANOMALY  ALARM  likely: T3 0.97
+13875  45.3         -283.15  ANOMALY  ALARM  likely: T3 0.95
+13877  45.5         -317.35  ANOMALY  ALARM  likely: T3 0.91
+13879  45.8         -291.35  ANOMALY  ALARM  likely: T3 0.88
+13881  45.4         -298.61  ANOMALY  ALARM  likely: T3 0.92
+13883  45.4         -322.56  ANOMALY  ALARM  likely: T3 0.97
+13885  45.4         -303.42  ANOMALY  ALARM  likely: T3 0.98
+13887  45.4         -317.04  ANOMALY  ALARM  likely: T3 0.99
+13889  45.6         -370.63  ANOMALY  ALARM  likely: T3 0.96
+13891  45.3         -320.46  ANOMALY  ALARM  likely: T3 0.95
+13892  45.4         -329.00  ANOMALY  ALARM  likely: T3 0.99
+13894  45.3         -318.31  ANOMALY  ALARM  likely: T3 0.92
+13896  45.4         -270.78  ANOMALY  ALARM  likely: T3 0.91
+13898  45.4         -270.87  ANOMALY  ALARM  likely: T3 0.95
+13900  45.4         -288.71  ANOMALY  ALARM  likely: T3 0.97
+13902  45.8         -283.56  ANOMALY  ALARM  likely: T3 0.93
+13904  45.4         -299.30  ANOMALY  ALARM  likely: T3 0.87
+13906  45.4         -330.30  ANOMALY  ALARM  likely: T3 0.90
+13907  45.5         -314.88  ANOMALY  ALARM  likely: T3 0.91
+13909  45.6         -333.40  ANOMALY  ALARM  likely: T3 0.91
+13911  45.4         -261.83  ANOMALY  ALARM  likely: T3 0.89
+13913  45.5         -278.73  ANOMALY  ALARM  likely: T3 0.87
+13915  45.5         -272.32  ANOMALY  ALARM  likely: T3 0.90
+13917  45.3         -267.41  ANOMALY  ALARM  likely: T3 0.92
+13919  45.3         -329.65  ANOMALY  ALARM  likely: T3 0.95
+13921  45.5         -320.75  ANOMALY  ALARM  likely: T3 0.95
+13923  45.3         -333.88  ANOMALY  ALARM  likely: T3 0.95
+13924  45.4         -320.05  ANOMALY  ALARM  likely: T3 0.98
+13926  45.2         -316.56  ANOMALY  ALARM  likely: T3 0.96
+13928  45.5         -317.32  ANOMALY  ALARM  likely: T3 0.94
+13930  45.5         -322.82  ANOMALY  ALARM  likely: T3 0.97
+13932  45.0         -334.41  ANOMALY  ALARM  likely: T3 0.98
+13934  45.4         -349.55  ANOMALY  ALARM  likely: T3 0.98
+13936  45.2         -343.16  ANOMALY  ALARM  likely: T3 0.99
+13938  45.4         -371.60  ANOMALY  ALARM  likely: T3 0.97
+13940  45.5         -380.25  ANOMALY  ALARM  likely: T3 0.93
+13941  45.3         -343.12  ANOMALY  ALARM  likely: T3 0.99
+13943  45.5         -326.80  ANOMALY  ALARM  likely: T3 0.98
+13945  46.0         -327.49  ANOMALY  ALARM  likely: T3 0.97
+13947  45.5         -323.73  ANOMALY  ALARM  likely: T3 0.96
+13949  45.5         -332.70  ANOMALY  ALARM  likely: T3 0.98
+13951  45.2         -327.04  ANOMALY  ALARM  likely: T3 0.98
+13953  45.4         -344.19  ANOMALY  ALARM  likely: T3 0.98
+13955  45.0         -324.90  ANOMALY  ALARM  likely: T3 0.99
+13956  45.3         -342.85  ANOMALY  ALARM  likely: T3 0.99
+13958  45.6         -343.66  ANOMALY  ALARM  likely: T3 0.99
+13960  45.4         -280.09  ANOMALY  ALARM  likely: T3 0.88
+13962  45.4         -306.03  ANOMALY  ALARM  likely: T3 0.96
+13964  45.4         -315.55  ANOMALY  ALARM  likely: T3 0.94
+13966  45.4         -367.58  ANOMALY  ALARM  likely: T3 0.98
+13968  44.9         -341.90  ANOMALY  ALARM  likely: T3 0.98
+13970  45.5         -365.22  ANOMALY  ALARM  likely: T3 0.96
+13972  45.5         -349.00  ANOMALY  ALARM  likely: T3 0.96
+13973  45.5         -344.24  ANOMALY  ALARM  likely: T3 0.98
+13975  45.4         -298.81  ANOMALY  ALARM  likely: T3 0.97
+13977  45.3         -270.34  ANOMALY  ALARM  likely: T3 0.98
+13979  45.5         -308.07  ANOMALY  ALARM  likely: T3 0.97
+13981  45.6         -263.94  ANOMALY  ALARM  likely: T3 0.95
+13983  45.2         -326.95  ANOMALY  ALARM  likely: T3 0.95
+13985  45.3         -344.64  ANOMALY  ALARM  likely: T3 0.98
+13987  45.6         -357.37  ANOMALY  ALARM  likely: T3 0.93
+13989  45.8         -345.74  ANOMALY  ALARM  likely: T3 0.92
+13990  45.5         -347.43  ANOMALY  ALARM  likely: T3 0.92
+13992  45.0         -327.73  ANOMALY  ALARM  likely: T3 0.88
+13994  45.4         -272.63  ANOMALY  ALARM  likely: T3 0.80
+13996  45.4         -296.39  ANOMALY  ALARM  likely: T3 0.86
+13998  45.5         -308.67  ANOMALY  ALARM  likely: T3 0.94
+14000  45.3         -325.08  ANOMALY  ALARM  likely: T3 0.93
+14002  45.6         -305.59  ANOMALY  ALARM  likely: T3 0.90
+14004  45.4         -335.06  ANOMALY  ALARM  likely: T3 0.93
+14005  45.4         -293.72  ANOMALY  ALARM  likely: T3 0.82
+14007  45.5         -302.65  ANOMALY  ALARM  likely: T3 0.82
+14009  45.2         -291.60  ANOMALY  ALARM  likely: T3 0.94
+14011  45.9         -276.33  ANOMALY  ALARM  likely: T3 0.95
+14013  45.6         -276.14  ANOMALY  ALARM  likely: T3 0.81
+14015  45.5         -296.45  ANOMALY  ALARM  likely: T3 0.89
+14017  45.5         -332.07  ANOMALY  ALARM  likely: T3 0.94
+14019  45.6         -369.58  ANOMALY  ALARM  likely: T3 0.90
+14021  45.5         -352.39  ANOMALY  ALARM  likely: T3 0.94
+14022  45.3         -310.09  ANOMALY  ALARM  likely: T3 0.95
+14024  45.4         -337.86  ANOMALY  ALARM  likely: T3 0.98
+14026  45.6         -297.19  ANOMALY  ALARM  likely: T3 0.94
+14028  45.6         -284.31  ANOMALY  ALARM  likely: T3 0.95
+14030  45.4         -288.96  ANOMALY  ALARM  likely: T3 0.98
+14032  45.5         -311.87  ANOMALY  ALARM  likely: T3 0.99
+14034  45.5         -339.85  ANOMALY  ALARM  likely: T3 0.98
+14036  46.1         -310.60  ANOMALY  ALARM  likely: T3 0.94
+14038  45.3         -333.91  ANOMALY  ALARM  likely: T3 0.96
+14039  45.5         -303.03  ANOMALY  ALARM  likely: T3 0.86
+14041  45.8         -341.49  ANOMALY  ALARM  likely: T3 0.95
+14043  45.5         -299.85  ANOMALY  ALARM  likely: T3 0.96
+14045  45.6         -283.52  ANOMALY  ALARM  likely: T3 0.90
+14047  45.3         -320.46  ANOMALY  ALARM  likely: T3 0.97
+14049  45.8         -353.66  ANOMALY  ALARM  likely: T3 0.96
+14051  45.5         -378.95  ANOMALY  ALARM  likely: T3 0.94
+14053  45.5         -303.52  ANOMALY  ALARM  likely: T3 0.87
+14054  45.5         -336.66  ANOMALY  ALARM  likely: T3 0.95
+14056  45.3         -324.00  ANOMALY  ALARM  likely: T3 0.96
+14058  45.8         -368.32  ANOMALY  ALARM  likely: T3 0.95
+14060  45.3         -298.54  ANOMALY  ALARM  likely: T3 0.90
+14062  45.3         -341.61  ANOMALY  ALARM  likely: T3 0.98
+14064  45.4         -309.78  ANOMALY  ALARM  likely: T3 0.98
+14066  45.4         -321.26  ANOMALY  ALARM  likely: T3 0.98
+14068  45.5         -319.01  ANOMALY  ALARM  likely: T3 0.92
+14070  45.9         -361.56  ANOMALY  ALARM  likely: T3 0.94
+14071  45.2         -331.62  ANOMALY  ALARM  likely: T3 0.99
+14073  45.8         -327.38  ANOMALY  ALARM  likely: T3 0.96
+14075  45.3         -317.18  ANOMALY  ALARM  likely: T3 0.98
+14077  45.4         -329.50  ANOMALY  ALARM  likely: T3 0.99
+14079  45.4         -326.78  ANOMALY  ALARM  likely: T3 0.98
+14081  45.4         -333.47  ANOMALY  ALARM  likely: T3 0.98
+14083  45.4         -354.53  ANOMALY  ALARM  likely: T3 0.99
+14085  45.4         -338.63  ANOMALY  ALARM  likely: T3 0.99
+14087  45.3         -330.94  ANOMALY  ALARM  likely: T3 0.95
+14088  45.8         -351.18  ANOMALY  ALARM  likely: T3 0.93
+14090  45.5         -317.24  ANOMALY  ALARM  likely: T3 0.94
+14092  45.8         -297.68  ANOMALY  ALARM  likely: T3 0.93
+14094  45.4         -321.03  ANOMALY  ALARM  likely: T3 0.94
+14096  45.5         -338.46  ANOMALY  ALARM  likely: T3 0.98
+14098  45.8         -324.28  ANOMALY  ALARM  likely: T3 0.99
+14100  45.6         -336.24  ANOMALY  ALARM  likely: T3 0.95
+14102  45.3         -335.05  ANOMALY  ALARM  likely: T3 0.94
+14103  45.6         -345.22  ANOMALY  ALARM  likely: T3 0.95
+14105  45.0         -320.74  ANOMALY  ALARM  likely: T3 0.95
+14107  45.5         -290.00  ANOMALY  ALARM  likely: T3 0.93
+14109  45.6         -294.53  ANOMALY  ALARM  likely: T3 0.91
+14111  45.5         -282.04  ANOMALY  ALARM  likely: T3 0.91
+14113  45.4         -317.16  ANOMALY  ALARM  likely: T3 0.93
+14115  45.5         -341.76  ANOMALY  ALARM  likely: T3 0.94
+14117  45.5         -317.06  ANOMALY  ALARM  likely: T3 0.94
+14119  45.5         -335.46  ANOMALY  ALARM  likely: T3 0.95
+14120  45.5         -294.13  ANOMALY  ALARM  likely: T3 0.84
+14122  45.3         -310.73  ANOMALY  ALARM  likely: T3 0.93
+14124  45.3         -285.67  ANOMALY  ALARM  likely: T3 0.91
+14126  45.3         -316.76  ANOMALY  ALARM  likely: T3 0.92
+14128  45.5         -294.47  ANOMALY  ALARM  likely: T3 0.97
+14130  45.5         -303.00  ANOMALY  ALARM  likely: T3 0.97
+14132  45.6         -357.00  ANOMALY  ALARM  likely: T3 0.99
+14134  45.8         -364.27  ANOMALY  ALARM  likely: T3 0.99
+14136  45.6         -304.35  ANOMALY  ALARM  likely: T3 0.99
+14137  45.4         -294.71  ANOMALY  ALARM  likely: T3 0.99
+14139  45.4         -350.42  ANOMALY  ALARM  likely: T3 1.00
+14141  45.6         -302.14  ANOMALY  ALARM  likely: T3 1.00
+14143  45.4         -265.34  ANOMALY  ALARM  likely: T3 0.94
+14145  45.3         -297.88  ANOMALY  ALARM  likely: T3 0.98
+14147  45.4         -305.76  ANOMALY  ALARM  likely: T3 0.99
+14149  45.8         -311.57  ANOMALY  ALARM  likely: T3 0.97
+14151  45.3         -336.23  ANOMALY  ALARM  likely: T3 0.99
+14152  45.3         -335.81  ANOMALY  ALARM  likely: T3 0.98
+14154  45.9         -308.34  ANOMALY  ALARM  likely: T3 0.99
+14156  45.6         -301.06  ANOMALY  ALARM  likely: T3 0.96
+14158  45.4         -271.45  ANOMALY  ALARM  likely: T3 0.91
+14160  45.4         -324.61  ANOMALY  ALARM  likely: T3 0.97
+14162  45.4         -290.52  ANOMALY  ALARM  likely: T3 0.97
+14164  45.3         -318.38  ANOMALY  ALARM  likely: T3 0.97
+14166  45.3         -346.98  ANOMALY  ALARM  likely: T3 0.95
+14168  45.3         -329.31  ANOMALY  ALARM  likely: T3 0.96
+14169  45.3         -327.07  ANOMALY  ALARM  likely: T3 0.94
+14171  45.3         -320.38  ANOMALY  ALARM  likely: T3 0.97
+14173  45.6         -310.03  ANOMALY  ALARM  likely: T3 0.96
+14175  45.4         -308.05  ANOMALY  ALARM  likely: T3 0.98
+14177  45.9         -299.77  ANOMALY  ALARM  likely: T3 0.98
+14179  45.5         -322.37  ANOMALY  ALARM  likely: T3 0.99
+14181  45.5         -326.03  ANOMALY  ALARM  likely: T3 0.98
+14183  45.4         -327.91  ANOMALY  ALARM  likely: T3 0.90
+14185  45.2         -353.64  ANOMALY  ALARM  likely: T3 0.99
+14186  45.5         -304.61  ANOMALY  ALARM  likely: T3 0.95
+14188  45.6         -296.84  ANOMALY  ALARM  likely: T3 0.98
+14190  45.8         -268.72  ANOMALY  ALARM  likely: T3 0.93
+14192  45.4         -294.27  ANOMALY  ALARM  likely: T3 0.98
+14194  45.3         -307.97  ANOMALY  ALARM  likely: T3 0.96
+14196  45.3         -325.41  ANOMALY  ALARM  likely: T3 0.97
+14198  45.4         -333.63  ANOMALY  ALARM  likely: T3 0.95
+14200  45.6         -358.17  ANOMALY  ALARM  likely: T3 0.94
+14201  45.5         -308.30  ANOMALY  ALARM  likely: T3 0.98
+14203  45.5         -314.48  ANOMALY  ALARM  likely: T3 0.99
+14205  45.8         -302.15  ANOMALY  ALARM  likely: T3 1.00
+14207  45.8         -289.82  ANOMALY  ALARM  likely: T3 0.98
+14209  45.3         -326.51  ANOMALY  ALARM  likely: T3 0.99
+14211  45.5         -305.29  ANOMALY  ALARM  likely: T3 0.97
+14213  45.5         -328.98  ANOMALY  ALARM  likely: T3 1.00
+14215  45.5         -345.86  ANOMALY  ALARM  likely: T3 0.99
+14217  45.8         -326.27  ANOMALY  ALARM  likely: T3 0.99
+14218  45.4         -320.46  ANOMALY  ALARM  likely: T3 0.99
+14220  45.4         -346.75  ANOMALY  ALARM  likely: T3 1.00
+14222  45.4         -332.18  ANOMALY  ALARM  likely: T3 1.00
+14224  45.4         -318.44  ANOMALY  ALARM  likely: T3 1.00
+14226  45.4         -324.05  ANOMALY  ALARM  likely: T3 1.00
+14228  45.8         -331.62  ANOMALY  ALARM  likely: T3 1.00
+14230  45.2         -370.95  ANOMALY  ALARM  likely: T3 1.00
+14232  45.5         -373.50  ANOMALY  ALARM  likely: T3 1.00
+14234  45.6         -403.93  ANOMALY  ALARM  likely: T3 0.99
+14235  45.5         -334.14  ANOMALY  ALARM  likely: T3 1.00
+14237  45.6         -384.22  ANOMALY  ALARM  likely: T3 1.00
+14239  45.5         -336.81  ANOMALY  ALARM  likely: T3 0.99
+14241  45.4         -335.45  ANOMALY  ALARM  likely: T3 1.00
+14243  45.8         -342.91  ANOMALY  ALARM  likely: T3 0.99
+14245  45.5         -314.00  ANOMALY  ALARM  likely: T3 0.99
+14247  45.5         -364.56  ANOMALY  ALARM  likely: T3 0.99
+14249  45.5         -361.29  ANOMALY  ALARM  likely: T3 0.98
+14250  45.8         -372.95  ANOMALY  ALARM  likely: T3 0.99
+14252  45.4         -337.56  ANOMALY  ALARM  likely: T3 0.99
+14254  45.4         -323.57  ANOMALY  ALARM  likely: T3 0.98
+14256  45.5         -315.21  ANOMALY  ALARM  likely: T3 0.98
+14258  45.6         -323.35  ANOMALY  ALARM  likely: T3 0.98
+14260  45.6         -364.16  ANOMALY  ALARM  likely: T3 0.99
+14262  45.5         -321.12  ANOMALY  ALARM  likely: T3 0.99
+14264  45.6         -352.15  ANOMALY  ALARM  likely: T3 0.99
+14266  45.3         -362.04  ANOMALY  ALARM  likely: T3 1.00
+14267  45.4         -314.68  ANOMALY  ALARM  likely: T3 1.00
+14269  45.5         -320.32  ANOMALY  ALARM  likely: T3 1.00
+14271  45.4         -289.10  ANOMALY  ALARM  likely: T3 0.99
+14273  45.4         -324.42  ANOMALY  ALARM  likely: T3 0.99
+14275  45.2         -352.38  ANOMALY  ALARM  likely: T3 0.99
+14277  45.5         -316.13  ANOMALY  ALARM  likely: T3 1.00
+14279  45.5         -304.72  ANOMALY  ALARM  likely: T3 0.99
+14281  45.4         -345.23  ANOMALY  ALARM  likely: T3 1.00
+14283  45.4         -386.23  ANOMALY  ALARM  likely: T3 0.99
+14284  45.4         -340.72  ANOMALY  ALARM  likely: T3 0.99
+14286  45.6         -341.40  ANOMALY  ALARM  likely: T3 1.00
+14288  45.6         -281.54  ANOMALY  ALARM  likely: T3 0.94
+14290  45.4         -307.38  ANOMALY  ALARM  likely: T3 0.97
+14292  45.4         -318.72  ANOMALY  ALARM  likely: T3 0.97
+14294  45.3         -307.82  ANOMALY  ALARM  likely: T3 0.98
+14296  45.5         -308.65  ANOMALY  ALARM  likely: T3 0.98
+14298  45.6         -336.49  ANOMALY  ALARM  likely: T3 0.99
+14299  45.5         -293.79  ANOMALY  ALARM  likely: T3 0.99
+14301  45.6         -334.87  ANOMALY  ALARM  likely: T3 0.99
+14303  45.8         -307.71  ANOMALY  ALARM  likely: T3 0.98
+14305  45.5         -288.26  ANOMALY  ALARM  likely: T3 0.97
+14307  45.6         -307.04  ANOMALY  ALARM  likely: T3 0.99
+14309  45.4         -350.48  ANOMALY  ALARM  likely: T3 0.99
+14311  45.5         -378.58  ANOMALY  ALARM  likely: T3 0.99
+14313  45.8         -373.40  ANOMALY  ALARM  likely: T3 0.98
+14315  45.3         -360.90  ANOMALY  ALARM  likely: T3 0.98
+14316  45.5         -344.19  ANOMALY  ALARM  likely: T3 0.99
+14318  45.2         -324.34  ANOMALY  ALARM  likely: T3 0.99
+14320  45.9         -297.32  ANOMALY  ALARM  likely: T3 0.95
+14322  45.5         -318.72  ANOMALY  ALARM  likely: T3 0.96
+14324  45.6         -375.37  ANOMALY  ALARM  likely: T3 0.98
+14326  45.6         -329.27  ANOMALY  ALARM  likely: T3 0.99
+14328  45.9         -366.21  ANOMALY  ALARM  likely: T3 0.98
+14330  44.9         -362.68  ANOMALY  ALARM  likely: T3 0.98
+14332  45.4         -339.97  ANOMALY  ALARM  likely: T3 0.98
+14333  45.6         -301.74  ANOMALY  ALARM  likely: T3 0.99
+14336  45.5          -21.80  ANOMALY  -  DATA ALARM: 6780 of 6780 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14337  45.9          -19.01  ANOMALY  -  DATA ALARM: 688 of 688 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14339  45.4          -13.97  normal   -  DATA ALARM: 1120 of 1120 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14341  45.5          -17.15  ANOMALY  ALARM  DATA ALARM: 1324 of 1324 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14343  45.5          -19.93  ANOMALY  ALARM  DATA ALARM: 1532 of 1532 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14345  45.5          -17.31  ANOMALY  ALARM  DATA ALARM: 1740 of 1740 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14347  45.5          -16.77  ANOMALY  ALARM  DATA ALARM: 1952 of 1952 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14349  45.4          -19.36  ANOMALY  ALARM  DATA ALARM: 2156 of 2156 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14351  45.3          -16.73  ANOMALY  ALARM  DATA ALARM: 2252 of 2252 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14353  45.3          -13.09  normal   ALARM  DATA ALARM: 2344 of 2344 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14355  45.3          -13.27  normal   ALARM  DATA ALARM: 2444 of 2444 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14357  45.4          -18.34  ANOMALY  ALARM  DATA ALARM: 2536 of 2536 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14359  45.8          -13.15  normal   -  DATA ALARM: 2632 of 2632 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14361  45.3          -11.90  normal   -  DATA ALARM: 2732 of 2732 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14363  45.5          -12.32  normal   -  DATA ALARM: 2820 of 2820 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14365  45.4          -14.26  normal   -  DATA ALARM: 2808 of 2808 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14367  45.5          -17.56  ANOMALY  -  DATA ALARM: 2788 of 2788 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14369  45.4          -15.87  ANOMALY  -  DATA ALARM: 2768 of 2768 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14371  45.5          -12.76  normal   -  DATA ALARM: 2764 of 2764 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14373  45.3          -10.45  normal   -  DATA ALARM: 2744 of 2744 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14375  45.4          -10.82  normal   -  DATA ALARM: 2712 of 2712 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14377  45.2          -16.20  ANOMALY  -  DATA ALARM: 2816 of 2816 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14379  44.9          -10.96  normal   -  DATA ALARM: 2912 of 2912 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14381  45.3          -12.56  normal   -  DATA ALARM: 3008 of 3008 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14383  45.3          -17.26  ANOMALY  -  DATA ALARM: 3108 of 3108 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14385  45.4          -14.65  normal   -  DATA ALARM: 3200 of 3200 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14387  45.3          -10.14  normal   -  DATA ALARM: 3744 of 3744 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14389  45.2           -7.84  normal   -  DATA ALARM: 4276 of 4276 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14391  45.8          -15.20  normal   -  DATA ALARM: 4812 of 4812 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14393  44.9           -9.15  normal   -  DATA ALARM: 5364 of 5364 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14395  45.5           -9.42  normal   -  DATA ALARM: 5920 of 5920 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14397  45.4          -12.43  normal   -  DATA ALARM: 6464 of 6464 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14398  45.3          -15.27  normal   -  DATA ALARM: 232 of 232 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14400  45.4          -12.22  normal   -  DATA ALARM: 1000 of 1000 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14402  45.6           -7.83  normal   -  DATA ALARM: 1544 of 1544 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14404  45.3           -8.10  normal   -  DATA ALARM: 2084 of 2084 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14406  45.5           -8.73  normal   -  DATA ALARM: 2628 of 2628 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14408  45.0          -13.64  normal   -  DATA ALARM: 3176 of 3176 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14410  45.4           -8.81  normal   -  DATA ALARM: 3720 of 3720 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14412  45.3           -7.74  normal   -  DATA ALARM: 4260 of 4260 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14414  45.4          -11.39  normal   -  DATA ALARM: 4804 of 4804 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14416  44.9           -8.23  normal   -  DATA ALARM: 5348 of 5348 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14418  45.0          -12.38  normal   -  DATA ALARM: 5876 of 5876 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14420  45.3          -10.01  normal   -  DATA ALARM: 6444 of 6444 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14421  45.5          -11.38  normal   -  DATA ALARM: 208 of 208 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14423  45.3          -11.62  normal   -  DATA ALARM: 972 of 972 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14425  45.4           -9.90  normal   -  DATA ALARM: 1744 of 1744 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14427  45.4          -16.15  ANOMALY  -  DATA ALARM: 2284 of 2284 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14429  45.4           -9.21  normal   -  DATA ALARM: 2812 of 2812 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14431  45.2          -13.96  normal   -  DATA ALARM: 3368 of 3368 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14433  45.2           -6.43  normal   -  DATA ALARM: 3920 of 3920 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14435  45.5          -10.32  normal   -  DATA ALARM: 4460 of 4460 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14437  45.4           -8.33  normal   -  DATA ALARM: 5000 of 5000 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14439  45.2           -9.32  normal   -  DATA ALARM: 5540 of 5540 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14441  45.3           -8.82  normal   -  DATA ALARM: 6052 of 6052 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14443  45.3          -15.40  normal   -  DATA ALARM: 6592 of 6592 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14444  45.3           -8.83  normal   -  DATA ALARM: 404 of 404 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14446  45.3           -8.77  normal   -  DATA ALARM: 1172 of 1172 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14448  45.4          -10.95  normal   -  DATA ALARM: 1716 of 1716 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14450  45.3           -9.09  normal   -  DATA ALARM: 2260 of 2260 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14452  45.3          -13.61  normal   -  DATA ALARM: 2800 of 2800 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14454  45.3          -10.58  normal   -  DATA ALARM: 3344 of 3344 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14456  45.3           -8.63  normal   -  DATA ALARM: 3892 of 3892 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14458  45.3          -10.57  normal   -  DATA ALARM: 4432 of 4432 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14460  45.2           -8.70  normal   -  DATA ALARM: 4976 of 4976 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14462  45.4          -11.09  normal   -  DATA ALARM: 5524 of 5524 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14464  45.0          -14.04  normal   -  DATA ALARM: 6060 of 6060 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14466  45.2          -11.73  normal   -  DATA ALARM: 6596 of 6596 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14467  45.0           -9.85  normal   -  DATA ALARM: 492 of 492 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14469  45.4           -9.59  normal   -  DATA ALARM: 1376 of 1376 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14471  45.3           -9.86  normal   -  DATA ALARM: 2036 of 2036 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14473  45.5          -11.11  normal   -  DATA ALARM: 2688 of 2688 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14475  45.3          -12.50  normal   -  DATA ALARM: 3340 of 3340 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14477  45.4           -9.19  normal   -  DATA ALARM: 4000 of 4000 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14479  45.3          -14.13  normal   -  DATA ALARM: 4652 of 4652 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14481  45.2           -8.71  normal   -  DATA ALARM: 5320 of 5320 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14483  45.3          -13.80  normal   -  DATA ALARM: 5960 of 5960 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14485  45.2           -9.67  normal   -  DATA ALARM: 6620 of 6620 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14486  45.4           -8.73  normal   -  DATA ALARM: 612 of 612 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14488  45.4           -8.58  normal   -  DATA ALARM: 1608 of 1608 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14490  45.4          -13.66  normal   -  DATA ALARM: 2600 of 2600 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14492  45.0          -10.56  normal   -  DATA ALARM: 3596 of 3596 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14494  45.0           -9.05  normal   -  DATA ALARM: 4576 of 4576 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14496  45.2          -13.43  normal   -  DATA ALARM: 5580 of 5580 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14498  45.3           -9.92  normal   -  DATA ALARM: 6568 of 6568 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14499  45.3          -13.19  normal   -  DATA ALARM: 784 of 784 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14501  45.2          -10.02  normal   -  DATA ALARM: 2000 of 2000 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14503  45.5          -11.62  normal   -  DATA ALARM: 2992 of 2992 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14505  45.2           -8.57  normal   -  DATA ALARM: 3988 of 3988 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14507  45.2          -10.48  normal   -  DATA ALARM: 4976 of 4976 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14509  45.0          -10.58  normal   -  DATA ALARM: 5952 of 5952 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14510  45.5          -11.88  normal   -  DATA ALARM: 188 of 188 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14512  45.3           -9.66  normal   -  DATA ALARM: 1404 of 1404 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14514  45.3           -8.46  normal   -  DATA ALARM: 2396 of 2396 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14516  45.2          -13.15  normal   -  DATA ALARM: 3384 of 3384 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14518  45.3           -8.51  normal   -  DATA ALARM: 4388 of 4388 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14520  45.2           -9.01  normal   -  DATA ALARM: 5384 of 5384 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14522  45.4          -10.42  normal   -  DATA ALARM: 6368 of 6368 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14523  45.4          -13.16  normal   -  DATA ALARM: 584 of 584 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14525  45.5          -10.24  normal   -  DATA ALARM: 1800 of 1800 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14527  44.9          -10.77  normal   -  DATA ALARM: 2792 of 2792 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14529  45.2           -8.62  normal   -  DATA ALARM: 3792 of 3792 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14531  45.4          -13.37  normal   -  DATA ALARM: 4776 of 4776 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14533  45.3          -13.62  normal   -  DATA ALARM: 5740 of 5740 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14535  45.3          -17.50  ANOMALY  -  DATA ALARM: 6764 of 6764 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14536  45.0           -9.45  normal   -  DATA ALARM: 980 of 980 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14538  45.3           -7.46  normal   -  DATA ALARM: 2196 of 2196 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14540  45.2          -14.18  normal   -  DATA ALARM: 3184 of 3184 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14542  45.2           -7.93  normal   -  DATA ALARM: 4176 of 4176 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14544  45.2          -11.65  normal   -  DATA ALARM: 5172 of 5172 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14546  44.9          -14.26  normal   -  DATA ALARM: 6160 of 6160 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14547  45.0          -10.49  normal   -  DATA ALARM: 380 of 380 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14549  45.2          -10.12  normal   -  DATA ALARM: 1596 of 1596 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14551  45.2          -11.03  normal   -  DATA ALARM: 2588 of 2588 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14553  44.9           -9.88  normal   -  DATA ALARM: 3580 of 3580 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14555  44.9          -11.07  normal   -  DATA ALARM: 4576 of 4576 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14557  44.7          -13.32  normal   -  DATA ALARM: 5564 of 5564 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14559  45.2          -15.22  normal   -  DATA ALARM: 6556 of 6556 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14560  45.3           -9.74  normal   -  DATA ALARM: 776 of 776 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14562  45.2          -10.65  normal   -  DATA ALARM: 1992 of 1992 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14564  45.2          -13.19  normal   -  DATA ALARM: 2984 of 2984 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14566  45.3           -7.67  normal   -  DATA ALARM: 3984 of 3984 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14568  44.9          -10.12  normal   -  DATA ALARM: 4972 of 4972 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14570  45.2          -13.83  normal   -  DATA ALARM: 5952 of 5952 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14571  44.9          -10.62  normal   -  DATA ALARM: 180 of 180 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14573  45.2          -13.23  normal   -  DATA ALARM: 1396 of 1396 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14575  45.3           -9.83  normal   -  DATA ALARM: 2388 of 2388 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14577  45.5          -13.92  normal   -  DATA ALARM: 3376 of 3376 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14579  44.9           -7.69  normal   -  DATA ALARM: 4376 of 4376 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14581  44.5           -8.28  normal   -  DATA ALARM: 5356 of 5356 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14583  45.4          -15.09  normal   -  DATA ALARM: 6316 of 6316 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14584  45.3          -11.46  normal   -  DATA ALARM: 576 of 576 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14586  45.2           -8.31  normal   -  DATA ALARM: 1780 of 1780 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14588  45.0          -10.70  normal   -  DATA ALARM: 2772 of 2772 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14590  45.3           -8.89  normal   -  DATA ALARM: 3776 of 3776 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14592  44.8          -10.70  normal   -  DATA ALARM: 4768 of 4768 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14594  45.0           -9.09  normal   -  DATA ALARM: 5760 of 5760 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14596  44.9          -17.73  ANOMALY  -  DATA ALARM: 6748 of 6748 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14597  45.2          -11.76  normal   -  DATA ALARM: 968 of 968 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14599  45.3          -11.84  normal   -  DATA ALARM: 2188 of 2188 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14601  45.2          -16.50  ANOMALY  -  DATA ALARM: 3176 of 3176 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14603  45.2           -8.76  normal   -  DATA ALARM: 4172 of 4172 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14605  45.2          -11.05  normal   -  DATA ALARM: 5160 of 5160 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14607  45.4          -13.64  normal   -  DATA ALARM: 6112 of 6112 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14608  45.2          -10.00  normal   -  DATA ALARM: 376 of 376 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14610  45.2          -11.82  normal   -  DATA ALARM: 1588 of 1588 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14612  45.2          -13.37  normal   -  DATA ALARM: 2580 of 2580 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14614  45.2           -7.89  normal   -  DATA ALARM: 3572 of 3572 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14616  44.8           -6.99  normal   -  DATA ALARM: 4568 of 4568 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14618  45.3           -9.11  normal   -  DATA ALARM: 5560 of 5560 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14620  45.0          -14.43  normal   -  DATA ALARM: 6548 of 6548 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14621  45.0          -14.35  normal   -  DATA ALARM: 768 of 768 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14623  45.2          -10.55  normal   -  DATA ALARM: 1980 of 1980 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14625  45.3           -9.82  normal   -  DATA ALARM: 2976 of 2976 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14627  44.9           -7.83  normal   -  DATA ALARM: 3972 of 3972 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14629  45.0           -8.89  normal   -  DATA ALARM: 4960 of 4960 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14631  45.2          -11.07  normal   -  DATA ALARM: 5956 of 5956 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14632  45.4          -14.78  normal   -  DATA ALARM: 172 of 172 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14634  45.2          -10.39  normal   -  DATA ALARM: 1388 of 1388 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14636  45.2          -14.99  normal   -  DATA ALARM: 2380 of 2380 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14638  45.8          -16.01  ANOMALY  -  DATA ALARM: 3368 of 3368 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14640  45.3          -13.54  normal   -  DATA ALARM: 4364 of 4364 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14642  45.2           -9.56  normal   -  DATA ALARM: 5356 of 5356 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14644  45.2          -15.90  ANOMALY  -  DATA ALARM: 6344 of 6344 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14645  45.4          -16.61  ANOMALY  ALARM  DATA ALARM: 568 of 568 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14647  45.2          -13.42  normal   -  DATA ALARM: 1784 of 1784 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14649  45.0          -15.87  ANOMALY  ALARM  DATA ALARM: 2768 of 2768 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14651  45.2          -10.88  normal   ALARM  DATA ALARM: 3768 of 3768 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14653  45.4          -12.31  normal   -  DATA ALARM: 4740 of 4740 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14655  44.9          -11.69  normal   -  DATA ALARM: 5748 of 5748 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14657  45.2          -16.63  ANOMALY  -  DATA ALARM: 6736 of 6736 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14658  45.0          -17.52  ANOMALY  -  DATA ALARM: 960 of 960 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14660  45.3          -12.62  normal   -  DATA ALARM: 2176 of 2176 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14662  45.2          -15.80  ANOMALY  ALARM  DATA ALARM: 3164 of 3164 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14664  45.2          -11.32  normal   ALARM  DATA ALARM: 4164 of 4164 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14666  44.8          -10.72  normal   -  DATA ALARM: 5164 of 5164 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14668  45.2          -11.02  normal   -  DATA ALARM: 6152 of 6152 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14669  45.2          -10.36  normal   -  DATA ALARM: 368 of 368 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14671  44.9          -10.53  normal   -  DATA ALARM: 1584 of 1584 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14673  45.5          -15.50  ANOMALY  -  DATA ALARM: 2576 of 2576 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14675  45.4          -10.97  normal   -  DATA ALARM: 3572 of 3572 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14677  45.5           -9.99  normal   -  DATA ALARM: 4564 of 4564 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14679  45.2          -11.53  normal   -  DATA ALARM: 5556 of 5556 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14681  44.9          -12.66  normal   -  DATA ALARM: 6540 of 6540 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14682  44.8          -10.08  normal   -  DATA ALARM: 760 of 760 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14684  45.2          -13.03  normal   -  DATA ALARM: 1972 of 1972 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14686  45.3          -14.51  normal   -  DATA ALARM: 2952 of 2952 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14688  45.3           -9.47  normal   -  DATA ALARM: 3968 of 3968 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14690  45.4          -11.91  normal   -  DATA ALARM: 4956 of 4956 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14692  45.3          -13.19  normal   -  DATA ALARM: 5948 of 5948 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14693  45.2          -10.92  normal   -  DATA ALARM: 164 of 164 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14695  45.2          -12.68  normal   -  DATA ALARM: 1380 of 1380 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14697  45.0          -13.02  normal   -  DATA ALARM: 2372 of 2372 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14699  45.2          -16.55  ANOMALY  -  DATA ALARM: 3364 of 3364 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14701  45.2          -10.26  normal   -  DATA ALARM: 4360 of 4360 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14703  45.5          -12.09  normal   -  DATA ALARM: 5352 of 5352 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14705  44.9          -13.91  normal   -  DATA ALARM: 6340 of 6340 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14706  45.0          -20.31  ANOMALY  -  DATA ALARM: 556 of 556 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14708  45.0          -13.16  normal   -  DATA ALARM: 1776 of 1776 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14710  45.0          -10.78  normal   -  DATA ALARM: 2764 of 2764 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14712  45.0           -9.14  normal   -  DATA ALARM: 3768 of 3768 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14714  45.3          -12.25  normal   -  DATA ALARM: 4756 of 4756 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14716  45.3          -11.75  normal   -  DATA ALARM: 5748 of 5748 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14718  44.9          -14.93  normal   -  DATA ALARM: 6740 of 6740 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14719  44.9          -13.23  normal   -  DATA ALARM: 956 of 956 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14721  44.9          -14.69  normal   -  DATA ALARM: 2172 of 2172 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14723  45.2          -17.60  ANOMALY  -  DATA ALARM: 3164 of 3164 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14725  45.0          -10.64  normal   -  DATA ALARM: 4160 of 4160 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14727  45.2          -10.29  normal   -  DATA ALARM: 5152 of 5152 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14729  45.0          -15.34  normal   -  DATA ALARM: 6140 of 6140 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14730  44.8          -13.77  normal   -  DATA ALARM: 360 of 360 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14732  44.9          -12.92  normal   -  DATA ALARM: 1572 of 1572 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14734  45.3          -17.00  ANOMALY  -  DATA ALARM: 2568 of 2568 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14736  45.0          -11.04  normal   -  DATA ALARM: 3548 of 3548 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14738  45.2          -10.04  normal   -  DATA ALARM: 4552 of 4552 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14740  45.2          -13.31  normal   -  DATA ALARM: 5544 of 5544 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14742  45.4          -13.99  normal   -  DATA ALARM: 6524 of 6524 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14743  45.2          -13.43  normal   -  DATA ALARM: 756 of 756 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14745  45.3          -10.65  normal   -  DATA ALARM: 1968 of 1968 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14747  44.9          -11.82  normal   -  DATA ALARM: 2944 of 2944 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14749  45.0           -9.34  normal   -  DATA ALARM: 3936 of 3936 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14751  44.9          -10.32  normal   -  DATA ALARM: 4912 of 4912 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14753  45.0          -12.97  normal   -  DATA ALARM: 5928 of 5928 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14754  45.0          -17.37  ANOMALY  -  DATA ALARM: 156 of 156 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14756  45.3          -14.59  normal   -  DATA ALARM: 1372 of 1372 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14758  45.2          -10.31  normal   -  DATA ALARM: 2356 of 2356 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14760  45.0          -13.72  normal   -  DATA ALARM: 3352 of 3352 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14762  45.3           -9.50  normal   -  DATA ALARM: 4352 of 4352 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14764  45.2           -6.21  normal   -  DATA ALARM: 5344 of 5344 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14766  45.3          -10.06  normal   -  DATA ALARM: 6328 of 6328 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14767  45.3          -11.87  normal   -  DATA ALARM: 552 of 552 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14769  45.3           -8.78  normal   -  DATA ALARM: 1768 of 1768 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14771  44.9           -8.86  normal   -  DATA ALARM: 2760 of 2760 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14773  44.9           -8.95  normal   -  DATA ALARM: 3756 of 3756 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14775  45.2           -8.27  normal   -  DATA ALARM: 4744 of 4744 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14777  45.3          -11.94  normal   -  DATA ALARM: 5736 of 5736 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14779  45.0          -12.00  normal   -  DATA ALARM: 6712 of 6712 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14780  44.9           -7.60  normal   -  DATA ALARM: 948 of 948 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14782  45.0           -8.83  normal   -  DATA ALARM: 2148 of 2148 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14784  45.4          -10.58  normal   -  DATA ALARM: 3152 of 3152 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14786  45.2           -9.33  normal   -  DATA ALARM: 4148 of 4148 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14788  44.8           -7.53  normal   -  DATA ALARM: 5140 of 5140 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14790  44.9          -11.04  normal   -  DATA ALARM: 6128 of 6128 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14791  44.8           -9.04  normal   -  DATA ALARM: 352 of 352 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14793  45.4          -15.33  normal   -  DATA ALARM: 1556 of 1556 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14795  44.9          -14.58  normal   -  DATA ALARM: 2556 of 2556 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14797  45.0          -10.10  normal   -  DATA ALARM: 3548 of 3548 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14799  45.2           -8.04  normal   -  DATA ALARM: 4528 of 4528 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14801  45.3           -9.44  normal   -  DATA ALARM: 5532 of 5532 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14803  44.9          -10.05  normal   -  DATA ALARM: 6520 of 6520 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14804  45.2          -12.24  normal   -  DATA ALARM: 744 of 744 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14806  45.3          -10.85  normal   -  DATA ALARM: 1960 of 1960 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14808  45.2          -13.70  normal   -  DATA ALARM: 2948 of 2948 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14810  44.9          -10.38  normal   -  DATA ALARM: 3940 of 3940 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14812  45.0          -13.03  normal   -  DATA ALARM: 4912 of 4912 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14814  45.2          -12.49  normal   -  DATA ALARM: 5908 of 5908 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14815  45.3          -17.74  ANOMALY  -  DATA ALARM: 148 of 148 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14817  45.2          -15.12  normal   -  DATA ALARM: 1348 of 1348 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14819  45.0          -12.93  normal   -  DATA ALARM: 2348 of 2348 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14821  45.2          -19.57  ANOMALY  -  DATA ALARM: 3332 of 3332 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14823  45.3          -13.84  normal   -  DATA ALARM: 4328 of 4328 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14825  45.0          -16.05  ANOMALY  -  DATA ALARM: 5316 of 5316 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14827  45.2          -16.65  ANOMALY  ALARM  DATA ALARM: 6304 of 6304 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14828  45.3          -11.50  normal   ALARM  DATA ALARM: 540 of 540 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14830  45.0           -9.12  normal   -  DATA ALARM: 1744 of 1744 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14832  45.3          -12.36  normal   -  DATA ALARM: 2740 of 2740 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14834  45.3           -9.88  normal   -  DATA ALARM: 3736 of 3736 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14836  45.0          -10.63  normal   -  DATA ALARM: 4736 of 4736 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14838  44.8          -15.26  normal   -  DATA ALARM: 5724 of 5724 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14840  44.9          -12.54  normal   -  DATA ALARM: 6704 of 6704 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14841  44.8          -17.30  ANOMALY  -  DATA ALARM: 940 of 940 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14843  45.3          -13.53  normal   -  DATA ALARM: 2156 of 2156 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14845  45.0          -13.70  normal   -  DATA ALARM: 3136 of 3136 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14847  45.0           -9.73  normal   -  DATA ALARM: 4128 of 4128 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14849  45.0           -9.42  normal   -  DATA ALARM: 5128 of 5128 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14851  45.0          -21.80  ANOMALY  -  DATA ALARM: 6116 of 6116 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14852  45.4          -11.90  normal   -  DATA ALARM: 344 of 344 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14854  44.9          -16.20  ANOMALY  -  DATA ALARM: 1556 of 1556 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14856  44.9          -23.27  ANOMALY  ALARM  DATA ALARM: 2548 of 2548 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14858  45.3          -16.54  ANOMALY  ALARM  DATA ALARM: 3532 of 3532 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14860  44.7          -14.33  normal   ALARM  DATA ALARM: 4540 of 4540 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14862  44.9          -18.09  ANOMALY  ALARM  DATA ALARM: 5532 of 5532 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14864  45.0          -17.09  ANOMALY  ALARM  DATA ALARM: 6512 of 6512 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14865  45.4          -13.80  normal   ALARM  DATA ALARM: 740 of 740 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14867  45.0          -11.92  normal   -  DATA ALARM: 1952 of 1952 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14869  45.0          -17.26  ANOMALY  ALARM  DATA ALARM: 2948 of 2948 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14871  45.0          -18.64  ANOMALY  ALARM  DATA ALARM: 3944 of 3944 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14873  44.7          -13.25  normal   -  DATA ALARM: 4932 of 4932 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14875  45.3          -19.12  ANOMALY  ALARM  DATA ALARM: 5916 of 5916 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14876  45.2          -19.34  ANOMALY  ALARM  DATA ALARM: 144 of 144 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14878  45.3          -12.52  normal   ALARM  DATA ALARM: 1360 of 1360 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14880  45.0          -21.54  ANOMALY  ALARM  DATA ALARM: 2348 of 2348 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14882  44.5          -21.70  ANOMALY  ALARM  DATA ALARM: 3320 of 3320 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14884  44.9          -16.89  ANOMALY  ALARM  DATA ALARM: 4332 of 4332 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14886  44.8          -14.67  normal   ALARM  DATA ALARM: 5328 of 5328 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14888  45.0          -20.08  ANOMALY  ALARM  DATA ALARM: 6312 of 6312 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14889  45.0          -14.15  normal   ALARM  DATA ALARM: 536 of 536 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14891  44.9          -12.74  normal   -  DATA ALARM: 1752 of 1752 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14893  45.3          -15.80  ANOMALY  -  DATA ALARM: 2740 of 2740 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14895  45.2          -13.82  normal   -  DATA ALARM: 3740 of 3740 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14897  45.4          -16.41  ANOMALY  -  DATA ALARM: 4728 of 4728 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14899  45.0          -18.87  ANOMALY  ALARM  DATA ALARM: 5720 of 5720 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14901  45.2          -19.49  ANOMALY  ALARM  DATA ALARM: 6692 of 6692 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14902  44.8          -16.07  ANOMALY  ALARM  DATA ALARM: 932 of 932 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14904  45.2          -16.42  ANOMALY  ALARM  DATA ALARM: 2136 of 2136 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14906  45.0          -25.54  ANOMALY  ALARM  DATA ALARM: 3136 of 3136 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14908  45.0          -10.66  normal   ALARM  DATA ALARM: 4136 of 4136 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14910  45.2          -14.64  normal   ALARM  DATA ALARM: 5128 of 5128 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14912  45.0          -13.76  normal   -  DATA ALARM: 6108 of 6108 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14913  45.3          -10.68  normal   -  DATA ALARM: 336 of 336 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14915  45.2          -15.21  normal   -  DATA ALARM: 1552 of 1552 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14917  44.9          -12.68  normal   -  DATA ALARM: 2544 of 2544 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14919  45.0          -12.06  normal   -  DATA ALARM: 3536 of 3536 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14921  44.9          -12.89  normal   -  DATA ALARM: 4520 of 4520 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14923  44.9          -12.96  normal   -  DATA ALARM: 5508 of 5508 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14925  45.0          -13.13  normal   -  DATA ALARM: 6508 of 6508 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14926  44.8          -10.56  normal   -  DATA ALARM: 728 of 728 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14928  44.9          -11.61  normal   -  DATA ALARM: 1944 of 1944 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14930  45.0          -15.48  ANOMALY  -  DATA ALARM: 2932 of 2932 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14932  45.2           -9.14  normal   -  DATA ALARM: 3932 of 3932 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14934  45.2          -11.88  normal   -  DATA ALARM: 4920 of 4920 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14936  45.3          -11.72  normal   -  DATA ALARM: 5880 of 5880 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14937  45.4          -12.84  normal   -  DATA ALARM: 132 of 132 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14939  45.4           -8.39  normal   -  DATA ALARM: 1348 of 1348 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14941  45.2          -11.73  normal   -  DATA ALARM: 2340 of 2340 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14943  45.4          -19.83  ANOMALY  -  DATA ALARM: 3328 of 3328 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14945  45.2          -13.51  normal   -  DATA ALARM: 4324 of 4324 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14947  45.4           -9.51  normal   -  DATA ALARM: 5316 of 5316 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14949  45.0          -10.13  normal   -  DATA ALARM: 6288 of 6288 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14950  44.9          -10.23  normal   -  DATA ALARM: 528 of 528 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14952  45.3           -9.67  normal   -  DATA ALARM: 1744 of 1744 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14954  45.0          -13.05  normal   -  DATA ALARM: 2724 of 2724 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14956  44.9           -7.97  normal   -  DATA ALARM: 3732 of 3732 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14958  45.3          -10.73  normal   -  DATA ALARM: 4724 of 4724 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14960  44.8          -16.91  ANOMALY  -  DATA ALARM: 5712 of 5712 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14962  44.9          -19.37  ANOMALY  -  DATA ALARM: 6704 of 6704 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14963  45.0          -14.30  normal   -  DATA ALARM: 924 of 924 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14965  44.9          -16.94  ANOMALY  ALARM  DATA ALARM: 2140 of 2140 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14967  45.0          -17.05  ANOMALY  ALARM  DATA ALARM: 3128 of 3128 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14969  45.0           -8.68  normal   ALARM  DATA ALARM: 4128 of 4128 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14971  45.2           -9.51  normal   -  DATA ALARM: 5116 of 5116 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14973  45.3          -14.19  normal   -  DATA ALARM: 6104 of 6104 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14974  45.4          -12.70  normal   -  DATA ALARM: 328 of 328 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14976  45.0          -14.20  normal   -  DATA ALARM: 1540 of 1540 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14978  44.8           -9.22  normal   -  DATA ALARM: 2516 of 2516 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14980  44.7          -12.28  normal   -  DATA ALARM: 3524 of 3524 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14982  44.9          -12.03  normal   -  DATA ALARM: 4520 of 4520 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14984  45.2          -10.82  normal   -  DATA ALARM: 5512 of 5512 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14986  44.9          -16.39  ANOMALY  -  DATA ALARM: 6484 of 6484 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14987  45.0          -13.75  normal   -  DATA ALARM: 724 of 724 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14989  45.2           -9.81  normal   -  DATA ALARM: 1936 of 1936 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14991  44.9          -14.93  normal   -  DATA ALARM: 2928 of 2928 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14993  45.0           -8.66  normal   -  DATA ALARM: 3924 of 3924 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14995  44.9          -11.85  normal   -  DATA ALARM: 4908 of 4908 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14997  45.2          -14.95  normal   -  DATA ALARM: 5892 of 5892 FIFO bytes wrong (T4-like)  likely: T4 1.00
+14998  44.9          -11.90  normal   -  DATA ALARM: 128 of 128 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15000  44.8          -11.85  normal   -  DATA ALARM: 1340 of 1340 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15002  45.3          -10.43  normal   -  DATA ALARM: 2332 of 2332 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15004  44.8          -13.85  normal   -  DATA ALARM: 3320 of 3320 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15006  45.2          -10.08  normal   -  DATA ALARM: 4320 of 4320 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15008  45.0           -9.19  normal   -  DATA ALARM: 5312 of 5312 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15010  45.2          -14.80  normal   -  DATA ALARM: 6300 of 6300 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15011  44.7          -15.70  ANOMALY  -  DATA ALARM: 520 of 520 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15013  44.9          -17.65  ANOMALY  -  DATA ALARM: 1736 of 1736 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15015  44.8          -11.26  normal   -  DATA ALARM: 2716 of 2716 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15017  44.8           -9.06  normal   -  DATA ALARM: 3724 of 3724 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15019  45.0          -16.65  ANOMALY  ALARM  DATA ALARM: 4712 of 4712 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15021  45.0          -10.11  normal   -  DATA ALARM: 5704 of 5704 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15023  45.0          -14.66  normal   -  DATA ALARM: 6692 of 6692 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15024  44.5          -10.22  normal   -  DATA ALARM: 916 of 916 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15026  45.0           -9.24  normal   -  DATA ALARM: 2132 of 2132 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15028  45.4          -10.75  normal   -  DATA ALARM: 3120 of 3120 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15030  44.7           -9.19  normal   -  DATA ALARM: 4116 of 4116 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15032  44.9          -11.21  normal   -  DATA ALARM: 5104 of 5104 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15034  44.9           -9.97  normal   -  DATA ALARM: 6084 of 6084 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15035  45.0          -13.03  normal   -  DATA ALARM: 320 of 320 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15037  45.4          -15.37  normal   -  DATA ALARM: 1532 of 1532 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15039  45.0          -11.56  normal   -  DATA ALARM: 2524 of 2524 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15041  45.2          -10.69  normal   -  DATA ALARM: 3508 of 3508 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15043  45.3           -7.79  normal   -  DATA ALARM: 4508 of 4508 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15045  45.2           -8.41  normal   -  DATA ALARM: 5496 of 5496 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15047  44.9          -12.07  normal   -  DATA ALARM: 6476 of 6476 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15048  45.0          -13.11  normal   -  DATA ALARM: 716 of 716 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15050  45.2          -11.47  normal   -  DATA ALARM: 1920 of 1920 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15052  45.3          -14.84  normal   -  DATA ALARM: 2876 of 2876 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15054  45.5           -9.51  normal   -  DATA ALARM: 3888 of 3888 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15056  44.5          -15.09  normal   -  DATA ALARM: 4872 of 4872 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15058  45.2          -14.35  normal   -  DATA ALARM: 5896 of 5896 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15059  45.2          -13.80  normal   -  DATA ALARM: 120 of 120 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15061  44.9          -13.22  normal   -  DATA ALARM: 1340 of 1340 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15063  45.2          -12.38  normal   -  DATA ALARM: 2336 of 2336 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15065  44.9          -18.66  ANOMALY  -  DATA ALARM: 3324 of 3324 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15067  45.3           -6.83  normal   -  DATA ALARM: 4324 of 4324 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15069  44.9           -9.69  normal   -  DATA ALARM: 5316 of 5316 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15071  45.2          -10.83  normal   -  DATA ALARM: 6316 of 6316 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15072  44.9          -10.28  normal   -  DATA ALARM: 516 of 516 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15074  45.0          -11.86  normal   -  DATA ALARM: 1732 of 1732 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15076  44.9          -11.09  normal   -  DATA ALARM: 2716 of 2716 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15078  45.0           -9.92  normal   -  DATA ALARM: 3708 of 3708 FIFO bytes wrong (T4-like)  likely: T4 1.00
+15080  44.7           -9.10  normal   -  DATA ALARM: 4700 of 4700 FIFO bytes wrong (T4-like)  likely: T4 1.00
+I,done
+
+1800 samples scored, 1084 with alarm, 0 skipped (fault/count), 0 bad checksum lines
+condition   scored  alarm-rate (3-of-5 filter)
+T1              400  0.995
+T2              400  0.610
+T3              400  0.995
+T4              400  0.110
+normal          200  0.000

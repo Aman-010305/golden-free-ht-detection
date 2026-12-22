@@ -1,0 +1,41 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Thu Dec 10 13:08:22 2026
+# Process ID         : 31520
+# Current directory  : C:/Users/LENOVO/AppData/Local/Temp/ht_sim_run/live_20261210_121354_board
+# Command line       : xsim.exe -log live.log -mode tcl -source {xsim.dir/live/xsim_script.tcl}
+# Log file           : C:/Users/LENOVO/AppData/Local/Temp/ht_sim_run/live_20261210_121354_board/live.log
+# Journal file       : C:/Users/LENOVO/AppData/Local/Temp/ht_sim_run/live_20261210_121354_board\xsim.jou
+# Running On         : AMAN
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26300
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13500H
+# CPU Frequency      : 3187 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 16
+# Host memory        : 16890 MB
+# Swap memory        : 13853 MB
+# Total Virtual      : 30743 MB
+# Available Virtual  : 1705 MB
+#-----------------------------------------------------------
+source xsim.dir/live/xsim_script.tcl
+# xsim {live} -autoloadwcfg -tclbatch {batch.tcl}
+Time resolution is 1 ps
+source batch.tcl
+## run all
+LIVE,apply,3181000000,sample 3181,mask 1,forced
+LIVE,apply,4340000000,sample 4340,mask 0,forced
+LIVE,apply,6205000000,sample 6205,mask 2,forced
+LIVE,apply,7196000000,sample 7196,mask 0,forced
+LIVE,apply,8929000000,sample 8929,mask 4,forced
+LIVE,apply,10002000000,sample 10002,mask 0,forced
+LIVE,apply,11761000000,sample 11761,mask 8,forced
+LIVE,apply,12287000000,sample 12287,mask 0,forced
+LIVE,samples,14144
+LIVE,armed_mask_mismatch_samples,0
+$finish called at time : 14144 us : File "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/tb/tb_live_replay.v" Line 161
+## quit
+INFO: [Common 17-206] Exiting xsim at Thu Dec 10 13:08:30 2026...

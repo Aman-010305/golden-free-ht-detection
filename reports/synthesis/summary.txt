@@ -1,0 +1,8 @@
+Out-of-context synthesis, part xc7z020clg400-1, 2025.2
+config | LUT | FF | BRAM36 | latches | timing WNS at 10 ns (post-synthesis estimate)
+ctrl_trojan_off | 123 | 198 | 0 | 0 | 5.774
+ctrl_trojan_t3_4 | 535 | 8645 | 4 | 0 | 2.258
+ctrl_trojan_t3_8 | 586 | 8649 | 8 | 0 | 2.258
+ctrl_trojan_t3_16 | 687 | 8657 | 16 | 0 | 2.258
+ctrl_trojan_t3_32 | 873 | 8673 | 32 | 0 | 2.258
+monitor | 496 | 847 | 0 | 0 | 2.698

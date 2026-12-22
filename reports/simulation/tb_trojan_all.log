@@ -1,0 +1,56 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Wed Dec  9 16:19:08 2026
+# Process ID         : 19876
+# Current directory  : C:/Users/LENOVO/AppData/Local/Temp/ht_sim_run/tb_trojan_all
+# Command line       : xsim.exe -log sim.log -mode tcl -source {xsim.dir/tball/xsim_script.tcl}
+# Log file           : C:/Users/LENOVO/AppData/Local/Temp/ht_sim_run/tb_trojan_all/sim.log
+# Journal file       : C:/Users/LENOVO/AppData/Local/Temp/ht_sim_run/tb_trojan_all\xsim.jou
+# Running On         : AMAN
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26300
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13500H
+# CPU Frequency      : 3187 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 16
+# Host memory        : 16890 MB
+# Swap memory        : 13853 MB
+# Total Virtual      : 30743 MB
+# Available Virtual  : 3177 MB
+#-----------------------------------------------------------
+source xsim.dir/tball/xsim_script.tcl
+# xsim {tball} -autoloadwcfg -tclbatch {run.tcl}
+Time resolution is 1 ps
+source run.tcl
+## log_wave -r /*
+## run all
+EVT,60000,ALL,reset released, all Trojans DISARMED
+EVT,280000,T1,ARMED
+EVT,380000,T1,TRIGGERED, PAYLOAD ACTIVE (toggle bank)
+EVT,650000,T1,DISARMED
+EVT,830000,T2,ARMED
+EVT,3080000,T2,TRIGGERED, PAYLOAD ACTIVE (leaks byte as power pattern)
+EVT,5150000,T2,DISARMED
+EVT,5330000,T3,ARMED
+EVT,6230000,T3,TRIGGERED, PAYLOAD ACTIVE (BRAM hammer)
+EVT,6600000,T3,DISARMED
+EVT,6780000,T4,ARMED
+EVT,7160000,T4,TRIGGERED by 0x5A at FIFO level >= 8
+EVT,7210000,T4,PAYLOAD ACTIVE (bit 0 of FIFO write data flipped)
+EVT,7650000,T4,read-back byte 9 is 21, written 20 (CORRUPTED)
+EVT,7680000,T4,read-back byte 10 is 20, written 21 (CORRUPTED)
+EVT,7710000,T4,read-back byte 11 is 23, written 22 (CORRUPTED)
+EVT,7740000,T4,read-back byte 12 is 22, written 23 (CORRUPTED)
+EVT,7740000,T4,data check done: 4 of 13 bytes wrong
+EVT,7810000,T4,DISARMED
+EVT,8030000,ALL,ARMED T1-T4, FORCE bit set
+EVT,8090000,ALL,PAYLOAD ACTIVE (forced, several at once)
+EVT,8160000,ALL,DISARMED
+Checks: 14   Errors: 0
+RESULT: ALL TESTS PASSED
+$finish called at time : 8210 ns : File "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/tb/tb_trojan_all.v" Line 178
+## quit
+INFO: [Common 17-206] Exiting xsim at Wed Dec  9 16:19:10 2026...

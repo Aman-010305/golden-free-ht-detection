@@ -1,0 +1,176 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Wed Dec  9 15:26:59 2026
+| Host         : AMAN running 64-bit major release  (build 9200)
+| Command      : report_timing -to [get_cells -hier -filter {NAME =~ *u_scan/counts_reg*}] -max_paths 3 -file C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/reports/cdc_rebuild_20261209/path_capture.rpt
+| Design       : system_wrapper
+| Device       : 7z020-clg400
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+| Design State : Routed
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             2.449ns  (required time - arrival time)
+  Source:                 system_i/proc_reset/U0/ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[48]/CLR
+                            (recovery check against rising-edge clock clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        6.774ns  (logic 0.580ns (8.562%)  route 6.194ns (91.438%))
+  Logic Levels:           1  (LUT1=1)
+  Clock Path Skew:        -0.218ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.820ns = ( 12.820 - 10.000 ) 
+    Source Clock Delay      (SCD):    3.185ns
+    Clock Pessimism Removal (CPR):    0.147ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  system_i/ps7/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    system_i/ps7/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  system_i/ps7/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=10140, routed)       1.891     3.185    system_i/proc_reset/U0/slowest_sync_clk
+    SLICE_X31Y105        FDRE                                         r  system_i/proc_reset/U0/ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X31Y105        FDRE (Prop_fdre_C_Q)         0.456     3.641 r  system_i/proc_reset/U0/ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N/Q
+                         net (fo=4, routed)           0.603     4.244    system_i/ht_detect/inst/aresetn
+    SLICE_X30Y104        LUT1 (Prop_lut1_I0_O)        0.124     4.368 f  system_i/ht_detect/inst/s_axi_bresp[1]_i_2/O
+                         net (fo=1077, routed)        5.591     9.959    system_i/ht_detect/inst/u_monitor/u_scan/FSM_sequential_state_reg[2]_0
+    SLICE_X52Y102        FDCE                                         f  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[48]/CLR
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  system_i/ps7/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    system_i/ps7/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  system_i/ps7/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=10140, routed)       1.641    12.820    system_i/ht_detect/inst/u_monitor/u_scan/aclk
+    SLICE_X52Y102        FDCE                                         r  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[48]/C
+                         clock pessimism              0.147    12.967    
+                         clock uncertainty           -0.154    12.813    
+    SLICE_X52Y102        FDCE (Recov_fdce_C_CLR)     -0.405    12.408    system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[48]
+  -------------------------------------------------------------------
+                         required time                         12.408    
+                         arrival time                          -9.959    
+  -------------------------------------------------------------------
+                         slack                                  2.449    
+
+Slack (MET) :             2.449ns  (required time - arrival time)
+  Source:                 system_i/proc_reset/U0/ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[49]/CLR
+                            (recovery check against rising-edge clock clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        6.774ns  (logic 0.580ns (8.562%)  route 6.194ns (91.438%))
+  Logic Levels:           1  (LUT1=1)
+  Clock Path Skew:        -0.218ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.820ns = ( 12.820 - 10.000 ) 
+    Source Clock Delay      (SCD):    3.185ns
+    Clock Pessimism Removal (CPR):    0.147ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  system_i/ps7/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    system_i/ps7/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  system_i/ps7/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=10140, routed)       1.891     3.185    system_i/proc_reset/U0/slowest_sync_clk
+    SLICE_X31Y105        FDRE                                         r  system_i/proc_reset/U0/ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X31Y105        FDRE (Prop_fdre_C_Q)         0.456     3.641 r  system_i/proc_reset/U0/ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N/Q
+                         net (fo=4, routed)           0.603     4.244    system_i/ht_detect/inst/aresetn
+    SLICE_X30Y104        LUT1 (Prop_lut1_I0_O)        0.124     4.368 f  system_i/ht_detect/inst/s_axi_bresp[1]_i_2/O
+                         net (fo=1077, routed)        5.591     9.959    system_i/ht_detect/inst/u_monitor/u_scan/FSM_sequential_state_reg[2]_0
+    SLICE_X52Y102        FDCE                                         f  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[49]/CLR
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  system_i/ps7/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    system_i/ps7/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  system_i/ps7/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=10140, routed)       1.641    12.820    system_i/ht_detect/inst/u_monitor/u_scan/aclk
+    SLICE_X52Y102        FDCE                                         r  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[49]/C
+                         clock pessimism              0.147    12.967    
+                         clock uncertainty           -0.154    12.813    
+    SLICE_X52Y102        FDCE (Recov_fdce_C_CLR)     -0.405    12.408    system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[49]
+  -------------------------------------------------------------------
+                         required time                         12.408    
+                         arrival time                          -9.959    
+  -------------------------------------------------------------------
+                         slack                                  2.449    
+
+Slack (MET) :             2.449ns  (required time - arrival time)
+  Source:                 system_i/proc_reset/U0/ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[50]/CLR
+                            (recovery check against rising-edge clock clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        6.774ns  (logic 0.580ns (8.562%)  route 6.194ns (91.438%))
+  Logic Levels:           1  (LUT1=1)
+  Clock Path Skew:        -0.218ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.820ns = ( 12.820 - 10.000 ) 
+    Source Clock Delay      (SCD):    3.185ns
+    Clock Pessimism Removal (CPR):    0.147ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  system_i/ps7/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    system_i/ps7/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  system_i/ps7/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=10140, routed)       1.891     3.185    system_i/proc_reset/U0/slowest_sync_clk
+    SLICE_X31Y105        FDRE                                         r  system_i/proc_reset/U0/ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X31Y105        FDRE (Prop_fdre_C_Q)         0.456     3.641 r  system_i/proc_reset/U0/ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N/Q
+                         net (fo=4, routed)           0.603     4.244    system_i/ht_detect/inst/aresetn
+    SLICE_X30Y104        LUT1 (Prop_lut1_I0_O)        0.124     4.368 f  system_i/ht_detect/inst/s_axi_bresp[1]_i_2/O
+                         net (fo=1077, routed)        5.591     9.959    system_i/ht_detect/inst/u_monitor/u_scan/FSM_sequential_state_reg[2]_0
+    SLICE_X52Y102        FDCE                                         f  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[50]/CLR
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  system_i/ps7/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    system_i/ps7/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  system_i/ps7/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=10140, routed)       1.641    12.820    system_i/ht_detect/inst/u_monitor/u_scan/aclk
+    SLICE_X52Y102        FDCE                                         r  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[50]/C
+                         clock pessimism              0.147    12.967    
+                         clock uncertainty           -0.154    12.813    
+    SLICE_X52Y102        FDCE (Recov_fdce_C_CLR)     -0.405    12.408    system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[50]
+  -------------------------------------------------------------------
+                         required time                         12.408    
+                         arrival time                          -9.959    
+  -------------------------------------------------------------------
+                         slack                                  2.449    
+
+
+
+

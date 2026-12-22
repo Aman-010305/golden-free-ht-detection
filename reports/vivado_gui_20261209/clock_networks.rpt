@@ -1,0 +1,45 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+----------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Wed Dec  9 11:38:40 2026
+| Host         : AMAN running 64-bit major release  (build 9200)
+| Command      : report_clock_networks -file C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/reports/vivado_gui_20261209/clock_networks.rpt
+| Design       : system_wrapper
+| Device       : 7z020-clg400
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+| Design State : Routed
+----------------------------------------------------------------------------------------------------------------------------------------------
+
+Clock Networks Report
+
+
+Constrained Clocks
+-------------------
+
+Clock clk_fpga_0 (100MHz)(endpoints: 10140 clock, 0 nonclock)
+PS7/FCLKCLK[0] (system_i/ps7/inst/PS7_i)
+
+Clock ro0 (333.333MHz)(endpoints: 1 clock, 1 nonclock)
+LUT1/O (system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/u_ro/g_inv[6].u_inv)
+
+Clock ro1 (333.333MHz)(endpoints: 1 clock, 1 nonclock)
+LUT1/O (system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/u_ro/g_inv[6].u_inv)
+
+Clock ro2 (333.333MHz)(endpoints: 1 clock, 1 nonclock)
+LUT1/O (system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/u_ro/g_inv[6].u_inv)
+
+Clock ro3 (333.333MHz)(endpoints: 1 clock, 1 nonclock)
+LUT1/O (system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/u_ro/g_inv[6].u_inv)
+
+Clock ro4 (333.333MHz)(endpoints: 1 clock, 1 nonclock)
+LUT1/O (system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/u_ro/g_inv[6].u_inv)
+
+Clock ro5 (333.333MHz)(endpoints: 1 clock, 1 nonclock)
+LUT1/O (system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/u_ro/g_inv[6].u_inv)
+
+Clock ro6 (333.333MHz)(endpoints: 1 clock, 1 nonclock)
+LUT1/O (system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/u_ro/g_inv[6].u_inv)
+
+Clock ro7 (333.333MHz)(endpoints: 1 clock, 1 nonclock)
+LUT1/O (system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/u_ro/g_inv[6].u_inv)
+

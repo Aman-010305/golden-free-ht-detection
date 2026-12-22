@@ -1,0 +1,101 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Wed Dec  9 15:26:58 2026
+| Host         : AMAN running 64-bit major release  (build 9200)
+| Command      : report_timing -from [get_cells -hier -filter {NAME =~ *u_scan/clr_reg}] -max_paths 3 -file C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/reports/cdc_rebuild_20261209/path_clear.rpt
+| Design       : system_wrapper
+| Device       : 7z020-clg400
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+| Design State : Routed
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             6.224ns  (required time - arrival time)
+  Source:                 system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/prescale_reg/CLR
+                            (rising edge-triggered cell FDCE clocked by ro7  {rise@0.000ns fall@1.500ns period=3.000ns})
+  Path Group:             ro7
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            10.000ns  (MaxDelay Path 10.000ns)
+  Data Path Delay:        3.371ns  (logic 0.456ns (13.529%)  route 2.915ns (86.471%))
+  Logic Levels:           0  
+  Timing Exception:       MaxDelay Path 10.000ns -datapath_only
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X57Y90                                      0.000     0.000 r  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C
+    SLICE_X57Y90         FDPE (Prop_fdpe_C_Q)         0.456     0.456 f  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/Q
+                         net (fo=210, routed)         2.915     3.371    system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/out
+    SLICE_X37Y101        FDCE                                         f  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/prescale_reg/CLR
+  -------------------------------------------------------------------    -------------------
+
+                         max delay                   10.000    10.000    
+    SLICE_X37Y101        FDCE (Recov_fdce_C_CLR)     -0.405     9.595    system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/prescale_reg
+  -------------------------------------------------------------------
+                         required time                          9.595    
+                         arrival time                          -3.371    
+  -------------------------------------------------------------------
+                         slack                                  6.224    
+
+Slack (MET) :             6.256ns  (required time - arrival time)
+  Source:                 system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[10]/CLR
+                            (rising edge-triggered cell FDCE clocked by ro7_div2  {rise@0.000ns fall@3.000ns period=6.000ns})
+  Path Group:             ro7_div2
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            10.000ns  (MaxDelay Path 10.000ns)
+  Data Path Delay:        3.339ns  (logic 0.456ns (13.655%)  route 2.883ns (86.345%))
+  Logic Levels:           0  
+  Timing Exception:       MaxDelay Path 10.000ns -datapath_only
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X57Y90                                      0.000     0.000 r  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C
+    SLICE_X57Y90         FDPE (Prop_fdpe_C_Q)         0.456     0.456 f  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/Q
+                         net (fo=210, routed)         2.883     3.339    system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/out
+    SLICE_X37Y104        FDCE                                         f  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[10]/CLR
+  -------------------------------------------------------------------    -------------------
+
+                         max delay                   10.000    10.000    
+    SLICE_X37Y104        FDCE (Recov_fdce_C_CLR)     -0.405     9.595    system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[10]
+  -------------------------------------------------------------------
+                         required time                          9.595    
+                         arrival time                          -3.339    
+  -------------------------------------------------------------------
+                         slack                                  6.256    
+
+Slack (MET) :             6.256ns  (required time - arrival time)
+  Source:                 system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[11]/CLR
+                            (rising edge-triggered cell FDCE clocked by ro7_div2  {rise@0.000ns fall@3.000ns period=6.000ns})
+  Path Group:             ro7_div2
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            10.000ns  (MaxDelay Path 10.000ns)
+  Data Path Delay:        3.339ns  (logic 0.456ns (13.655%)  route 2.883ns (86.345%))
+  Logic Levels:           0  
+  Timing Exception:       MaxDelay Path 10.000ns -datapath_only
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X57Y90                                      0.000     0.000 r  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C
+    SLICE_X57Y90         FDPE (Prop_fdpe_C_Q)         0.456     0.456 f  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/Q
+                         net (fo=210, routed)         2.883     3.339    system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/out
+    SLICE_X37Y104        FDCE                                         f  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[11]/CLR
+  -------------------------------------------------------------------    -------------------
+
+                         max delay                   10.000    10.000    
+    SLICE_X37Y104        FDCE (Recov_fdce_C_CLR)     -0.405     9.595    system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[11]
+  -------------------------------------------------------------------
+                         required time                          9.595    
+                         arrival time                          -3.339    
+  -------------------------------------------------------------------
+                         slack                                  6.256    
+
+
+
+

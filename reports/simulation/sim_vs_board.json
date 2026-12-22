@@ -1,0 +1,34 @@
+{
+ "note": "tb_trojan_all (Vivado xsim, 14 checks, 0 errors) runs the same natural trigger sequences that the firmware performs on the board; board column: scripts/natural_trigger_test.tcl, 22 checks passed, 0 failed.",
+ "image": "sim_timeline.png",
+ "caption": "Timeline taken from the simulation event log; the exact waveform database is reports/simulation/waveforms/tb_trojan_all.wdb (open with sim/wave_trojan_all.tcl).",
+ "rows": [
+  {
+   "trojan": "T1",
+   "sim": "sequence 0xDE 0xAD: ARMED, then ACTIVE",
+   "board": "sequence 0xDE 0xAD: ARMED, then ACTIVE; negative control (AD, 11, DE, 22, AD) not triggered",
+   "match": true
+  },
+  {
+   "trojan": "T2",
+   "sim": "32nd accepted read: ARMED, then ACTIVE",
+   "board": "32nd accepted read: ARMED, then ACTIVE; negative control (31 pops) not triggered",
+   "match": true
+  },
+  {
+   "trojan": "T3",
+   "sim": "4th FIFO overflow: ARMED, then ACTIVE",
+   "board": "4th FIFO overflow: ARMED, then ACTIVE; negative control (3 overflows) not triggered",
+   "match": true
+  },
+  {
+   "trojan": "T4",
+   "sim": "0x5A at level >= 8: ARMED, then ACTIVE; read-back: bytes after 0x5A wrong (bit 0 flipped), 4 of 13",
+   "board": "0x5A at level >= 8: ARMED, then TRIGGERED; negative control (0x5A at level 4) not triggered; read-back: 10 10 10 10 10 10 10 10 5A C2 C2 C2 C2",
+   "match": true
+  }
+ ],
+ "limits": "The simulation reproduces the state machines, the trigger sequences and the T4 data corruption bit-for-bit. It cannot reproduce the sensor reaction (supply droop): that needs the physical power network and is visible only on the board.",
+ "sim_checks": 14,
+ "sim_errors": 0
+}

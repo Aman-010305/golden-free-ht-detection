@@ -1,0 +1,80 @@
+﻿INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_cell.v" into library work
+INFO: [VRFC 10-311] analyzing module ro_cell
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_sensor.v" into library work
+INFO: [VRFC 10-311] analyzing module ro_sensor
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_scan_ctrl.v" into library work
+INFO: [VRFC 10-311] analyzing module ro_scan_ctrl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/monitor_axi_slave.v" into library work
+INFO: [VRFC 10-311] analyzing module monitor_axi_slave
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/tb/tb_ro_monitor.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_ro_monitor
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/Xilinx_Vivado/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe tb_ro_monitor -s s -debug typical 
+Multi-threading is on. Using 14 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.ro_cell(SIM_HALF_PS=1500)
+Compiling module work.ro_sensor(SIM_HALF_PS=1500)
+Compiling module work.ro_cell(SIM_HALF_PS=1580)
+Compiling module work.ro_sensor(SIM_HALF_PS=1580)
+Compiling module work.ro_cell(SIM_HALF_PS=1660)
+Compiling module work.ro_sensor(SIM_HALF_PS=1660)
+Compiling module work.ro_cell(SIM_HALF_PS=1740)
+Compiling module work.ro_sensor(SIM_HALF_PS=1740)
+Compiling module work.ro_cell(SIM_HALF_PS=1820)
+Compiling module work.ro_sensor(SIM_HALF_PS=1820)
+Compiling module work.ro_cell(SIM_HALF_PS=1900)
+Compiling module work.ro_sensor(SIM_HALF_PS=1900)
+Compiling module work.ro_cell(SIM_HALF_PS=1980)
+Compiling module work.ro_sensor(SIM_HALF_PS=1980)
+Compiling module work.ro_cell(SIM_HALF_PS=2060)
+Compiling module work.ro_sensor(SIM_HALF_PS=2060)
+Compiling module work.ro_scan_ctrl_default
+Compiling module work.monitor_axi_slave
+Compiling module work.tb_ro_monitor
+Built simulation snapshot s
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed Dec  9 10:37:54 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/s/xsim_script.tcl
+# xsim {s} -wdb {tb_ro_monitor.wdb} -autoloadwcfg -tclbatch {run.tcl}
+Time resolution is 1 ps
+source run.tcl
+## log_wave -r /tb_ro_monitor
+## run all
+---- RO sensor and monitor test ----
+TEST: 1. Identification and reset values
+  PASS
+TEST: 2. Errors for unmapped and read-only addresses
+  PASS
+TEST: 3. Single scan counts
+  PASS
+TEST: 4. Held sample, overrun and acknowledge
+  PASS
+TEST: 5. Continuous mode and counter clear
+  PASS
+TEST: 6. Trojan flags: payload on for a whole scan
+  PASS
+TEST: 7. Trojan flags: payload changes during a scan
+  PASS
+TEST: 8. Dead sensor raises the fault flags
+  PASS
+TEST: 9. Reset during a scan
+  PASS
+Checks: 58   Errors: 0
+RESULT: ALL TESTS PASSED
+$finish called at time : 1119710 ns : File "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/tb/tb_ro_monitor.v" Line 228
+## exit
+INFO: [Common 17-206] Exiting xsim at Wed Dec  9 10:37:57 2026...

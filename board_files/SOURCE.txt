@@ -1,0 +1,4 @@
+﻿PYNQ-Z2 board definition (vendor tul.com.tw), downloaded 2 December 2026 from
+AMD's Vivado board store:
+https://github.com/Xilinx/XilinxBoardStore/tree/master/boards/TUL/pynq-z2/A.0
+Used only by block_design_draft/create_bd.tcl; the Vivado installation is not changed.

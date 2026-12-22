@@ -1,0 +1,18 @@
+{
+ "run": "20261209_155759_board",
+ "samples_shown": 1800,
+ "commands_replayed": 4,
+ "armed_mask_mismatch_samples": 0,
+ "board_verdicts": {
+  "no Trojan": 206,
+  "T2+T3 DETECTED": 537,
+  "T2 DETECTED": 96,
+  "ANOMALY (cause unknown)": 68,
+  "slow alarm": 85,
+  "T1+T2 DETECTED": 9,
+  "T1+T4 DETECTED": 1,
+  "T3 DETECTED": 398,
+  "T4 DETECTED": 400
+ },
+ "log": "reports\\simulation\\live_replay_20261209_155759_board.log"
+}

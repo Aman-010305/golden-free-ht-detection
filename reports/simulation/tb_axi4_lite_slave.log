@@ -1,0 +1,52 @@
+﻿INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/sync_fifo.v" into library work
+INFO: [VRFC 10-311] analyzing module sync_fifo
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/register_bank.v" into library work
+INFO: [VRFC 10-311] analyzing module register_bank
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/axi4_lite_slave.v" into library work
+INFO: [VRFC 10-311] analyzing module axi4_lite_slave
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/tb/tb_axi4_lite_slave.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_axi4_lite_slave
+INFO: [VRFC 10-311] analyzing module tb_axi_checker
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/Xilinx_Vivado/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe tb_axi4_lite_slave -s s -debug typical 
+Multi-threading is on. Using 14 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3645] port 'trojan_status' remains unconnected for this instance [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/tb/tb_axi4_lite_slave.v:45]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.sync_fifo_default
+Compiling module work.register_bank
+Compiling module work.axi4_lite_slave_default
+Compiling module work.tb_axi_checker
+Compiling module work.tb_axi4_lite_slave
+Built simulation snapshot s
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed Dec  9 10:37:06 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/s/xsim_script.tcl
+# xsim {s} -wdb {tb_axi4_lite_slave.wdb} -autoloadwcfg -tclbatch {run.tcl}
+Time resolution is 1 ps
+source run.tcl
+## log_wave -r /tb_axi4_lite_slave
+## run all
+---- AXI4-Lite slave test ----
+read 000000a5, written 000000a5 : match
+-------------------------------
+Handshakes: AW 1  W 1  B 1  AR 1  R 1
+Clock rising edges: 17 (period 10 ns)
+Checks: 67   Passed: 67   Errors: 0
+RESULT: ALL TESTS PASSED
+$finish called at time : 170 ns : File "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/tb/tb_axi4_lite_slave.v" Line 161
+## exit
+INFO: [Common 17-206] Exiting xsim at Wed Dec  9 10:37:08 2026...

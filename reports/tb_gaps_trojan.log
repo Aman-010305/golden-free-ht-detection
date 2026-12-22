@@ -1,0 +1,31 @@
+﻿
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Fri Dec  4 18:32:56 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/tb_gaps_trojan/xsim_script.tcl
+# xsim {tb_gaps_trojan} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+---- Gap tests: Trojan intensity, limits and counters ----
+TEST: 1. T1 and T2 toggle bank: groups on at intensity 0..3
+  PASS
+TEST: 2. T3 BRAM hammer: blocks on at intensity 0..3
+  PASS
+TEST: 3. Time limit below the minimum is raised to 2^10 clocks
+  PASS
+TEST: 4. Time limit 0 uses the default (2^12 clocks here)
+  PASS
+TEST: 5. T2 bit time below the minimum is raised to 2^4 clocks
+  PASS
+TEST: 6. Event and activation counters saturate at 0xFFFF
+  PASS
+Checks: 33   Errors: 0
+RESULT: ALL TESTS PASSED
+$finish called at time : 58190 ns : File "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/tb/tb_gaps.v" Line 176
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Dec  4 18:32:59 2026...

@@ -1,0 +1,17 @@
+U-Boot 2019.01 (Oct 03 2019 - 17:23:05 +0000) Xilinx Zynq ZC702
+CPU:   Zynq 7z020
+Silicon: v3.1
+DRAM:  ECC disabled 512 MiB
+MMC:   mmc@e0100000: 0
+Loading Environment from SPI Flash... SF: Detected s25fl128s_64k with page size 256 Bytes, erase size 64 KiB, total 16 MiB
+*** Warning - bad CRC, using default environment
+In:    serial@e0000000
+Out:   serial@e0000000
+Err:   serial@e0000000
+Net:   ZYNQ GEM: e000b000, phyaddr 1, interface rgmii-id
+SF: Detected s25fl128s_64k with page size 256 Bytes, erase size 64 KiB, total 16 MiB
+Warning: ethernet@e000b000 using MAC address from ROM
+eth0: ethernet@e000b000
+U-BOOT for xilinx-pynqz2-2019.1
+Hit any key to stop autoboot:  4  3  2 
+ 1 

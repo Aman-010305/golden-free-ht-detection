@@ -1,0 +1,63 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Wed Dec  9 11:19:12 2026
+| Host         : AMAN running 64-bit major release  (build 9200)
+| Command      : report_clock_interaction -file C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/reports/recheck_20261209/clock_interaction.rpt
+| Design       : system_wrapper
+| Device       : 7z020-clg400
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+| Design State : Routed
+-------------------------------------------------------------------------------------------------------------------------------------------------
+
+Clock Interaction Report
+
+Clock Interaction Table
+-----------------------
+
+                            WNS                            TNS Failing  TNS Total    WNS Path         Clock-Pair           Inter-Clock          
+From Clock    To Clock      Clock Edges  WNS(ns)  TNS(ns)    Endpoints    Endpoints  Requirement(ns)  Classification       Constraints          
+------------  ------------  -----------  -------  -------  -----------  -----------  ---------------  -------------------  -------------------  
+clk_fpga_0    clk_fpga_0    rise - rise     1.00     0.00            0        22467            10.00  Clean                Timed                
+clk_fpga_0    ro0                                                    0            1                   Ignored              Asynchronous Groups  
+clk_fpga_0    ro0_div2                                               0           25                   Ignored              Asynchronous Groups  
+clk_fpga_0    ro1                                                    0            1                   Ignored              Asynchronous Groups  
+clk_fpga_0    ro1_div2                                               0           25                   Ignored              Asynchronous Groups  
+clk_fpga_0    ro2                                                    0            1                   Ignored              Asynchronous Groups  
+clk_fpga_0    ro2_div2                                               0           25                   Ignored              Asynchronous Groups  
+clk_fpga_0    ro3                                                    0            1                   Ignored              Asynchronous Groups  
+clk_fpga_0    ro3_div2                                               0           25                   Ignored              Asynchronous Groups  
+clk_fpga_0    ro4                                                    0            1                   Ignored              Asynchronous Groups  
+clk_fpga_0    ro4_div2                                               0           25                   Ignored              Asynchronous Groups  
+clk_fpga_0    ro5                                                    0            1                   Ignored              Asynchronous Groups  
+clk_fpga_0    ro5_div2                                               0           25                   Ignored              Asynchronous Groups  
+clk_fpga_0    ro6                                                    0            1                   Ignored              Asynchronous Groups  
+clk_fpga_0    ro6_div2                                               0           25                   Ignored              Asynchronous Groups  
+clk_fpga_0    ro7                                                    0            1                   Ignored              Asynchronous Groups  
+clk_fpga_0    ro7_div2                                               0           25                   Ignored              Asynchronous Groups  
+ro0_div2      clk_fpga_0                                             0           25                   Ignored              Asynchronous Groups  
+ro0_div2      ro0           rise - rise     1.03     0.00            0            1             3.00  Clean                Timed                
+ro0_div2      ro0_div2      rise - rise     2.84     0.00            0           25             6.00  Clean                Timed                
+ro1_div2      clk_fpga_0                                             0           25                   Ignored              Asynchronous Groups  
+ro1_div2      ro1           rise - rise     1.51     0.00            0            1             3.00  Clean                Timed                
+ro1_div2      ro1_div2      rise - rise     2.95     0.00            0           25             6.00  Clean                Timed                
+ro2_div2      clk_fpga_0                                             0           25                   Ignored              Asynchronous Groups  
+ro2_div2      ro2           rise - rise     1.43     0.00            0            1             3.00  Clean                Timed                
+ro2_div2      ro2_div2      rise - rise     2.43     0.00            0           25             6.00  Clean                Timed                
+ro3_div2      clk_fpga_0                                             0           25                   Ignored              Asynchronous Groups  
+ro3_div2      ro3           rise - rise     0.92     0.00            0            1             3.00  Clean                Timed                
+ro3_div2      ro3_div2      rise - rise     3.02     0.00            0           25             6.00  Clean                Timed                
+ro4_div2      clk_fpga_0                                             0           25                   Ignored              Asynchronous Groups  
+ro4_div2      ro4           rise - rise     1.69     0.00            0            1             3.00  Clean                Timed                
+ro4_div2      ro4_div2      rise - rise     2.65     0.00            0           25             6.00  Clean                Timed                
+ro5_div2      clk_fpga_0                                             0           25                   Ignored              Asynchronous Groups  
+ro5_div2      ro5           rise - rise     0.94     0.00            0            1             3.00  Clean                Timed                
+ro5_div2      ro5_div2      rise - rise     2.90     0.00            0           25             6.00  Clean                Timed                
+ro6_div2      clk_fpga_0                                             0           25                   Ignored              Asynchronous Groups  
+ro6_div2      ro6           rise - rise     1.33     0.00            0            1             3.00  Clean                Timed                
+ro6_div2      ro6_div2      rise - rise     3.00     0.00            0           25             6.00  Clean                Timed                
+ro7_div2      clk_fpga_0                                             0           25                   Ignored              Asynchronous Groups  
+ro7_div2      ro7           rise - rise     1.08     0.00            0            1             3.00  Clean                Timed                
+ro7_div2      ro7_div2      rise - rise     3.03     0.00            0           25             6.00  Clean                Timed                
+
+

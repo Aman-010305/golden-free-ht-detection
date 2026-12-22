@@ -1,0 +1,71 @@
+HARDWARE EVALUATION (real PYNQ-Z2 measurements)
+
+features B, K 2, threshold -18.995
+training sensor mean   : 39472 37138 39781 38375 40762 41240 41044 41064
+training sensor std    : 8.0 5.8 7.2 6.0 6.5 6.1 7.1 6.1
+
+condition    level n_trojan  recall    fpr    auc  rec 3/5  fpr 3/5
+normal         all        0       -  0.612      -    0.597        -
+T1             all     9600   0.782  0.612  0.685    0.774    0.597
+T1               0     2400   0.352  0.612  0.382    0.332    0.597
+T1               1     2400   0.775  0.612  0.555    0.774    0.597
+T1               2     2400   1.000  0.612  0.804    0.995    0.597
+T1               3     2400   1.000  0.612  1.000    0.995    0.597
+T1+T2          all     8701   0.860  0.612  0.765    0.864    0.597
+T1+T2            0     2173   0.647  0.612  0.504    0.633    0.597
+T1+T2            1     2176   0.794  0.612  0.674    0.834    0.597
+T1+T2            2     2177   1.000  0.612  0.882    0.994    0.597
+T1+T2            3     2175   1.000  0.612  1.000    0.994    0.597
+T1+T2+T3+T4    all     4353   1.000  0.612  0.972    0.989    0.597
+T1+T2+T3+T4      0     1088   1.000  0.612  0.889    0.989    0.597
+T1+T2+T3+T4      1     1085   1.000  0.612  1.000    0.989    0.597
+T1+T2+T3+T4      2     1089   1.000  0.612  1.000    0.989    0.597
+T1+T2+T3+T4      3     1091   1.000  0.612  1.000    0.989    0.597
+T1+T3          all     9600   0.998  0.612  0.916    0.995    0.597
+T1+T3            0     2400   0.993  0.612  0.690    0.995    0.597
+T1+T3            1     2400   1.000  0.612  0.974    0.995    0.597
+T1+T3            2     2400   1.000  0.612  1.000    0.995    0.597
+T1+T3            3     2400   1.000  0.612  1.000    0.995    0.597
+T1+T3+T4       all     9600   1.000  0.612  0.917    0.995    0.597
+T1+T3+T4         0     2400   0.998  0.612  0.690    0.995    0.597
+T1+T3+T4         1     2400   1.000  0.612  0.976    0.995    0.597
+T1+T3+T4         2     2400   1.000  0.612  1.000    0.995    0.597
+T1+T3+T4         3     2400   1.000  0.612  1.000    0.995    0.597
+T2             all     4335   0.886  0.656  0.741    0.833    0.664
+T2               0     1083   0.573  0.618  0.492    0.601    0.601
+T2               1     1084   0.970  0.622  0.668    0.871    0.618
+T2               2     1084   1.000  0.640  0.829    0.958    0.632
+T2               3     1084   1.000  0.627  1.000    0.902    0.625
+T2+T3          all     8702   0.954  0.612  0.831    0.962    0.597
+T2+T3            0     2177   0.822  0.612  0.619    0.865    0.597
+T2+T3            1     2175   0.993  0.612  0.793    0.993    0.597
+T2+T3            2     2175   1.000  0.612  0.912    0.994    0.597
+T2+T3            3     2175   1.000  0.612  1.000    0.994    0.597
+T3             all     9600   0.939  0.612  0.773    0.939    0.597
+T3               0     2400   0.769  0.612  0.554    0.772    0.597
+T3               1     2400   0.989  0.612  0.680    0.993    0.597
+T3               2     2400   1.000  0.612  0.857    0.995    0.597
+T3               3     2400   1.000  0.612  1.000    0.995    0.597
+T4             all     9600   0.712  0.612  0.537    0.700    0.597
+T4               0     2400   0.621  0.612  0.462    0.620    0.597
+T4               1     2400   0.677  0.612  0.531    0.665    0.597
+T4               2     2400   0.862  0.612  0.594    0.847    0.597
+T4               3     2400   0.688  0.612  0.563    0.670    0.597
+
+IDENTITY (which Trojan), leave-one-session-out over 3 sessions, 83691 samples
+Trojan   precision   recall     F1  support
+T1           0.929    0.977  0.952    41854
+T2           0.895    0.932  0.913    26091
+T3           0.986    0.958  0.972    41855
+T4           1.000    1.000  1.000    23553
+exact match of the whole Trojan set: Trojan samples 0.892, all samples 0.898
+exact match by condition: T1 0.87, T1+T2 0.92, T1+T2+T3+T4 0.91, T1+T3 0.97, T1+T3+T4 0.95, T2 0.80, T2+T3 0.89, T3 0.68, T4 1.00, normal 0.95
+T4 is decided only by the FIFO read-back rule; T1..T3 by the random forest.
+identity model saved to C:\RVCE\AXI4_Lite_Slave_RTL_Design_and_Simulation\reports\hardware_model\identify.joblib
+FIFO read-back check: 0 of 16800 normal samples had a mismatch (should be 0); 23553 of 23553 samples with T4 armed had one
+
+Read with care:
+- Trojans were forced active by the ARM program; the trigger logic was not tested.
+- One board (or the boards listed in board_id), one placement of the sensors.
+- Normal-only training: results describe detection of these four research Trojans only.
+- Thresholds come from the validation sessions; the test sessions were scored once.

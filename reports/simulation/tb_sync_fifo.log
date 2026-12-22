@@ -1,0 +1,70 @@
+﻿INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/sync_fifo.v" into library work
+INFO: [VRFC 10-311] analyzing module sync_fifo
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/register_bank.v" into library work
+INFO: [VRFC 10-311] analyzing module register_bank
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/axi4_lite_slave.v" into library work
+INFO: [VRFC 10-311] analyzing module axi4_lite_slave
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/tb/tb_sync_fifo.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_sync_fifo
+INFO: [VRFC 10-311] analyzing module tb_fifo_scoreboard
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/Xilinx_Vivado/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe tb_sync_fifo -s s -debug typical 
+Multi-threading is on. Using 14 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.tb_fifo_scoreboard
+Compiling module work.sync_fifo_default
+Compiling module work.tb_sync_fifo
+Built simulation snapshot s
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed Dec  9 10:36:52 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/s/xsim_script.tcl
+# xsim {s} -wdb {tb_sync_fifo.wdb} -autoloadwcfg -tclbatch {run.tcl}
+Time resolution is 1 ps
+source run.tcl
+## log_wave -r /tb_sync_fifo
+## run all
+---- Synchronous FIFO test ----
+read a1, expected a1 : match
+read b2, expected b2 : match
+read c3, expected c3 : match
+read d4, expected d4 : match
+read 10, expected 10 : match
+read 11, expected 11 : match
+read 12, expected 12 : match
+read 13, expected 13 : match
+read 14, expected 14 : match
+read 15, expected 15 : match
+read 16, expected 16 : match
+read 17, expected 17 : match
+read 18, expected 18 : match
+read 19, expected 19 : match
+read 1a, expected 1a : match
+read 1b, expected 1b : match
+read 1c, expected 1c : match
+read 1d, expected 1d : match
+read 1e, expected 1e : match
+read 1f, expected 1f : match
+read 5a, expected 5a : match
+read 6b, expected 6b : match
+-------------------------------
+Clock rising edges: 66 (period 10 ns)
+Data comparisons  : 22
+Checks: 228   Passed: 228   Errors: 0
+RESULT: ALL TESTS PASSED
+$finish called at time : 660 ns : File "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/tb/tb_sync_fifo.v" Line 172
+## exit
+INFO: [Common 17-206] Exiting xsim at Wed Dec  9 10:37:02 2026...

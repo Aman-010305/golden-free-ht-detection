@@ -1,0 +1,15 @@
+SYNTHETIC DATA - not FPGA measurements
+assumed effect 8.0 sigma, features B, K = 1, seed 2026
+rows: train 4800, validation 2400, test 10400
+overall (all Trojan conditions and intensities pooled): accuracy 0.2674, precision 0.9971, recall 0.1865, f1 0.3143, fpr 0.0048, fnr 0.8135, auc 0.7114
+confusion: tp 1746 fp 5 tn 1035 fn 7614
+exact vs max-component decisions differ on 0.000 % of test samples
+supervised type classification accuracy (separate session): 0.5925
+
+full intensity, seen temperatures (recall / AUC):
+  effect  0.0 sigma: T1 0.000/0.471  T2 0.000/0.458  T3 0.004/0.517  T4 0.004/0.475   normal FPR 0.004
+  effect  1.0 sigma: T1 0.000/0.424  T2 0.000/0.435  T3 0.004/0.541  T4 0.004/0.475   normal FPR 0.004
+  effect  2.0 sigma: T1 0.004/0.465  T2 0.000/0.433  T3 0.004/0.566  T4 0.004/0.475   normal FPR 0.004
+  effect  4.0 sigma: T1 0.033/0.710  T2 0.000/0.485  T3 0.008/0.617  T4 0.004/0.475   normal FPR 0.004
+  effect  8.0 sigma: T1 0.842/0.994  T2 0.033/0.746  T3 0.042/0.724  T4 0.004/0.475   normal FPR 0.004
+  effect 16.0 sigma: T1 1.000/1.000  T2 0.867/0.996  T3 0.221/0.899  T4 0.004/0.475   normal FPR 0.004

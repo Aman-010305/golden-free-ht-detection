@@ -1,0 +1,58 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Tue Dec  1 08:58:41 2026
+| Host         : AMAN running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/reports/implementation/utilization_hierarchical.rpt
+| Design       : system_wrapper
+| Device       : xc7z020clg400-1
+| Speed File   : -1
+| Design State : Routed
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------------------------------------------+-------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+|                     Instance                     |                      Module                     | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP Blocks |
++--------------------------------------------------+-------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+| system_wrapper                                   |                                           (top) |       1880 |       1872 |       6 |    2 | 10280 |     32 |      0 |          0 |
+|   system_i                                       |                                          system |       1880 |       1872 |       6 |    2 | 10280 |     32 |      0 |          0 |
+|     ctrl                                         |                                   system_ctrl_0 |        772 |        766 |       6 |    0 |  8676 |     32 |      0 |          0 |
+|       inst                                       |                                 axi4_lite_slave |        772 |        766 |       6 |    0 |  8676 |     32 |      0 |          0 |
+|         (inst)                                   |                                 axi4_lite_slave |         16 |         16 |       0 |    0 |    88 |      0 |      0 |          0 |
+|         g_trojan.u_ctrl                          |                                     trojan_ctrl |        291 |        291 |       0 |    0 |   237 |      0 |      0 |          0 |
+|         g_trojan.u_t1_bank                       |                              trojan_toggle_bank |          2 |          2 |       0 |    0 |  4097 |      0 |      0 |          0 |
+|         g_trojan.u_t2_bank                       |                           trojan_toggle_bank_35 |          2 |          2 |       0 |    0 |  4097 |      0 |      0 |          0 |
+|         g_trojan.u_t3_hammer                     |                              trojan_bram_hammer |        310 |        310 |       0 |    0 |    44 |     32 |      0 |          0 |
+|         u_register_bank                          |                                   register_bank |        100 |        100 |       0 |    0 |   100 |      0 |      0 |          0 |
+|         u_sync_fifo                              |                                       sync_fifo |         56 |         50 |       6 |    0 |    13 |      0 |      0 |          0 |
+|     monitor                                      |                                system_monitor_0 |        496 |        496 |       0 |    0 |   847 |      0 |      0 |          0 |
+|       inst                                       |                               monitor_axi_slave |        496 |        496 |       0 |    0 |   847 |      0 |      0 |          0 |
+|         (inst)                                   |                               monitor_axi_slave |        216 |        216 |       0 |    0 |   391 |      0 |      0 |          0 |
+|         (u_scan)                                 |                                    ro_scan_ctrl |        175 |        175 |       0 |    0 |   248 |      0 |      0 |          0 |
+|     smartconnect                                 |                           system_smartconnect_0 |        602 |        601 |       0 |    1 |   724 |      0 |      0 |          0 |
+|       inst                                       |                                         bd_f27b |        602 |        601 |       0 |    1 |   724 |      0 |      0 |          0 |
+|         s00_entry_pipeline                       |                   s00_entry_pipeline_imp_P0QJ7N |        405 |        405 |       0 |    0 |   427 |      0 |      0 |          0 |
+|           s00_mmu                                |                                bd_f27b_s00mmu_0 |        179 |        179 |       0 |    0 |   208 |      0 |      0 |          0 |
+|             inst                                 |                              sc_mmu_v1_0_16_top |        179 |        179 |       0 |    0 |   208 |      0 |      0 |          0 |
+|               gen_endpoint.decerr_slave_inst     |                     sc_mmu_v1_0_16_decerr_slave |         56 |         56 |       0 |    0 |    41 |      0 |      0 |          0 |
+|               ar_reg_stall                       |    sc_util_v1_0_4_axi_reg_stall__parameterized0 |         47 |         47 |       0 |    0 |    72 |      0 |      0 |          0 |
+|               aw_reg_stall                       | sc_util_v1_0_4_axi_reg_stall__parameterized0_12 |         41 |         41 |       0 |    0 |    72 |      0 |      0 |          0 |
+|           s00_si_converter                       |                                bd_f27b_s00sic_0 |        219 |        219 |       0 |    0 |   187 |      0 |      0 |          0 |
+|             inst                                 |                     sc_si_converter_v1_0_16_top |        219 |        219 |       0 |    0 |   187 |      0 |      0 |          0 |
+|               gen_axilite_conv.axilite_conv_inst |            sc_si_converter_v1_0_16_axilite_conv |        217 |        217 |       0 |    0 |   183 |      0 |      0 |          0 |
+|         switchboards                             |                         switchboards_imp_A3F9AL |         95 |         95 |       0 |    0 |   170 |      0 |      0 |          0 |
+|           i_nodes                                |                             i_nodes_imp_1Q85AT1 |         77 |         77 |       0 |    0 |   170 |      0 |      0 |          0 |
+|             i_r_node                             |                                   bd_f27b_rni_0 |         22 |         22 |       0 |    0 |    55 |      0 |      0 |          0 |
+|               inst                               |            sc_node_v1_0_19_top__parameterized12 |         22 |         22 |       0 |    0 |    55 |      0 |      0 |          0 |
++--------------------------------------------------+-------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

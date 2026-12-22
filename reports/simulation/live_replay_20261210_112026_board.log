@@ -1,0 +1,48 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Thu Dec 10 11:28:43 2026
+# Process ID         : 3372
+# Current directory  : C:/Users/LENOVO/AppData/Local/Temp/ht_sim_run/live_20261210_112026_board
+# Command line       : xsim.exe -log live.log -mode tcl -source {xsim.dir/live/xsim_script.tcl}
+# Log file           : C:/Users/LENOVO/AppData/Local/Temp/ht_sim_run/live_20261210_112026_board/live.log
+# Journal file       : C:/Users/LENOVO/AppData/Local/Temp/ht_sim_run/live_20261210_112026_board\xsim.jou
+# Running On         : AMAN
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26300
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13500H
+# CPU Frequency      : 3187 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 16
+# Host memory        : 16890 MB
+# Swap memory        : 13853 MB
+# Total Virtual      : 30743 MB
+# Available Virtual  : 6028 MB
+#-----------------------------------------------------------
+source xsim.dir/live/xsim_script.tcl
+# xsim {live} -autoloadwcfg -tclbatch {batch.tcl}
+Time resolution is 1 ps
+source batch.tcl
+## run all
+LIVE,apply,4356000000,sample 4356,mask 1,forced
+LIVE,apply,5485000000,sample 5485,mask 0,forced
+LIVE,apply,7424000000,sample 7424,mask 2,forced
+LIVE,apply,8544000000,sample 8544,mask 0,forced
+LIVE,apply,10484000000,sample 10484,mask 4,forced
+LIVE,apply,11604000000,sample 11604,mask 0,forced
+LIVE,apply,13549000000,sample 13549,mask 8,forced
+LIVE,apply,13843000000,sample 13843,mask 0,forced
+LIVE,apply,15802000000,sample 15802,mask 1,forced
+LIVE,apply,15821000000,sample 15821,mask 1,natural
+LIVE,apply,16087000000,sample 16087,mask 0,natural
+LIVE,apply,18048000000,sample 18048,mask 2,natural
+LIVE,apply,18851000000,sample 18851,mask 0,natural
+LIVE,apply,20804000000,sample 20804,mask 8,natural
+LIVE,apply,21094000000,sample 21094,mask 0,natural
+LIVE,samples,24233
+LIVE,armed_mask_mismatch_samples,0
+$finish called at time : 24233 us : File "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/tb/tb_live_replay.v" Line 140
+## quit
+INFO: [Common 17-206] Exiting xsim at Thu Dec 10 11:28:47 2026...

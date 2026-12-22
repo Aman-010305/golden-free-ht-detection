@@ -1,0 +1,20 @@
+Verification of visualize_gmm_results.py (2026-12-04 19:24)
+SYNTHETIC DATA - assumed model, not FPGA measurements
+
+PASS  test set has normal samples  [1040 normal]
+PASS  test set has Trojan-labelled samples  [9360 Trojan]
+PASS  ground-truth labels come from the data file, not from predictions  [column 'label']
+PASS  training and validation samples are all normal (label 0)  [4800 train, 2400 validation]
+PASS  threshold = 1% quantile of GMM scores on NORMAL validation data only  [model -15.385501, recomputed -15.385501]
+PASS  same preprocessing in training and testing (scaler fitted on training data only)  [train mean/std applied to test, feature set B]
+PASS  prediction = score below threshold
+PASS  sample count equals the test file  [10400 rows kept of 10400 read]
+PASS  sensor counts retained for all 8 sensors  [(10400, 8)]
+PASS  data source  [SYNTHETIC DATA - assumed model, not FPGA measurements]
+PASS  flagged count = TP + FP  [flagged 2459 = 2416 true detections + 43 false alarms]
+PASS  confusion matrix equals evaluate.metrics()
+PASS  per-condition samples add up to the test set  [10400 of 10400]
+
+Test samples 10400; flagged 2459; TP 2416, FP 43, TN 997, FN 6944
+precision 0.9825, recall 0.2581, F1 0.4088, FPR 0.0413
+GMM: feature set B, K = 1, threshold -15.385501

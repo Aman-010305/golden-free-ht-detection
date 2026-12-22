@@ -1,0 +1,4 @@
+12-08 normal-only run, REAL FPGA DATA, 119800 samples, rolling re-calibration tau 10000
+raw anomaly rate 0.0030
+3-of-5 alarm rate 0.0000
+3-of-20 alarm rate 0.0007

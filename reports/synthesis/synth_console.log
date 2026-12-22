@@ -1,0 +1,2280 @@
+﻿
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Tue Dec  1 01:32:28 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source {C:\RVCE\AXI4_Lite_Slave_RTL_Design_and_Simulation\scripts\synth_reports.tcl}
+# set root [file normalize [file join [file dirname [info script]] ..]]
+# set part [expr {[llength $argv] > 0 ? [lindex $argv 0] : "xc7z020clg400-1"}]
+# set rep  [file join $root reports synthesis]
+# file mkdir $rep
+# set ctrl_src {sync_fifo register_bank trojan_ctrl trojan_toggle_bank trojan_bram_hammer axi4_lite_slave}
+# set mon_src  {ro_cell ro_sensor ro_scan_ctrl monitor_axi_slave}
+# set summary [open [file join $rep summary.txt] w]
+# puts $summary "Out-of-context synthesis, part $part, [version -short]"
+# puts $summary "config | LUT | FF | BRAM36 | latches | timing WNS at 10 ns (post-synthesis estimate)"
+# proc one {name top sources generics} {
+#     global root part rep summary
+#     create_project -in_memory -part $part
+#     foreach s $sources { read_verilog [file join $root rtl $s.v] }
+#     set args {}
+#     foreach g $generics { lappend args -generic $g }
+#     synth_design -top $top -part $part -mode out_of_context {*}$args
+#     create_clock -period 10.000 [get_ports s_axi_aclk]
+#     if {$top eq "monitor_axi_slave"} {
+#         # the oscillator and counter domains are asynchronous to the AXI clock
+#         set_false_path -through [get_cells -hier -filter {NAME =~ *u_sensor*}]
+#     }
+#     report_utilization -file [file join $rep ${name}_utilization.rpt]
+#     report_timing_summary -file [file join $rep ${name}_timing.rpt]
+#     set lut [llength [get_cells -hier -quiet -filter {REF_NAME =~ LUT*}]]
+#     set ff  [llength [get_cells -hier -quiet -filter {REF_NAME =~ FD*}]]
+#     set br  [llength [get_cells -hier -quiet -filter {REF_NAME =~ RAMB36*}]]
+#     set lat [llength [get_cells -hier -quiet -filter {REF_NAME =~ LD*}]]
+#     set u [report_utilization -return_string]
+#     regexp {Slice LUTs\*?\s+\|\s+(\d+)} $u -> lut
+#     regexp {Slice Registers\s+\|\s+(\d+)} $u -> ff
+#     set wns [get_property SLACK [get_timing_paths -max_paths 1 -setup]]
+#     puts $summary "$name | $lut | $ff | $br | $lat | $wns"
+#     flush $summary
+#     close_project
+# }
+# one ctrl_trojan_off axi4_lite_slave $ctrl_src {TROJAN_INCLUDE=0}
+create_project: Time (s): cpu = 00:00:11 ; elapsed = 00:00:07 . Memory (MB): peak = 530.824 ; gain = 221.309
+Command: synth_design -top axi4_lite_slave -part xc7z020clg400-1 -mode out_of_context -generic TROJAN_INCLUDE=0
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 9552
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1071.656 ; gain = 535.859
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'axi4_lite_slave' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/axi4_lite_slave.v:15]
+	Parameter TROJAN_INCLUDE bound to: 0 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'sync_fifo' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/sync_fifo.v:13]
+	Parameter DATA_WIDTH bound to: 8 - type: integer 
+	Parameter ADDR_WIDTH bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'sync_fifo' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/sync_fifo.v:13]
+INFO: [Synth 8-6157] synthesizing module 'register_bank' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/register_bank.v:12]
+	Parameter ADDR_WIDTH bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'register_bank' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/register_bank.v:12]
+INFO: [Synth 8-6155] done synthesizing module 'axi4_lite_slave' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/axi4_lite_slave.v:15]
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[63] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[62] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[61] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[60] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[59] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[58] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[57] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[56] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[55] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[54] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[53] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[52] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[51] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[50] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[49] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[48] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[47] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[46] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[45] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[44] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[43] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[42] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[41] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[40] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[39] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[38] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[37] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[36] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[35] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[34] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[33] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[32] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[31] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[30] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[29] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[28] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[27] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[26] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[25] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[24] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[23] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[22] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[21] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[20] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[19] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[18] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[17] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[16] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[15] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[14] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[13] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[12] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[11] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[10] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[9] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[8] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[7] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[6] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[5] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[4] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[3] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[2] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[1] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[0] driven by constant 0
+WARNING: [Synth 8-7129] Port wr_addr[1] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_addr[0] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rd_addr[1] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rd_addr[0] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[2] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[1] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[0] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[2] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[1] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[0] in module axi4_lite_slave is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 1193.191 ; gain = 657.395
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 1193.191 ; gain = 657.395
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 1193.191 ; gain = 657.395
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 1193.191 ; gain = 657.395
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input    5 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 2     
++---Registers : 
+	               32 Bit    Registers := 5     
+	                8 Bit    Registers := 1     
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 2     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 13    
++---RAMs : 
+	              128 Bit	(16 X 8 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 8     
+	   5 Input   32 Bit        Muxes := 3     
+	   2 Input    8 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 2     
+	   3 Input    2 Bit        Muxes := 1     
+	   4 Input    1 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 17    
+	   5 Input    1 Bit        Muxes := 5     
+	   8 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[63] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[62] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[61] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[60] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[59] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[58] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[57] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[56] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[55] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[54] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[53] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[52] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[51] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[50] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[49] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[48] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[47] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[46] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[45] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[44] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[43] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[42] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[41] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[40] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[39] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[38] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[37] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[36] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[35] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[34] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[33] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[32] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[31] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[30] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[29] driven by constant 0
+WARNING: [Synth 8-3917] design axi4_lite_slave has port trojan_status[28] driven by constant 0
+INFO: [Common 17-14] Message 'Synth 8-3917' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+WARNING: [Synth 8-7129] Port s_axi_awprot[2] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[1] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[0] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_araddr[1] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_araddr[0] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[2] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[1] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[0] in module axi4_lite_slave is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 1430.887 ; gain = 895.090
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++----------------+---------------------+-----------+----------------------+-------------+
+|Module Name     | RTL Object          | Inference | Size (Depth x Width) | Primitives  | 
++----------------+---------------------+-----------+----------------------+-------------+
+|axi4_lite_slave | u_sync_fifo/mem_reg | Implied   | 16 x 8               | RAM32M x 2  | 
++----------------+---------------------+-----------+----------------------+-------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 1430.887 ; gain = 895.090
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++----------------+---------------------+-----------+----------------------+-------------+
+|Module Name     | RTL Object          | Inference | Size (Depth x Width) | Primitives  | 
++----------------+---------------------+-----------+----------------------+-------------+
+|axi4_lite_slave | u_sync_fifo/mem_reg | Implied   | 16 x 8               | RAM32M x 2  | 
++----------------+---------------------+-----------+----------------------+-------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:15 ; elapsed = 00:00:18 . Memory (MB): peak = 1430.887 ; gain = 895.090
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 1660.273 ; gain = 1124.477
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 1660.273 ; gain = 1124.477
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 1660.273 ; gain = 1124.477
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 1660.273 ; gain = 1124.477
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 1660.273 ; gain = 1124.477
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 1660.273 ; gain = 1124.477
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |LUT1     |     2|
+|2     |LUT2     |    19|
+|3     |LUT3     |     8|
+|4     |LUT4     |    20|
+|5     |LUT5     |    19|
+|6     |LUT6     |    60|
+|7     |RAM32M   |     1|
+|8     |RAM32X1D |     2|
+|9     |FDCE     |   198|
++------+---------+------+
+
+Report Instance Areas: 
++------+------------------+--------------+------+
+|      |Instance          |Module        |Cells |
++------+------------------+--------------+------+
+|1     |top               |              |   329|
+|2     |  u_register_bank |register_bank |   166|
+|3     |  u_sync_fifo     |sync_fifo     |    70|
++------+------------------+--------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 1660.273 ; gain = 1124.477
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 146 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 1660.273 ; gain = 1124.477
+Synthesis Optimization Complete : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 1660.273 ; gain = 1124.477
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 1674.336 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 3 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1790.191 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 3 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 1 instance 
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 2 instances
+
+Synth Design complete | Checksum: 5bde3bd5
+INFO: [Common 17-83] Releasing license: Synthesis
+19 Infos, 118 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:21 ; elapsed = 00:00:26 . Memory (MB): peak = 1790.191 ; gain = 1259.367
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "s_axi_aclk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+report_timing_summary: Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1790.191 ; gain = 0.000
+# foreach n {4 8 16 32} {
+#     one ctrl_trojan_t3_$n axi4_lite_slave $ctrl_src [list TROJAN_INCLUDE=1 TROJAN_FORCE_EN=1 T3_NUM_BRAM=$n]
+# }
+Command: synth_design -top axi4_lite_slave -part xc7z020clg400-1 -mode out_of_context -generic TROJAN_INCLUDE=1 -generic TROJAN_FORCE_EN=1 -generic T3_NUM_BRAM=4
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1790.191 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'axi4_lite_slave' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/axi4_lite_slave.v:15]
+	Parameter TROJAN_INCLUDE bound to: 1 - type: integer 
+	Parameter TROJAN_FORCE_EN bound to: 1 - type: integer 
+	Parameter T3_NUM_BRAM bound to: 4 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'trojan_ctrl' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_ctrl.v:22]
+	Parameter FORCE_EN bound to: 1 - type: integer 
+	Parameter LIMIT_LOG2_DEFAULT bound to: 28 - type: integer 
+	Parameter T2_BIT_LOG2_MIN bound to: 18 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'trojan_ctrl' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_ctrl.v:22]
+INFO: [Synth 8-6157] synthesizing module 'trojan_toggle_bank' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_toggle_bank.v:13]
+	Parameter GROUP_FF bound to: 512 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'trojan_toggle_bank' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_toggle_bank.v:13]
+INFO: [Synth 8-6157] synthesizing module 'trojan_bram_hammer' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_bram_hammer.v:12]
+	Parameter NUM_BRAM bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'trojan_bram_hammer' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_bram_hammer.v:12]
+INFO: [Synth 8-6157] synthesizing module 'sync_fifo' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/sync_fifo.v:13]
+	Parameter DATA_WIDTH bound to: 8 - type: integer 
+	Parameter ADDR_WIDTH bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'sync_fifo' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/sync_fifo.v:13]
+INFO: [Synth 8-6157] synthesizing module 'register_bank' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/register_bank.v:12]
+	Parameter ADDR_WIDTH bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'register_bank' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/register_bank.v:12]
+INFO: [Synth 8-6155] done synthesizing module 'axi4_lite_slave' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/axi4_lite_slave.v:15]
+WARNING: [Synth 8-7129] Port wr_addr[1] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_addr[0] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rd_addr[1] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rd_addr[0] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[11] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[10] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[7] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[6] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[3] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[2] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[1] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[31] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[30] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[29] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[28] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[27] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[26] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[25] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[24] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[23] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[22] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[21] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[15] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[14] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[13] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[7] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[6] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[5] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[4] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[3] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[2] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[2] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[1] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[0] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[2] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[1] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[0] in module axi4_lite_slave is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1790.191 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1790.191 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1790.191 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1790.191 ; gain = 0.000
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   31 Bit       Adders := 7     
+	   2 Input   17 Bit       Adders := 2     
+	   2 Input   10 Bit       Adders := 1     
+	   2 Input    5 Bit       Adders := 2     
+	   2 Input    4 Bit       Adders := 2     
+	   2 Input    3 Bit       Adders := 2     
+	   4 Input    3 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 2     
++---XORs : 
+	   2 Input     36 Bit         XORs := 4     
+	   2 Input     10 Bit         XORs := 3     
+	   2 Input      8 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 1     
++---XORs : 
+	               36 Bit    Wide XORs := 4     
+	                8 Bit    Wide XORs := 2     
+	                4 Bit    Wide XORs := 1     
++---Registers : 
+	              512 Bit    Registers := 16    
+	               36 Bit    Registers := 4     
+	               32 Bit    Registers := 5     
+	               31 Bit    Registers := 5     
+	               16 Bit    Registers := 2     
+	               10 Bit    Registers := 1     
+	                8 Bit    Registers := 2     
+	                5 Bit    Registers := 2     
+	                4 Bit    Registers := 4     
+	                3 Bit    Registers := 6     
+	                2 Bit    Registers := 4     
+	                1 Bit    Registers := 28    
++---RAMs : 
+	              36K Bit	(1024 X 36 bit)          RAMs := 4     
+	              128 Bit	(16 X 8 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 8     
+	   5 Input   32 Bit        Muxes := 3     
+	   2 Input   31 Bit        Muxes := 6     
+	   2 Input   16 Bit        Muxes := 4     
+	   2 Input    8 Bit        Muxes := 2     
+	   4 Input    8 Bit        Muxes := 2     
+	   2 Input    5 Bit        Muxes := 8     
+	   2 Input    4 Bit        Muxes := 3     
+	   2 Input    3 Bit        Muxes := 21    
+	   4 Input    3 Bit        Muxes := 4     
+	   3 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 1     
+	   3 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 62    
+	   4 Input    1 Bit        Muxes := 9     
+	   5 Input    1 Bit        Muxes := 5     
+	   8 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7129] Port wr_addr[1] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_addr[0] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rd_addr[1] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rd_addr[0] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[31] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[30] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[29] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[28] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[27] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[26] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[25] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[24] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[23] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[22] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[21] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[15] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[14] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[13] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[7] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[6] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[5] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[4] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[3] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[2] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[2] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[1] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[0] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[2] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[1] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[0] in module axi4_lite_slave is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1790.191 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Preliminary Mapping Report (see note below)
++----------------+-------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name     | RTL Object                          | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++----------------+-------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[0].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[1].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[2].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[3].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
++----------------+-------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++----------------+---------------------+-----------+----------------------+-------------+
+|Module Name     | RTL Object          | Inference | Size (Depth x Width) | Primitives  | 
++----------------+---------------------+-----------+----------------------+-------------+
+|axi4_lite_slave | u_sync_fifo/mem_reg | Implied   | 16 x 8               | RAM32M x 2  | 
++----------------+---------------------+-----------+----------------------+-------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1790.191 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++----------------+-------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name     | RTL Object                          | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++----------------+-------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[0].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[1].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[2].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[3].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
++----------------+-------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+
+Distributed RAM: Final Mapping Report
++----------------+---------------------+-----------+----------------------+-------------+
+|Module Name     | RTL Object          | Inference | Size (Depth x Width) | Primitives  | 
++----------------+---------------------+-----------+----------------------+-------------+
+|axi4_lite_slave | u_sync_fifo/mem_reg | Implied   | 16 x 8               | RAM32M x 2  | 
++----------------+---------------------+-----------+----------------------+-------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[0].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[1].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[2].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[3].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 1790.191 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:23 ; elapsed = 00:00:24 . Memory (MB): peak = 1790.191 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:23 ; elapsed = 00:00:24 . Memory (MB): peak = 1790.191 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1790.191 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1790.191 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1790.191 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1790.191 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY4   |    82|
+|2     |LUT1     |     7|
+|3     |LUT2     |   254|
+|4     |LUT3     |    67|
+|5     |LUT4     |   147|
+|6     |LUT5     |   123|
+|7     |LUT6     |   168|
+|8     |RAM32M   |     1|
+|9     |RAM32X1D |     2|
+|10    |RAMB36E1 |     4|
+|11    |FDCE     |   435|
+|12    |FDRE     |  8210|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1790.191 ; gain = 0.000
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 67 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1790.191 ; gain = 0.000
+Synthesis Optimization Complete : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1790.191 ; gain = 0.000
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.075 . Memory (MB): peak = 1790.191 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 89 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1851.953 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 3 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 1 instance 
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 2 instances
+
+Synth Design complete | Checksum: 91b46d7c
+INFO: [Common 17-83] Releasing license: Synthesis
+25 Infos, 67 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:27 ; elapsed = 00:00:31 . Memory (MB): peak = 1851.953 ; gain = 61.762
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "s_axi_aclk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+report_timing_summary: Time (s): cpu = 00:00:10 ; elapsed = 00:00:09 . Memory (MB): peak = 1851.953 ; gain = 0.000
+Command: synth_design -top axi4_lite_slave -part xc7z020clg400-1 -mode out_of_context -generic TROJAN_INCLUDE=1 -generic TROJAN_FORCE_EN=1 -generic T3_NUM_BRAM=8
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1851.953 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'axi4_lite_slave' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/axi4_lite_slave.v:15]
+	Parameter TROJAN_INCLUDE bound to: 1 - type: integer 
+	Parameter TROJAN_FORCE_EN bound to: 1 - type: integer 
+	Parameter T3_NUM_BRAM bound to: 8 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'trojan_ctrl' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_ctrl.v:22]
+	Parameter FORCE_EN bound to: 1 - type: integer 
+	Parameter LIMIT_LOG2_DEFAULT bound to: 28 - type: integer 
+	Parameter T2_BIT_LOG2_MIN bound to: 18 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'trojan_ctrl' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_ctrl.v:22]
+INFO: [Synth 8-6157] synthesizing module 'trojan_toggle_bank' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_toggle_bank.v:13]
+	Parameter GROUP_FF bound to: 512 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'trojan_toggle_bank' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_toggle_bank.v:13]
+INFO: [Synth 8-6157] synthesizing module 'trojan_bram_hammer' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_bram_hammer.v:12]
+	Parameter NUM_BRAM bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'trojan_bram_hammer' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_bram_hammer.v:12]
+INFO: [Synth 8-6157] synthesizing module 'sync_fifo' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/sync_fifo.v:13]
+	Parameter DATA_WIDTH bound to: 8 - type: integer 
+	Parameter ADDR_WIDTH bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'sync_fifo' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/sync_fifo.v:13]
+INFO: [Synth 8-6157] synthesizing module 'register_bank' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/register_bank.v:12]
+	Parameter ADDR_WIDTH bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'register_bank' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/register_bank.v:12]
+INFO: [Synth 8-6155] done synthesizing module 'axi4_lite_slave' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/axi4_lite_slave.v:15]
+WARNING: [Synth 8-7129] Port wr_addr[1] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_addr[0] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rd_addr[1] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rd_addr[0] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[11] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[10] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[7] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[6] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[3] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[2] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[1] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[31] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[30] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[29] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[28] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[27] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[26] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[25] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[24] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[23] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[22] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[21] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[15] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[14] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[13] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[7] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[6] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[5] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[4] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[3] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[2] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[2] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[1] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[0] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[2] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[1] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[0] in module axi4_lite_slave is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1851.953 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1851.953 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1851.953 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1851.953 ; gain = 0.000
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   31 Bit       Adders := 7     
+	   2 Input   17 Bit       Adders := 2     
+	   2 Input   10 Bit       Adders := 1     
+	   2 Input    5 Bit       Adders := 2     
+	   2 Input    4 Bit       Adders := 2     
+	   2 Input    3 Bit       Adders := 2     
+	   4 Input    3 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 2     
++---XORs : 
+	   2 Input     36 Bit         XORs := 8     
+	   2 Input     10 Bit         XORs := 7     
+	   2 Input      8 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 1     
++---XORs : 
+	               36 Bit    Wide XORs := 8     
+	                8 Bit    Wide XORs := 3     
++---Registers : 
+	              512 Bit    Registers := 16    
+	               36 Bit    Registers := 8     
+	               32 Bit    Registers := 5     
+	               31 Bit    Registers := 5     
+	               16 Bit    Registers := 2     
+	               10 Bit    Registers := 1     
+	                8 Bit    Registers := 2     
+	                5 Bit    Registers := 2     
+	                4 Bit    Registers := 4     
+	                3 Bit    Registers := 6     
+	                2 Bit    Registers := 4     
+	                1 Bit    Registers := 32    
++---RAMs : 
+	              36K Bit	(1024 X 36 bit)          RAMs := 8     
+	              128 Bit	(16 X 8 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 8     
+	   5 Input   32 Bit        Muxes := 3     
+	   2 Input   31 Bit        Muxes := 6     
+	   2 Input   16 Bit        Muxes := 4     
+	   2 Input    8 Bit        Muxes := 2     
+	   4 Input    8 Bit        Muxes := 2     
+	   2 Input    5 Bit        Muxes := 8     
+	   2 Input    4 Bit        Muxes := 3     
+	   2 Input    3 Bit        Muxes := 20    
+	   4 Input    3 Bit        Muxes := 4     
+	   3 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 1     
+	   3 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 62    
+	   4 Input    1 Bit        Muxes := 9     
+	   5 Input    1 Bit        Muxes := 5     
+	   8 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7129] Port wr_addr[1] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_addr[0] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rd_addr[1] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rd_addr[0] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[31] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[30] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[29] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[28] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[27] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[26] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[25] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[24] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[23] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[22] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[21] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[15] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[14] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[13] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[7] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[6] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[5] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[4] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[3] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[2] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[2] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[1] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[0] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[2] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[1] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[0] in module axi4_lite_slave is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1851.953 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Preliminary Mapping Report (see note below)
++----------------+-------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name     | RTL Object                          | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++----------------+-------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[0].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[1].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[2].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[3].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[4].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[5].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[6].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[7].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
++----------------+-------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++----------------+---------------------+-----------+----------------------+-------------+
+|Module Name     | RTL Object          | Inference | Size (Depth x Width) | Primitives  | 
++----------------+---------------------+-----------+----------------------+-------------+
+|axi4_lite_slave | u_sync_fifo/mem_reg | Implied   | 16 x 8               | RAM32M x 2  | 
++----------------+---------------------+-----------+----------------------+-------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 1851.953 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++----------------+-------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name     | RTL Object                          | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++----------------+-------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[0].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[1].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[2].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[3].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[4].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[5].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[6].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[7].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
++----------------+-------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+
+Distributed RAM: Final Mapping Report
++----------------+---------------------+-----------+----------------------+-------------+
+|Module Name     | RTL Object          | Inference | Size (Depth x Width) | Primitives  | 
++----------------+---------------------+-----------+----------------------+-------------+
+|axi4_lite_slave | u_sync_fifo/mem_reg | Implied   | 16 x 8               | RAM32M x 2  | 
++----------------+---------------------+-----------+----------------------+-------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[0].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[1].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[2].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[3].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[4].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[5].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[6].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[7].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 1851.953 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1851.953 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1851.953 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1851.953 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1851.953 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1851.953 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1851.953 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY4   |    82|
+|2     |LUT1     |     8|
+|3     |LUT2     |   267|
+|4     |LUT3     |    67|
+|5     |LUT4     |   146|
+|6     |LUT5     |   130|
+|7     |LUT6     |   197|
+|8     |RAM32M   |     1|
+|9     |RAM32X1D |     2|
+|10    |RAMB36E1 |     8|
+|11    |FDCE     |   435|
+|12    |FDRE     |  8214|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1851.953 ; gain = 0.000
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 67 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1851.953 ; gain = 0.000
+Synthesis Optimization Complete : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1851.953 ; gain = 0.000
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.080 . Memory (MB): peak = 1851.953 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 93 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1880.883 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 3 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 1 instance 
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 2 instances
+
+Synth Design complete | Checksum: 24d31b55
+INFO: [Common 17-83] Releasing license: Synthesis
+29 Infos, 67 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:24 ; elapsed = 00:00:28 . Memory (MB): peak = 1880.883 ; gain = 28.930
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "s_axi_aclk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+report_timing_summary: Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1880.883 ; gain = 0.000
+Command: synth_design -top axi4_lite_slave -part xc7z020clg400-1 -mode out_of_context -generic TROJAN_INCLUDE=1 -generic TROJAN_FORCE_EN=1 -generic T3_NUM_BRAM=16
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1880.883 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'axi4_lite_slave' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/axi4_lite_slave.v:15]
+	Parameter TROJAN_INCLUDE bound to: 1 - type: integer 
+	Parameter TROJAN_FORCE_EN bound to: 1 - type: integer 
+	Parameter T3_NUM_BRAM bound to: 16 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'trojan_ctrl' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_ctrl.v:22]
+	Parameter FORCE_EN bound to: 1 - type: integer 
+	Parameter LIMIT_LOG2_DEFAULT bound to: 28 - type: integer 
+	Parameter T2_BIT_LOG2_MIN bound to: 18 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'trojan_ctrl' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_ctrl.v:22]
+INFO: [Synth 8-6157] synthesizing module 'trojan_toggle_bank' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_toggle_bank.v:13]
+	Parameter GROUP_FF bound to: 512 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'trojan_toggle_bank' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_toggle_bank.v:13]
+INFO: [Synth 8-6157] synthesizing module 'trojan_bram_hammer' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_bram_hammer.v:12]
+	Parameter NUM_BRAM bound to: 16 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'trojan_bram_hammer' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_bram_hammer.v:12]
+INFO: [Synth 8-6157] synthesizing module 'sync_fifo' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/sync_fifo.v:13]
+	Parameter DATA_WIDTH bound to: 8 - type: integer 
+	Parameter ADDR_WIDTH bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'sync_fifo' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/sync_fifo.v:13]
+INFO: [Synth 8-6157] synthesizing module 'register_bank' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/register_bank.v:12]
+	Parameter ADDR_WIDTH bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'register_bank' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/register_bank.v:12]
+INFO: [Synth 8-6155] done synthesizing module 'axi4_lite_slave' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/axi4_lite_slave.v:15]
+WARNING: [Synth 8-7129] Port wr_addr[1] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_addr[0] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rd_addr[1] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rd_addr[0] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[11] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[10] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[7] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[6] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[3] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[2] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[1] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[31] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[30] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[29] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[28] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[27] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[26] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[25] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[24] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[23] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[22] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[21] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[15] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[14] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[13] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[7] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[6] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[5] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[4] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[3] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[2] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[2] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[1] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[0] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[2] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[1] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[0] in module axi4_lite_slave is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1880.883 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1880.883 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1880.883 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1880.883 ; gain = 0.000
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   31 Bit       Adders := 7     
+	   2 Input   17 Bit       Adders := 2     
+	   2 Input   10 Bit       Adders := 1     
+	   2 Input    5 Bit       Adders := 2     
+	   2 Input    4 Bit       Adders := 2     
+	   2 Input    3 Bit       Adders := 2     
+	   4 Input    3 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 2     
++---XORs : 
+	   2 Input     36 Bit         XORs := 16    
+	   2 Input     10 Bit         XORs := 15    
+	   2 Input      8 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 1     
++---XORs : 
+	               36 Bit    Wide XORs := 16    
+	               16 Bit    Wide XORs := 1     
+	                8 Bit    Wide XORs := 2     
++---Registers : 
+	              512 Bit    Registers := 16    
+	               36 Bit    Registers := 16    
+	               32 Bit    Registers := 5     
+	               31 Bit    Registers := 5     
+	               16 Bit    Registers := 2     
+	               10 Bit    Registers := 1     
+	                8 Bit    Registers := 2     
+	                5 Bit    Registers := 2     
+	                4 Bit    Registers := 4     
+	                3 Bit    Registers := 6     
+	                2 Bit    Registers := 4     
+	                1 Bit    Registers := 40    
++---RAMs : 
+	              36K Bit	(1024 X 36 bit)          RAMs := 16    
+	              128 Bit	(16 X 8 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 8     
+	   5 Input   32 Bit        Muxes := 3     
+	   2 Input   31 Bit        Muxes := 6     
+	   2 Input   16 Bit        Muxes := 4     
+	   2 Input    8 Bit        Muxes := 2     
+	   4 Input    8 Bit        Muxes := 2     
+	   2 Input    5 Bit        Muxes := 8     
+	   2 Input    4 Bit        Muxes := 3     
+	   2 Input    3 Bit        Muxes := 20    
+	   4 Input    3 Bit        Muxes := 4     
+	   3 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 1     
+	   3 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 62    
+	   4 Input    1 Bit        Muxes := 9     
+	   5 Input    1 Bit        Muxes := 5     
+	   8 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7129] Port wr_addr[1] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_addr[0] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rd_addr[1] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rd_addr[0] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[31] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[30] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[29] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[28] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[27] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[26] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[25] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[24] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[23] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[22] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[21] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[15] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[14] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[13] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[7] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[6] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[5] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[4] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[3] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[2] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[2] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[1] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[0] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[2] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[1] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[0] in module axi4_lite_slave is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 1880.883 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Preliminary Mapping Report (see note below)
++----------------+--------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name     | RTL Object                           | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++----------------+--------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[0].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[1].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[2].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[3].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[4].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[5].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[6].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[7].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[8].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[9].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[10].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[11].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[12].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[13].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[14].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[15].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
++----------------+--------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++----------------+---------------------+-----------+----------------------+-------------+
+|Module Name     | RTL Object          | Inference | Size (Depth x Width) | Primitives  | 
++----------------+---------------------+-----------+----------------------+-------------+
+|axi4_lite_slave | u_sync_fifo/mem_reg | Implied   | 16 x 8               | RAM32M x 2  | 
++----------------+---------------------+-----------+----------------------+-------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 1880.883 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++----------------+--------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name     | RTL Object                           | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++----------------+--------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[0].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[1].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[2].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[3].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[4].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[5].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[6].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[7].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[8].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[9].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[10].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[11].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[12].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[13].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[14].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[15].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
++----------------+--------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+
+Distributed RAM: Final Mapping Report
++----------------+---------------------+-----------+----------------------+-------------+
+|Module Name     | RTL Object          | Inference | Size (Depth x Width) | Primitives  | 
++----------------+---------------------+-----------+----------------------+-------------+
+|axi4_lite_slave | u_sync_fifo/mem_reg | Implied   | 16 x 8               | RAM32M x 2  | 
++----------------+---------------------+-----------+----------------------+-------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[0].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[1].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[2].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[3].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[4].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[5].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[6].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[7].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[8].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[9].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[10].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[11].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[12].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[13].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[14].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[15].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 1880.883 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1880.883 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1880.883 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 1880.883 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 1880.883 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 1880.883 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 1880.883 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY4   |    82|
+|2     |LUT1     |     9|
+|3     |LUT2     |   307|
+|4     |LUT3     |    68|
+|5     |LUT4     |   145|
+|6     |LUT5     |   135|
+|7     |LUT6     |   252|
+|8     |RAM32M   |     1|
+|9     |RAM32X1D |     2|
+|10    |RAMB36E1 |    16|
+|11    |FDCE     |   435|
+|12    |FDRE     |  8222|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 1880.883 ; gain = 0.000
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 67 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 1880.883 ; gain = 0.000
+Synthesis Optimization Complete : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 1880.883 ; gain = 0.000
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.081 . Memory (MB): peak = 1880.883 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 101 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1902.520 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 3 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 1 instance 
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 2 instances
+
+Synth Design complete | Checksum: 950842d5
+INFO: [Common 17-83] Releasing license: Synthesis
+37 Infos, 67 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:25 ; elapsed = 00:00:28 . Memory (MB): peak = 1902.520 ; gain = 21.637
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "s_axi_aclk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+report_timing_summary: Time (s): cpu = 00:00:10 ; elapsed = 00:00:09 . Memory (MB): peak = 1902.520 ; gain = 0.000
+Command: synth_design -top axi4_lite_slave -part xc7z020clg400-1 -mode out_of_context -generic TROJAN_INCLUDE=1 -generic TROJAN_FORCE_EN=1 -generic T3_NUM_BRAM=32
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1902.520 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'axi4_lite_slave' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/axi4_lite_slave.v:15]
+	Parameter TROJAN_INCLUDE bound to: 1 - type: integer 
+	Parameter TROJAN_FORCE_EN bound to: 1 - type: integer 
+	Parameter T3_NUM_BRAM bound to: 32 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'trojan_ctrl' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_ctrl.v:22]
+	Parameter FORCE_EN bound to: 1 - type: integer 
+	Parameter LIMIT_LOG2_DEFAULT bound to: 28 - type: integer 
+	Parameter T2_BIT_LOG2_MIN bound to: 18 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'trojan_ctrl' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_ctrl.v:22]
+INFO: [Synth 8-6157] synthesizing module 'trojan_toggle_bank' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_toggle_bank.v:13]
+	Parameter GROUP_FF bound to: 512 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'trojan_toggle_bank' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_toggle_bank.v:13]
+INFO: [Synth 8-6157] synthesizing module 'trojan_bram_hammer' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_bram_hammer.v:12]
+	Parameter NUM_BRAM bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'trojan_bram_hammer' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_bram_hammer.v:12]
+INFO: [Synth 8-6157] synthesizing module 'sync_fifo' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/sync_fifo.v:13]
+	Parameter DATA_WIDTH bound to: 8 - type: integer 
+	Parameter ADDR_WIDTH bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'sync_fifo' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/sync_fifo.v:13]
+INFO: [Synth 8-6157] synthesizing module 'register_bank' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/register_bank.v:12]
+	Parameter ADDR_WIDTH bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'register_bank' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/register_bank.v:12]
+INFO: [Synth 8-6155] done synthesizing module 'axi4_lite_slave' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/axi4_lite_slave.v:15]
+WARNING: [Synth 8-7129] Port wr_addr[1] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_addr[0] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rd_addr[1] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rd_addr[0] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[11] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[10] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[7] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[6] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[3] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[2] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg[1] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[31] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[30] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[29] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[28] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[27] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[26] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[25] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[24] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[23] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[22] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[21] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[15] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[14] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[13] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[7] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[6] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[5] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[4] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[3] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[2] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[2] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[1] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[0] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[2] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[1] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[0] in module axi4_lite_slave is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1902.520 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 1902.520 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 1902.520 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1902.520 ; gain = 0.000
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   31 Bit       Adders := 7     
+	   2 Input   17 Bit       Adders := 2     
+	   2 Input   10 Bit       Adders := 1     
+	   2 Input    5 Bit       Adders := 2     
+	   2 Input    4 Bit       Adders := 2     
+	   2 Input    3 Bit       Adders := 2     
+	   4 Input    3 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 2     
++---XORs : 
+	   2 Input     36 Bit         XORs := 32    
+	   2 Input     10 Bit         XORs := 31    
+	   2 Input      8 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 1     
++---XORs : 
+	               36 Bit    Wide XORs := 32    
+	               32 Bit    Wide XORs := 1     
+	                8 Bit    Wide XORs := 2     
++---Registers : 
+	              512 Bit    Registers := 16    
+	               36 Bit    Registers := 32    
+	               32 Bit    Registers := 5     
+	               31 Bit    Registers := 5     
+	               16 Bit    Registers := 2     
+	               10 Bit    Registers := 1     
+	                8 Bit    Registers := 2     
+	                5 Bit    Registers := 2     
+	                4 Bit    Registers := 4     
+	                3 Bit    Registers := 6     
+	                2 Bit    Registers := 4     
+	                1 Bit    Registers := 56    
++---RAMs : 
+	              36K Bit	(1024 X 36 bit)          RAMs := 32    
+	              128 Bit	(16 X 8 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 8     
+	   5 Input   32 Bit        Muxes := 3     
+	   2 Input   31 Bit        Muxes := 6     
+	   2 Input   16 Bit        Muxes := 4     
+	   2 Input    8 Bit        Muxes := 2     
+	   4 Input    8 Bit        Muxes := 2     
+	   2 Input    5 Bit        Muxes := 8     
+	   2 Input    4 Bit        Muxes := 3     
+	   2 Input    3 Bit        Muxes := 20    
+	   4 Input    3 Bit        Muxes := 4     
+	   3 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 1     
+	   3 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 62    
+	   4 Input    1 Bit        Muxes := 9     
+	   5 Input    1 Bit        Muxes := 5     
+	   8 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7129] Port wr_addr[1] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_addr[0] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rd_addr[1] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rd_addr[0] in module register_bank is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[31] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[30] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[29] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[28] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[27] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[26] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[25] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[24] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[23] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[22] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[21] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[15] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[14] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[13] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[7] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[6] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[5] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[4] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[3] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port act_mode[2] in module trojan_ctrl is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[2] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[1] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[0] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[2] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[1] in module axi4_lite_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[0] in module axi4_lite_slave is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 1902.520 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Preliminary Mapping Report (see note below)
++----------------+--------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name     | RTL Object                           | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++----------------+--------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[0].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[1].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[2].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[3].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[4].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[5].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[6].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[7].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[8].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[9].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[10].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[11].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[12].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[13].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[14].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[15].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[16].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[17].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[18].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[19].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[20].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[21].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[22].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[23].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[24].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[25].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[26].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[27].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[28].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[29].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[30].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[31].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
++----------------+--------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++----------------+---------------------+-----------+----------------------+-------------+
+|Module Name     | RTL Object          | Inference | Size (Depth x Width) | Primitives  | 
++----------------+---------------------+-----------+----------------------+-------------+
+|axi4_lite_slave | u_sync_fifo/mem_reg | Implied   | 16 x 8               | RAM32M x 2  | 
++----------------+---------------------+-----------+----------------------+-------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 1902.520 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++----------------+--------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name     | RTL Object                           | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++----------------+--------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[0].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[1].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[2].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[3].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[4].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[5].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[6].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[7].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[8].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[9].mem_reg  | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[10].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[11].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[12].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[13].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[14].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[15].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[16].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[17].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[18].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[19].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[20].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[21].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[22].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[23].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[24].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[25].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[26].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[27].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[28].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[29].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[30].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
+|axi4_lite_slave | g_trojan.u_t3_hammer/blk[31].mem_reg | 1 K x 36(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 1      | 
++----------------+--------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+
+Distributed RAM: Final Mapping Report
++----------------+---------------------+-----------+----------------------+-------------+
+|Module Name     | RTL Object          | Inference | Size (Depth x Width) | Primitives  | 
++----------------+---------------------+-----------+----------------------+-------------+
+|axi4_lite_slave | u_sync_fifo/mem_reg | Implied   | 16 x 8               | RAM32M x 2  | 
++----------------+---------------------+-----------+----------------------+-------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[0].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[1].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[2].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[3].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[4].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[5].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[6].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[7].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[8].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[9].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[10].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[11].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[12].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[13].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[14].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[15].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[16].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[17].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[18].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[19].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[20].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[21].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[22].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[23].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[24].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[25].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[26].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[27].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[28].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[29].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[30].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance g_trojan.u_t3_hammer/blk[31].mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 1902.520 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 1902.520 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 1902.520 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 1902.520 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 1902.520 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 1902.520 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 1902.520 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY4   |    82|
+|2     |LUT1     |    10|
+|3     |LUT2     |   369|
+|4     |LUT3     |    68|
+|5     |LUT4     |   145|
+|6     |LUT5     |   136|
+|7     |LUT6     |   374|
+|8     |RAM32M   |     1|
+|9     |RAM32X1D |     2|
+|10    |RAMB36E1 |    32|
+|11    |FDCE     |   435|
+|12    |FDRE     |  8238|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 1902.520 ; gain = 0.000
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 67 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 1902.520 ; gain = 0.000
+Synthesis Optimization Complete : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 1902.520 ; gain = 0.000
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.087 . Memory (MB): peak = 1902.520 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 117 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1941.617 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 3 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 1 instance 
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 2 instances
+
+Synth Design complete | Checksum: 5590c0fa
+INFO: [Common 17-83] Releasing license: Synthesis
+53 Infos, 67 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:25 ; elapsed = 00:00:29 . Memory (MB): peak = 1941.617 ; gain = 39.098
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "s_axi_aclk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+report_timing_summary: Time (s): cpu = 00:00:10 ; elapsed = 00:00:09 . Memory (MB): peak = 1945.188 ; gain = 3.570
+# one monitor monitor_axi_slave $mon_src {}
+Command: synth_design -top monitor_axi_slave -part xc7z020clg400-1 -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1945.188 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'monitor_axi_slave' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/monitor_axi_slave.v:11]
+INFO: [Synth 8-6157] synthesizing module 'ro_scan_ctrl' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_scan_ctrl.v:11]
+	Parameter STAGES bound to: 7 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'ro_sensor' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_sensor.v:12]
+	Parameter STAGES bound to: 7 - type: integer 
+	Parameter SIM_HALF_PS bound to: 1500 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'ro_cell' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_cell.v:16]
+	Parameter STAGES bound to: 7 - type: integer 
+	Parameter SIM_HALF_PS bound to: 1500 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'LUT1' [D:/Xilinx_Vivado/2025.2/Vivado/scripts/rt/data/unisim_comp.v:95343]
+	Parameter INIT bound to: 2'b01 
+INFO: [Synth 8-6155] done synthesizing module 'LUT1' (0#1) [D:/Xilinx_Vivado/2025.2/Vivado/scripts/rt/data/unisim_comp.v:95343]
+INFO: [Synth 8-6157] synthesizing module 'LUT2' [D:/Xilinx_Vivado/2025.2/Vivado/scripts/rt/data/unisim_comp.v:95377]
+	Parameter INIT bound to: 4'b0111 
+INFO: [Synth 8-6155] done synthesizing module 'LUT2' (0#1) [D:/Xilinx_Vivado/2025.2/Vivado/scripts/rt/data/unisim_comp.v:95377]
+INFO: [Synth 8-6155] done synthesizing module 'ro_cell' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_cell.v:16]
+INFO: [Synth 8-6155] done synthesizing module 'ro_sensor' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_sensor.v:12]
+INFO: [Synth 8-6157] synthesizing module 'ro_sensor__parameterized0' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_sensor.v:12]
+	Parameter STAGES bound to: 7 - type: integer 
+	Parameter SIM_HALF_PS bound to: 1580 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'ro_cell__parameterized0' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_cell.v:16]
+	Parameter STAGES bound to: 7 - type: integer 
+	Parameter SIM_HALF_PS bound to: 1580 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'ro_cell__parameterized0' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_cell.v:16]
+INFO: [Synth 8-6155] done synthesizing module 'ro_sensor__parameterized0' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_sensor.v:12]
+INFO: [Synth 8-6157] synthesizing module 'ro_sensor__parameterized1' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_sensor.v:12]
+	Parameter STAGES bound to: 7 - type: integer 
+	Parameter SIM_HALF_PS bound to: 1660 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'ro_cell__parameterized1' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_cell.v:16]
+	Parameter STAGES bound to: 7 - type: integer 
+	Parameter SIM_HALF_PS bound to: 1660 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'ro_cell__parameterized1' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_cell.v:16]
+INFO: [Synth 8-6155] done synthesizing module 'ro_sensor__parameterized1' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_sensor.v:12]
+INFO: [Synth 8-6157] synthesizing module 'ro_sensor__parameterized2' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_sensor.v:12]
+	Parameter STAGES bound to: 7 - type: integer 
+	Parameter SIM_HALF_PS bound to: 1740 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'ro_cell__parameterized2' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_cell.v:16]
+	Parameter STAGES bound to: 7 - type: integer 
+	Parameter SIM_HALF_PS bound to: 1740 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'ro_cell__parameterized2' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_cell.v:16]
+INFO: [Synth 8-6155] done synthesizing module 'ro_sensor__parameterized2' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_sensor.v:12]
+INFO: [Synth 8-6157] synthesizing module 'ro_sensor__parameterized3' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_sensor.v:12]
+	Parameter STAGES bound to: 7 - type: integer 
+	Parameter SIM_HALF_PS bound to: 1820 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'ro_cell__parameterized3' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_cell.v:16]
+	Parameter STAGES bound to: 7 - type: integer 
+	Parameter SIM_HALF_PS bound to: 1820 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'ro_cell__parameterized3' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_cell.v:16]
+INFO: [Synth 8-6155] done synthesizing module 'ro_sensor__parameterized3' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_sensor.v:12]
+INFO: [Synth 8-6157] synthesizing module 'ro_sensor__parameterized4' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_sensor.v:12]
+	Parameter STAGES bound to: 7 - type: integer 
+	Parameter SIM_HALF_PS bound to: 1900 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'ro_cell__parameterized4' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_cell.v:16]
+	Parameter STAGES bound to: 7 - type: integer 
+	Parameter SIM_HALF_PS bound to: 1900 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'ro_cell__parameterized4' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_cell.v:16]
+INFO: [Synth 8-6155] done synthesizing module 'ro_sensor__parameterized4' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_sensor.v:12]
+INFO: [Synth 8-6157] synthesizing module 'ro_sensor__parameterized5' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_sensor.v:12]
+	Parameter STAGES bound to: 7 - type: integer 
+	Parameter SIM_HALF_PS bound to: 1980 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'ro_cell__parameterized5' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_cell.v:16]
+	Parameter STAGES bound to: 7 - type: integer 
+	Parameter SIM_HALF_PS bound to: 1980 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'ro_cell__parameterized5' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_cell.v:16]
+INFO: [Synth 8-6155] done synthesizing module 'ro_sensor__parameterized5' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_sensor.v:12]
+INFO: [Synth 8-6157] synthesizing module 'ro_sensor__parameterized6' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_sensor.v:12]
+	Parameter STAGES bound to: 7 - type: integer 
+	Parameter SIM_HALF_PS bound to: 2060 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'ro_cell__parameterized6' [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_cell.v:16]
+	Parameter STAGES bound to: 7 - type: integer 
+	Parameter SIM_HALF_PS bound to: 2060 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'ro_cell__parameterized6' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_cell.v:16]
+INFO: [Synth 8-6155] done synthesizing module 'ro_sensor__parameterized6' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_sensor.v:12]
+INFO: [Synth 8-6155] done synthesizing module 'ro_scan_ctrl' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/ro_scan_ctrl.v:11]
+INFO: [Synth 8-6155] done synthesizing module 'monitor_axi_slave' (0#1) [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/monitor_axi_slave.v:11]
+WARNING: [Synth 8-7129] Port s_axi_awprot[2] in module monitor_axi_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[1] in module monitor_axi_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[0] in module monitor_axi_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_araddr[1] in module monitor_axi_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_araddr[0] in module monitor_axi_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[2] in module monitor_axi_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[1] in module monitor_axi_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[0] in module monitor_axi_slave is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1945.188 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1945.188 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1945.188 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'ro_scan_ctrl'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              000 |                              000
+                   CLEAR |                              001 |                              001
+                 RELEASE |                              010 |                              010
+                     RUN |                              011 |                              011
+                    WAIT |                              100 |                              100
+                 CAPTURE |                              101 |                              101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'ro_scan_ctrl'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1945.188 ; gain = 0.000
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 3     
+	   2 Input    3 Bit       Adders := 1     
++---Registers : 
+	              192 Bit    Registers := 2     
+	               32 Bit    Registers := 5     
+	               12 Bit    Registers := 2     
+	                8 Bit    Registers := 2     
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 4     
+	                3 Bit    Registers := 1     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 30    
++---Muxes : 
+	   6 Input  192 Bit        Muxes := 1     
+	   2 Input   32 Bit        Muxes := 3     
+	   6 Input   32 Bit        Muxes := 1     
+	   2 Input   24 Bit        Muxes := 8     
+	   6 Input    8 Bit        Muxes := 3     
+	   2 Input    4 Bit        Muxes := 2     
+	   6 Input    3 Bit        Muxes := 2     
+	   2 Input    3 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 30    
+	   6 Input    1 Bit        Muxes := 6     
+	  10 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7129] Port s_axi_awprot[2] in module monitor_axi_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[1] in module monitor_axi_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[0] in module monitor_axi_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_araddr[1] in module monitor_axi_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_araddr[0] in module monitor_axi_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[2] in module monitor_axi_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[1] in module monitor_axi_slave is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[0] in module monitor_axi_slave is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 1945.188 ; gain = 0.000
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 1945.188 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1945.188 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 1945.188 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 1945.188 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 1945.188 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 1945.188 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 1945.188 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 1945.188 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |CARRY4 |    84|
+|2     |LUT1   |    66|
+|3     |LUT2   |    88|
+|4     |LUT3   |    28|
+|5     |LUT4   |    48|
+|6     |LUT5   |   119|
+|7     |LUT6   |   224|
+|8     |MUXF7  |    17|
+|9     |FDCE   |   846|
+|10    |FDPE   |     1|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 1945.188 ; gain = 0.000
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 16 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 1945.188 ; gain = 0.000
+Synthesis Optimization Complete : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 1945.188 ; gain = 0.000
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.017 . Memory (MB): peak = 1945.188 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 101 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1950.566 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: cd01c62e
+INFO: [Common 17-83] Releasing license: Synthesis
+51 Infos, 16 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 1950.566 ; gain = 5.379
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "s_axi_aclk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+report_timing_summary: Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2004.953 ; gain = 54.387
+# close $summary
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  1 01:36:29 2026...

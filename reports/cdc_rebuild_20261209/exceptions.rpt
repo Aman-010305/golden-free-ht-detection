@@ -1,0 +1,19 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Wed Dec  9 15:26:53 2026
+| Host         : AMAN running 64-bit major release  (build 9200)
+| Command      : report_exceptions -ignored -file C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/reports/cdc_rebuild_20261209/exceptions.rpt
+| Design       : system_wrapper
+| Device       : 7z020-clg400
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+| Design State : Routed
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+Exceptions Report
+
+Position  From            Through         To                                  Setup           Hold            Status           
+--------  --------------  --------------  ----------------------------------  --------------  --------------  -----------------
+22        *               *               [get_cells {syncstages_ff_reg[0]}]  false           false           Non-existent path
+23        *               *               [get_cells {syncstages_ff_reg[0]}]  false           false           Non-existent path
+

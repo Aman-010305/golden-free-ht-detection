@@ -1,0 +1,31 @@
+﻿
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Fri Dec  4 18:33:01 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/tb_gaps_monitor/xsim_script.tcl
+# xsim {tb_gaps_monitor} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+---- Gap tests: monitor handshake rules and sensor overflow ----
+TEST: 1. BVALID and BRESP are held until BREADY
+  PASS
+TEST: 2. No second write is accepted while a response is pending
+  PASS
+TEST: 3. RVALID and RDATA are held until RREADY
+  PASS
+TEST: 4. No second read is accepted while a response is pending
+  PASS
+TEST: 5. A normal scan reports no overflow
+  PASS
+TEST: 6. Sensor counter overflow is flagged and sets FAULT
+  PASS
+Checks: 46   Errors: 0
+RESULT: ALL TESTS PASSED
+$finish called at time : 168870 ns : File "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/tb/tb_gaps.v" Line 344
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Dec  4 18:33:04 2026...

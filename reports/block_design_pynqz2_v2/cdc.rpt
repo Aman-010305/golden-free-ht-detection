@@ -1,0 +1,595 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Wed Dec  2 00:35:54 2026
+| Host         : AMAN running 64-bit major release  (build 9200)
+| Command      : report_cdc -details -file C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/reports/block_design_pynqz2_v2/cdc.rpt
+| Design       : system_wrapper
+| Device       : 7z020-clg400
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+CDC Report
+
+ID      Severity  Count  Description
+------  --------  -----  ----------------------------------------------
+CDC-7   Critical    208  Asynchronous reset unknown CDC circuitry
+CDC-15  Warning     200  Clock enable controlled CDC structure detected
+
+Source Clock: ro0_div2
+Destination Clock: clk_fpga_0
+CDC Type: No Common Primary Clock
+
+Row  ID      Severity  Description                                     Depth  Exception            Source (From)                                                             Destination (To)
+---  ------  --------  ----------------------------------------------  -----  -------------------  ------------------------------------------------------------------------  -----------------------------------------------------------
+  1  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[0]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[0]/D
+  2  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[1]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[1]/D
+  3  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[2]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[2]/D
+  4  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[3]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[3]/D
+  5  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[4]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[4]/D
+  6  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[5]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[5]/D
+  7  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[6]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[6]/D
+  8  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[7]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[7]/D
+  9  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[8]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[8]/D
+ 10  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[9]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[9]/D
+ 11  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[10]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[10]/D
+ 12  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[11]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[11]/D
+ 13  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[12]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[12]/D
+ 14  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[13]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[13]/D
+ 15  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[14]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[14]/D
+ 16  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[15]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[15]/D
+ 17  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[16]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[16]/D
+ 18  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[17]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[17]/D
+ 19  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[18]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[18]/D
+ 20  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[19]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[19]/D
+ 21  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[20]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[20]/D
+ 22  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[21]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[21]/D
+ 23  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[22]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[22]/D
+ 24  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[23]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[23]/D
+ 25  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/overflow_reg/C   system_i/ht_detect/inst/u_monitor/u_scan/overflows_reg[0]/D
+
+Source Clock: ro1_div2
+Destination Clock: clk_fpga_0
+CDC Type: No Common Primary Clock
+
+Row  ID      Severity  Description                                     Depth  Exception            Source (From)                                                             Destination (To)
+---  ------  --------  ----------------------------------------------  -----  -------------------  ------------------------------------------------------------------------  -----------------------------------------------------------
+  1  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[0]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[24]/D
+  2  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[1]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[25]/D
+  3  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[2]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[26]/D
+  4  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[3]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[27]/D
+  5  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[4]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[28]/D
+  6  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[5]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[29]/D
+  7  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[6]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[30]/D
+  8  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[7]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[31]/D
+  9  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[8]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[32]/D
+ 10  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[9]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[33]/D
+ 11  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[10]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[34]/D
+ 12  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[11]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[35]/D
+ 13  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[12]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[36]/D
+ 14  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[13]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[37]/D
+ 15  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[14]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[38]/D
+ 16  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[15]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[39]/D
+ 17  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[16]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[40]/D
+ 18  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[17]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[41]/D
+ 19  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[18]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[42]/D
+ 20  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[19]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[43]/D
+ 21  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[20]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[44]/D
+ 22  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[21]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[45]/D
+ 23  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[22]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[46]/D
+ 24  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[23]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[47]/D
+ 25  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/overflow_reg/C   system_i/ht_detect/inst/u_monitor/u_scan/overflows_reg[1]/D
+
+Source Clock: ro2_div2
+Destination Clock: clk_fpga_0
+CDC Type: No Common Primary Clock
+
+Row  ID      Severity  Description                                     Depth  Exception            Source (From)                                                             Destination (To)
+---  ------  --------  ----------------------------------------------  -----  -------------------  ------------------------------------------------------------------------  -----------------------------------------------------------
+  1  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[0]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[48]/D
+  2  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[1]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[49]/D
+  3  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[2]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[50]/D
+  4  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[3]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[51]/D
+  5  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[4]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[52]/D
+  6  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[5]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[53]/D
+  7  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[6]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[54]/D
+  8  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[7]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[55]/D
+  9  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[8]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[56]/D
+ 10  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[9]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[57]/D
+ 11  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[10]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[58]/D
+ 12  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[11]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[59]/D
+ 13  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[12]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[60]/D
+ 14  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[13]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[61]/D
+ 15  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[14]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[62]/D
+ 16  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[15]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[63]/D
+ 17  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[16]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[64]/D
+ 18  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[17]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[65]/D
+ 19  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[18]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[66]/D
+ 20  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[19]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[67]/D
+ 21  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[20]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[68]/D
+ 22  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[21]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[69]/D
+ 23  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[22]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[70]/D
+ 24  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[23]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[71]/D
+ 25  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/overflow_reg/C   system_i/ht_detect/inst/u_monitor/u_scan/overflows_reg[2]/D
+
+Source Clock: ro3_div2
+Destination Clock: clk_fpga_0
+CDC Type: No Common Primary Clock
+
+Row  ID      Severity  Description                                     Depth  Exception            Source (From)                                                             Destination (To)
+---  ------  --------  ----------------------------------------------  -----  -------------------  ------------------------------------------------------------------------  -----------------------------------------------------------
+  1  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[0]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[72]/D
+  2  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[1]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[73]/D
+  3  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[2]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[74]/D
+  4  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[3]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[75]/D
+  5  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[4]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[76]/D
+  6  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[5]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[77]/D
+  7  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[6]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[78]/D
+  8  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[7]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[79]/D
+  9  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[8]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[80]/D
+ 10  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[9]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[81]/D
+ 11  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[10]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[82]/D
+ 12  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[11]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[83]/D
+ 13  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[12]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[84]/D
+ 14  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[13]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[85]/D
+ 15  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[14]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[86]/D
+ 16  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[15]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[87]/D
+ 17  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[16]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[88]/D
+ 18  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[17]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[89]/D
+ 19  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[18]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[90]/D
+ 20  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[19]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[91]/D
+ 21  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[20]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[92]/D
+ 22  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[21]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[93]/D
+ 23  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[22]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[94]/D
+ 24  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[23]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[95]/D
+ 25  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/overflow_reg/C   system_i/ht_detect/inst/u_monitor/u_scan/overflows_reg[3]/D
+
+Source Clock: ro4_div2
+Destination Clock: clk_fpga_0
+CDC Type: No Common Primary Clock
+
+Row  ID      Severity  Description                                     Depth  Exception            Source (From)                                                             Destination (To)
+---  ------  --------  ----------------------------------------------  -----  -------------------  ------------------------------------------------------------------------  -----------------------------------------------------------
+  1  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[0]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[96]/D
+  2  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[1]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[97]/D
+  3  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[2]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[98]/D
+  4  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[3]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[99]/D
+  5  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[4]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[100]/D
+  6  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[5]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[101]/D
+  7  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[6]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[102]/D
+  8  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[7]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[103]/D
+  9  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[8]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[104]/D
+ 10  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[9]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[105]/D
+ 11  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[10]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[106]/D
+ 12  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[11]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[107]/D
+ 13  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[12]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[108]/D
+ 14  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[13]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[109]/D
+ 15  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[14]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[110]/D
+ 16  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[15]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[111]/D
+ 17  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[16]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[112]/D
+ 18  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[17]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[113]/D
+ 19  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[18]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[114]/D
+ 20  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[19]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[115]/D
+ 21  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[20]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[116]/D
+ 22  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[21]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[117]/D
+ 23  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[22]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[118]/D
+ 24  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[23]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[119]/D
+ 25  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/overflow_reg/C   system_i/ht_detect/inst/u_monitor/u_scan/overflows_reg[4]/D
+
+Source Clock: ro5_div2
+Destination Clock: clk_fpga_0
+CDC Type: No Common Primary Clock
+
+Row  ID      Severity  Description                                     Depth  Exception            Source (From)                                                             Destination (To)
+---  ------  --------  ----------------------------------------------  -----  -------------------  ------------------------------------------------------------------------  -----------------------------------------------------------
+  1  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[0]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[120]/D
+  2  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[1]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[121]/D
+  3  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[2]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[122]/D
+  4  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[3]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[123]/D
+  5  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[4]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[124]/D
+  6  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[5]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[125]/D
+  7  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[6]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[126]/D
+  8  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[7]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[127]/D
+  9  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[8]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[128]/D
+ 10  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[9]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[129]/D
+ 11  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[10]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[130]/D
+ 12  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[11]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[131]/D
+ 13  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[12]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[132]/D
+ 14  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[13]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[133]/D
+ 15  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[14]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[134]/D
+ 16  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[15]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[135]/D
+ 17  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[16]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[136]/D
+ 18  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[17]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[137]/D
+ 19  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[18]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[138]/D
+ 20  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[19]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[139]/D
+ 21  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[20]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[140]/D
+ 22  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[21]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[141]/D
+ 23  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[22]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[142]/D
+ 24  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[23]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[143]/D
+ 25  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/overflow_reg/C   system_i/ht_detect/inst/u_monitor/u_scan/overflows_reg[5]/D
+
+Source Clock: ro6_div2
+Destination Clock: clk_fpga_0
+CDC Type: No Common Primary Clock
+
+Row  ID      Severity  Description                                     Depth  Exception            Source (From)                                                             Destination (To)
+---  ------  --------  ----------------------------------------------  -----  -------------------  ------------------------------------------------------------------------  -----------------------------------------------------------
+  1  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[0]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[144]/D
+  2  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[1]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[145]/D
+  3  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[2]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[146]/D
+  4  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[3]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[147]/D
+  5  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[4]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[148]/D
+  6  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[5]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[149]/D
+  7  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[6]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[150]/D
+  8  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[7]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[151]/D
+  9  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[8]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[152]/D
+ 10  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[9]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[153]/D
+ 11  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[10]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[154]/D
+ 12  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[11]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[155]/D
+ 13  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[12]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[156]/D
+ 14  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[13]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[157]/D
+ 15  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[14]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[158]/D
+ 16  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[15]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[159]/D
+ 17  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[16]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[160]/D
+ 18  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[17]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[161]/D
+ 19  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[18]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[162]/D
+ 20  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[19]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[163]/D
+ 21  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[20]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[164]/D
+ 22  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[21]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[165]/D
+ 23  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[22]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[166]/D
+ 24  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[23]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[167]/D
+ 25  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/overflow_reg/C   system_i/ht_detect/inst/u_monitor/u_scan/overflows_reg[6]/D
+
+Source Clock: ro7_div2
+Destination Clock: clk_fpga_0
+CDC Type: No Common Primary Clock
+
+Row  ID      Severity  Description                                     Depth  Exception            Source (From)                                                             Destination (To)
+---  ------  --------  ----------------------------------------------  -----  -------------------  ------------------------------------------------------------------------  -----------------------------------------------------------
+  1  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[0]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[168]/D
+  2  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[1]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[169]/D
+  3  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[2]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[170]/D
+  4  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[3]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[171]/D
+  5  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[4]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[172]/D
+  6  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[5]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[173]/D
+  7  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[6]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[174]/D
+  8  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[7]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[175]/D
+  9  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[8]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[176]/D
+ 10  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[9]/C   system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[177]/D
+ 11  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[10]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[178]/D
+ 12  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[11]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[179]/D
+ 13  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[12]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[180]/D
+ 14  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[13]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[181]/D
+ 15  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[14]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[182]/D
+ 16  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[15]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[183]/D
+ 17  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[16]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[184]/D
+ 18  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[17]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[185]/D
+ 19  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[18]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[186]/D
+ 20  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[19]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[187]/D
+ 21  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[20]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[188]/D
+ 22  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[21]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[189]/D
+ 23  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[22]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[190]/D
+ 24  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[23]/C  system_i/ht_detect/inst/u_monitor/u_scan/counts_reg[191]/D
+ 25  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/overflow_reg/C   system_i/ht_detect/inst/u_monitor/u_scan/overflows_reg[7]/D
+
+Source Clock: clk_fpga_0
+Destination Clock: ro0
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                               Depth  Exception            Source (From)                                       Destination (To)
+---  -----  --------  ----------------------------------------  -----  -------------------  --------------------------------------------------  -------------------------------------------------------------------------
+  1  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/prescale_reg/CLR
+
+Source Clock: clk_fpga_0
+Destination Clock: ro0_div2
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                               Depth  Exception            Source (From)                                       Destination (To)
+---  -----  --------  ----------------------------------------  -----  -------------------  --------------------------------------------------  --------------------------------------------------------------------------
+  1  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/overflow_reg/CLR
+  2  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[0]/CLR
+  3  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[1]/CLR
+  4  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[2]/CLR
+  5  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[3]/CLR
+  6  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[4]/CLR
+  7  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[5]/CLR
+  8  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[6]/CLR
+  9  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[7]/CLR
+ 10  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[8]/CLR
+ 11  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[9]/CLR
+ 12  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[10]/CLR
+ 13  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[11]/CLR
+ 14  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[12]/CLR
+ 15  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[13]/CLR
+ 16  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[14]/CLR
+ 17  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[15]/CLR
+ 18  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[16]/CLR
+ 19  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[17]/CLR
+ 20  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[18]/CLR
+ 21  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[19]/CLR
+ 22  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[20]/CLR
+ 23  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[21]/CLR
+ 24  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[22]/CLR
+ 25  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/count_reg[23]/CLR
+
+Source Clock: clk_fpga_0
+Destination Clock: ro1
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                               Depth  Exception            Source (From)                                       Destination (To)
+---  -----  --------  ----------------------------------------  -----  -------------------  --------------------------------------------------  -------------------------------------------------------------------------
+  1  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/prescale_reg/CLR
+
+Source Clock: clk_fpga_0
+Destination Clock: ro1_div2
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                               Depth  Exception            Source (From)                                       Destination (To)
+---  -----  --------  ----------------------------------------  -----  -------------------  --------------------------------------------------  --------------------------------------------------------------------------
+  1  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/overflow_reg/CLR
+  2  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[0]/CLR
+  3  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[1]/CLR
+  4  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[2]/CLR
+  5  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[3]/CLR
+  6  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[4]/CLR
+  7  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[5]/CLR
+  8  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[6]/CLR
+  9  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[7]/CLR
+ 10  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[8]/CLR
+ 11  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[9]/CLR
+ 12  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[10]/CLR
+ 13  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[11]/CLR
+ 14  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[12]/CLR
+ 15  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[13]/CLR
+ 16  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[14]/CLR
+ 17  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[15]/CLR
+ 18  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[16]/CLR
+ 19  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[17]/CLR
+ 20  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[18]/CLR
+ 21  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[19]/CLR
+ 22  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[20]/CLR
+ 23  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[21]/CLR
+ 24  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[22]/CLR
+ 25  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/count_reg[23]/CLR
+
+Source Clock: clk_fpga_0
+Destination Clock: ro2
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                               Depth  Exception            Source (From)                                       Destination (To)
+---  -----  --------  ----------------------------------------  -----  -------------------  --------------------------------------------------  -------------------------------------------------------------------------
+  1  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/prescale_reg/CLR
+
+Source Clock: clk_fpga_0
+Destination Clock: ro2_div2
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                               Depth  Exception            Source (From)                                       Destination (To)
+---  -----  --------  ----------------------------------------  -----  -------------------  --------------------------------------------------  --------------------------------------------------------------------------
+  1  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/overflow_reg/CLR
+  2  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[0]/CLR
+  3  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[1]/CLR
+  4  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[2]/CLR
+  5  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[3]/CLR
+  6  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[4]/CLR
+  7  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[5]/CLR
+  8  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[6]/CLR
+  9  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[7]/CLR
+ 10  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[8]/CLR
+ 11  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[9]/CLR
+ 12  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[10]/CLR
+ 13  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[11]/CLR
+ 14  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[12]/CLR
+ 15  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[13]/CLR
+ 16  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[14]/CLR
+ 17  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[15]/CLR
+ 18  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[16]/CLR
+ 19  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[17]/CLR
+ 20  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[18]/CLR
+ 21  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[19]/CLR
+ 22  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[20]/CLR
+ 23  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[21]/CLR
+ 24  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[22]/CLR
+ 25  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/count_reg[23]/CLR
+
+Source Clock: clk_fpga_0
+Destination Clock: ro3
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                               Depth  Exception            Source (From)                                       Destination (To)
+---  -----  --------  ----------------------------------------  -----  -------------------  --------------------------------------------------  -------------------------------------------------------------------------
+  1  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/prescale_reg/CLR
+
+Source Clock: clk_fpga_0
+Destination Clock: ro3_div2
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                               Depth  Exception            Source (From)                                       Destination (To)
+---  -----  --------  ----------------------------------------  -----  -------------------  --------------------------------------------------  --------------------------------------------------------------------------
+  1  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/overflow_reg/CLR
+  2  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[0]/CLR
+  3  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[1]/CLR
+  4  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[2]/CLR
+  5  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[3]/CLR
+  6  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[4]/CLR
+  7  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[5]/CLR
+  8  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[6]/CLR
+  9  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[7]/CLR
+ 10  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[8]/CLR
+ 11  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[9]/CLR
+ 12  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[10]/CLR
+ 13  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[11]/CLR
+ 14  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[12]/CLR
+ 15  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[13]/CLR
+ 16  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[14]/CLR
+ 17  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[15]/CLR
+ 18  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[16]/CLR
+ 19  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[17]/CLR
+ 20  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[18]/CLR
+ 21  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[19]/CLR
+ 22  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[20]/CLR
+ 23  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[21]/CLR
+ 24  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[22]/CLR
+ 25  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/count_reg[23]/CLR
+
+Source Clock: clk_fpga_0
+Destination Clock: ro4
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                               Depth  Exception            Source (From)                                       Destination (To)
+---  -----  --------  ----------------------------------------  -----  -------------------  --------------------------------------------------  -------------------------------------------------------------------------
+  1  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/prescale_reg/CLR
+
+Source Clock: clk_fpga_0
+Destination Clock: ro4_div2
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                               Depth  Exception            Source (From)                                       Destination (To)
+---  -----  --------  ----------------------------------------  -----  -------------------  --------------------------------------------------  --------------------------------------------------------------------------
+  1  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/overflow_reg/CLR
+  2  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[0]/CLR
+  3  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[1]/CLR
+  4  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[2]/CLR
+  5  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[3]/CLR
+  6  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[4]/CLR
+  7  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[5]/CLR
+  8  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[6]/CLR
+  9  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[7]/CLR
+ 10  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[8]/CLR
+ 11  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[9]/CLR
+ 12  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[10]/CLR
+ 13  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[11]/CLR
+ 14  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[12]/CLR
+ 15  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[13]/CLR
+ 16  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[14]/CLR
+ 17  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[15]/CLR
+ 18  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[16]/CLR
+ 19  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[17]/CLR
+ 20  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[18]/CLR
+ 21  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[19]/CLR
+ 22  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[20]/CLR
+ 23  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[21]/CLR
+ 24  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[22]/CLR
+ 25  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/count_reg[23]/CLR
+
+Source Clock: clk_fpga_0
+Destination Clock: ro5
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                               Depth  Exception            Source (From)                                       Destination (To)
+---  -----  --------  ----------------------------------------  -----  -------------------  --------------------------------------------------  -------------------------------------------------------------------------
+  1  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/prescale_reg/CLR
+
+Source Clock: clk_fpga_0
+Destination Clock: ro5_div2
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                               Depth  Exception            Source (From)                                       Destination (To)
+---  -----  --------  ----------------------------------------  -----  -------------------  --------------------------------------------------  --------------------------------------------------------------------------
+  1  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/overflow_reg/CLR
+  2  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[0]/CLR
+  3  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[1]/CLR
+  4  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[2]/CLR
+  5  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[3]/CLR
+  6  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[4]/CLR
+  7  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[5]/CLR
+  8  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[6]/CLR
+  9  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[7]/CLR
+ 10  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[8]/CLR
+ 11  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[9]/CLR
+ 12  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[10]/CLR
+ 13  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[11]/CLR
+ 14  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[12]/CLR
+ 15  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[13]/CLR
+ 16  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[14]/CLR
+ 17  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[15]/CLR
+ 18  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[16]/CLR
+ 19  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[17]/CLR
+ 20  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[18]/CLR
+ 21  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[19]/CLR
+ 22  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[20]/CLR
+ 23  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[21]/CLR
+ 24  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[22]/CLR
+ 25  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/count_reg[23]/CLR
+
+Source Clock: clk_fpga_0
+Destination Clock: ro6
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                               Depth  Exception            Source (From)                                       Destination (To)
+---  -----  --------  ----------------------------------------  -----  -------------------  --------------------------------------------------  -------------------------------------------------------------------------
+  1  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/prescale_reg/CLR
+
+Source Clock: clk_fpga_0
+Destination Clock: ro6_div2
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                               Depth  Exception            Source (From)                                       Destination (To)
+---  -----  --------  ----------------------------------------  -----  -------------------  --------------------------------------------------  --------------------------------------------------------------------------
+  1  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/overflow_reg/CLR
+  2  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[0]/CLR
+  3  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[1]/CLR
+  4  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[2]/CLR
+  5  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[3]/CLR
+  6  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[4]/CLR
+  7  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[5]/CLR
+  8  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[6]/CLR
+  9  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[7]/CLR
+ 10  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[8]/CLR
+ 11  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[9]/CLR
+ 12  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[10]/CLR
+ 13  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[11]/CLR
+ 14  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[12]/CLR
+ 15  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[13]/CLR
+ 16  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[14]/CLR
+ 17  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[15]/CLR
+ 18  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[16]/CLR
+ 19  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[17]/CLR
+ 20  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[18]/CLR
+ 21  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[19]/CLR
+ 22  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[20]/CLR
+ 23  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[21]/CLR
+ 24  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[22]/CLR
+ 25  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/count_reg[23]/CLR
+
+Source Clock: clk_fpga_0
+Destination Clock: ro7
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                               Depth  Exception            Source (From)                                       Destination (To)
+---  -----  --------  ----------------------------------------  -----  -------------------  --------------------------------------------------  -------------------------------------------------------------------------
+  1  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/prescale_reg/CLR
+
+Source Clock: clk_fpga_0
+Destination Clock: ro7_div2
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                               Depth  Exception            Source (From)                                       Destination (To)
+---  -----  --------  ----------------------------------------  -----  -------------------  --------------------------------------------------  --------------------------------------------------------------------------
+  1  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/overflow_reg/CLR
+  2  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[0]/CLR
+  3  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[1]/CLR
+  4  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[2]/CLR
+  5  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[3]/CLR
+  6  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[4]/CLR
+  7  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[5]/CLR
+  8  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[6]/CLR
+  9  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[7]/CLR
+ 10  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[8]/CLR
+ 11  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[9]/CLR
+ 12  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[10]/CLR
+ 13  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[11]/CLR
+ 14  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[12]/CLR
+ 15  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[13]/CLR
+ 16  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[14]/CLR
+ 17  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[15]/CLR
+ 18  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[16]/CLR
+ 19  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[17]/CLR
+ 20  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[18]/CLR
+ 21  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[19]/CLR
+ 22  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[20]/CLR
+ 23  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[21]/CLR
+ 24  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[22]/CLR
+ 25  CDC-7  Critical  Asynchronous reset unknown CDC circuitry      0  Asynch Clock Groups  system_i/ht_detect/inst/u_monitor/u_scan/clr_reg/C  system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/count_reg[23]/CLR
+

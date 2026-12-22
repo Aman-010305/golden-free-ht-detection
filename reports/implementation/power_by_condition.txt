@@ -1,0 +1,8 @@
+report_power estimate on the routed design, 100 MHz. NOT a measurement.
+condition | total on-chip dynamic W | increase over all-off mW
+all_off | 1.564 | 0
+T1_full | 1.637 | 73
+T2_bit_is_1 | 1.636 | 72
+T3_full | 1.673 | 109
+T1_T2_T3 | 1.818 | 254
+T4 | not estimated: it adds no switching beyond one XOR gate.

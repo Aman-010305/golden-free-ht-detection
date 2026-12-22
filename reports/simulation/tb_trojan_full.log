@@ -1,0 +1,94 @@
+﻿INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/sync_fifo.v" into library work
+INFO: [VRFC 10-311] analyzing module sync_fifo
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/register_bank.v" into library work
+INFO: [VRFC 10-311] analyzing module register_bank
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_ctrl.v" into library work
+INFO: [VRFC 10-311] analyzing module trojan_ctrl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_toggle_bank.v" into library work
+INFO: [VRFC 10-311] analyzing module trojan_toggle_bank
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_bram_hammer.v" into library work
+INFO: [VRFC 10-311] analyzing module trojan_bram_hammer
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/axi4_lite_slave.v" into library work
+INFO: [VRFC 10-311] analyzing module axi4_lite_slave
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/tb/tb_trojan_full.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_trojan_full
+INFO: [VRFC 10-311] analyzing module tb_trojan_noforce
+INFO: [VRFC 10-311] analyzing module tb_trojan_off
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/Xilinx_Vivado/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe tb_trojan_full -s s -debug typical 
+Multi-threading is on. Using 14 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.sync_fifo_default
+Compiling module work.trojan_ctrl(FORCE_EN=1,T2_BIT_LO...
+Compiling module work.trojan_toggle_bank(GROUP_FF=16)
+Compiling module work.trojan_bram_hammer(NUM_BRAM=8)
+Compiling module work.register_bank
+Compiling module work.axi4_lite_slave(TROJAN_INCLUDE=1...
+Compiling module work.tb_trojan_full
+Built simulation snapshot s
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed Dec  9 10:37:37 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/s/xsim_script.tcl
+# xsim {s} -wdb {tb_trojan_full.wdb} -autoloadwcfg -tclbatch {run.tcl}
+Time resolution is 1 ps
+source run.tcl
+## log_wave -r /tb_trojan_full
+## run all
+---- Trojan test: INCLUDE=1 FORCE=1 ----
+TEST: 1. Disabled after reset
+  PASS
+TEST: 2. Wrong key and ARM=0 never arm
+  PASS
+TEST: 3. Arming, intensity and variant select
+  PASS
+TEST: 4. T1 near misses
+  PASS
+TEST: 5. T1 trigger, payload, disarm
+  PASS
+TEST: 6. A rejected push does not break the T1 sequence
+  PASS
+TEST: 7. Re-arm rules
+  PASS
+TEST: 8. Time limit gives EXPIRED
+  PASS
+TEST: 9. Counter clear by CTRL[2]
+  PASS
+TEST: 10. T2: 31 pops do not trigger, 32nd does
+  PASS
+TEST: 11. T2 repeat until the time limit
+  PASS
+TEST: 12. T3: fourth overflow triggers the hammer
+  PASS
+TEST: 13. T4 near misses
+  PASS
+TEST: 14. T4 corrupts the next four pushes only
+  PASS
+TEST: 15. T4 repeat returns to ARMED
+  PASS
+TEST: 16. Several Trojans armed together
+  PASS
+TEST: 17. Reset during activation
+  PASS
+TEST: 18. Forced activation
+  PASS
+TEST: 19. Normal FIFO traffic while armed, no trigger
+  PASS
+Checks: 114   Errors: 0
+RESULT: ALL TESTS PASSED
+$finish called at time : 57140 ns : File "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/tb/tb_trojan_full.v" Line 486
+## exit
+INFO: [Common 17-206] Exiting xsim at Wed Dec  9 10:37:39 2026...

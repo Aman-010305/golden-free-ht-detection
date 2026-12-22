@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Golden-Free Hardware Trojan Detection on PYNQ-Z2 — 3D Simulation</title>
+<meta name="claude:search" content="Interactive 3D animation of a hardware Trojan detection project on a PYNQ-Z2 FPGA board, with voice narration and subtitles. The viewer plays, pauses, steps and scrubs ten scenes showing the AXI4-Lite controller, hidden Trojans, ring-oscillator sensors and a Gaussian mixture model detector, and can explore recorded board data. Dark, glowing 3D circuit-board style with dashboards on both sides, like an animated chip explainer.">
+
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.js", "three/addons/": "./vendor/addons/" } }
+</script>
+<script src="vendor/gsap.min.js"></script>
+</head>
+<body>
+<div id="stage"></div>
+<div id="fade"></div>
+
+<!-- top bar -->
+<header id="topbar">
+  <div class="brand">
+    <div class="t1">Golden-Free Hardware Trojan Detection</div>
+    <div class="t2">AXI4-Lite memory controller · 8 ring-oscillator sensors · GMM · PYNQ-Z2 (XC7Z020)</div>
+  </div>
+  <div class="legend">
+    <span class="badge measured">MEASURED · board</span>
+    <span class="badge simulated">SIMULATED · Vivado xsim</span>
+    <span class="badge illus">ILLUSTRATIVE</span>
+  </div>
+</header>
+
+<!-- intro / outro titles -->
+<div id="title-card" class="overlay-title">
+  <div class="kicker">ECE Project · RV College of Engineering</div>
+  <h1>Golden-Free Hardware Trojan Detection</h1>
+  <h2>in an AXI4-Lite Memory Controller using Ring-Oscillator Sensors and a Gaussian Mixture Model</h2>
+  <div class="sub">Implemented and measured on a PYNQ-Z2 board (Zynq-7000 XC7Z020)</div>
+</div>
+<div id="end-card" class="overlay-title">
+  <h1>Golden-Free Hardware Trojan Detection on PYNQ-Z2</h1>
+  <h2>Ring-Oscillator Sensors + Gaussian Mixture Model</h2>
+  <div id="results-grid" class="results-grid"></div>
+  <div class="sub small">One PYNQ-Z2 board · Trojans mostly forced on by command · a Trojan that never activates is not detected</div>
+</div>
+
+<!-- left dashboards -->
+<aside id="left" class="panels">
+  <section class="panel">
+    <h3>Board run <span id="run-badge" class="badge measured">MEASURED</span></h3>
+    <div class="kv"><span>Chip</span><b id="d-chip">—</b></div>
+    <div class="kv"><span>Run</span><b id="d-run">—</b></div>
+    <div class="kv"><span>Sample</span><b id="d-sample">—</b></div>
+    <div class="kv"><span>Commanded</span><b id="d-cmd">—</b></div>
+    <div class="kv"><span>Die temp / VCCINT</span><b id="d-env">—</b></div>
+  </section>
+  <section class="panel">
+    <h3>RO sensors · deviation from clean baseline <span class="badge measured">MEASURED</span></h3>
+    <canvas id="c-ro" width="600" height="230"></canvas>
+    <div class="note">counts over 2<sup>16</sup> clocks · baseline = last 200 clean samples (≈ 40,000 counts)</div>
+  </section>
+  <section class="panel">
+    <h3>GMM model output <span class="badge measured">MEASURED</span></h3>
+    <canvas id="c-score" width="600" height="200"></canvas>
+    <div class="note">log-likelihood per sample · dashed = alarm threshold −15.45</div>
+  </section>
+  <section class="panel">
+    <h3>Detector</h3>
+    <div class="leds">
+      <span class="led" id="l-raw">raw</span>
+      <span class="led" id="l-fast">3-of-5</span>
+      <span class="led" id="l-slow">3-of-20</span>
+      <span class="led" id="l-fifo">FIFO check</span>
+    </div>
+    <div id="verdict" class="verdict">—</div>
+  </section>
+  <section class="panel">
+    <h3>Trojan status bits</h3>
+    <table class="tstat"><thead><tr><th></th><th>T1</th><th>T2</th><th>T3</th><th>T4</th></tr></thead>
+      <tbody>
+        <tr><td>armed</td><td id="a1"></td><td id="a2"></td><td id="a3"></td><td id="a4"></td></tr>
+        <tr><td>payload</td><td id="p1"></td><td id="p2"></td><td id="p3"></td><td id="p4"></td></tr>
+        <tr><td>state</td><td id="s1"></td><td id="s2"></td><td id="s3"></td><td id="s4"></td></tr>
+      </tbody></table>
+    <div class="note" id="tstat-note">states: 0 DISARMED · 1 ARMED · 2 TRIGGERED · 3 ACTIVE · 4 EXPIRED (trojan_ctrl.v)</div>
+  </section>
+</aside>
+
+<!-- right panels -->
+<aside id="right" class="panels">
+  <section class="panel" id="inspector">
+    <h3>Module inspector</h3>
+    <div id="insp-body" class="insp">Hover or click a block on the die.</div>
+  </section>
+  <section class="panel">
+    <h3>AXI4-Lite / FIFO log <span id="axi-badge" class="badge simulated">FIRMWARE SEQUENCE</span></h3>
+    <div id="axi-log" class="log"></div>
+    <div class="fifo-bar"><span>FIFO level</span><div class="bar"><i id="fifo-fill"></i></div><b id="fifo-lvl">0 / 16</b></div>
+  </section>
+  <section class="panel">
+    <h3>Implementation · Vivado 2025.2 <span class="badge measured">REPORT</span></h3>
+    <div id="util"></div>
+  </section>
+  <section class="panel">
+    <h3>RTL module hierarchy</h3>
+    <pre id="hier" class="hier"></pre>
+  </section>
+</aside>
+
+<!-- Vivado replay overlay (scene 8) -->
+<div id="replay" class="floating">
+  <div class="rp-head">Vivado xsim replay of the live board runs · same commands to both chips <span class="badge simulated">SIMULATED</span> <span class="badge measured">BOARD DATA</span></div>
+  <div class="rp-row"><div class="rp-lbl">Trojan chip<br><small>bitstream A · 14,144 samples · 0 mismatches</small></div><canvas id="w-trojan" width="1100" height="170"></canvas></div>
+  <div class="rp-row"><div class="rp-lbl">Golden chip<br><small>no Trojan logic · 15,483 samples · 0 mismatches</small></div><canvas id="w-golden" width="1100" height="170"></canvas></div>
+  <div class="rp-shots"><figure><img src="assets/vivado_live_trojan_chip_gmm.jpg" alt="Vivado xsim capture, Trojan chip"><figcaption>xsim capture · Trojan chip</figcaption></figure>
+  <figure><img src="assets/vivado_live_golden_chip_gmm.jpg" alt="Vivado xsim capture, golden chip"><figcaption>xsim capture · golden chip</figcaption></figure></div>
+</div>
+
+<!-- explore panel -->
+<div id="explore" class="floating">
+  <div class="ex-head">Explore mode · replay measured data <button id="ex-close">✕</button></div>
+  <div class="ex-row"><span>Chip</span><button data-chip="trojan" class="on">Trojan chip (A)</button><button data-chip="golden">Golden chip</button></div>
+  <div class="ex-row"><span>Window</span><button data-win="normal">No Trojan</button><button data-win="T1">T1 on</button><button data-win="T2">T2 on</button><button data-win="T3">T3 on</button><button data-win="T4">T4 on</button></div>
+  <div class="ex-row"><span>Position</span><button data-pos="0" class="on">A left</button><button data-pos="1">B top-right</button><button data-pos="2">C bottom-right</button></div>
+  <div class="ex-row"><span>Replay</span><button id="ex-play">▶ play data</button><input id="ex-scrub" type="range" min="0" max="1000" value="0"><b id="ex-i">0</b></div>
+  <div class="note">Every number shown in explore mode is a recorded board sample. Positions B and C show the measured mean RO shift with T1 on (variant_compare.json).</div>
+</div>
+
+<!-- caption -->
+<div id="caption">
+  <div class="cap-top"><span id="cap-n">1</span><span id="cap-title">Introduction</span><span id="cap-badge" class="badge"></span></div>
+  <div id="cap-text"></div>
+</div>
+<!-- spoken narration subtitle -->
+<div id="subtitle" aria-live="polite"></div>
+
+<!-- controls -->
+<footer id="controls">
+  <div class="btns">
+    <button id="b-restart" title="Restart (Home)">⟲</button>
+    <button id="b-prev" title="Previous scene (←)">⏮</button>
+    <button id="b-play" title="Play / pause (Space)">❚❚</button>
+    <button id="b-step" title="Step to next sub-step (S)">⏭ step</button>
+    <button id="b-next" title="Next scene (→)">⏭</button>
+    <select id="b-speed" title="Speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+  </div>
+  <div class="timeline">
+    <div id="scene-chips"></div>
+    <input id="scrub" type="range" min="0" max="1300" value="0">
+    <div id="time">0.0 s</div>
+  </div>
+  <div class="btns">
+    <button id="b-sound" class="on" title="Narration on/off (M)">🔊</button>
+    <button id="b-subs" class="on" title="Subtitles on/off (T)">CC</button>
+    <button id="b-cine" class="on" title="Cinematic camera (C)">🎥 cinematic</button>
+    <button id="b-explore" title="Explore measured data (E)">🔬 explore</button>
+    <button id="b-labels" class="on" title="Labels (L)">🏷 labels</button>
+    <button id="b-panels" class="on" title="Panels (P)">▤ panels</button>
+    <button id="b-full" title="Full screen (F)">⛶</button>
+  </div>
+</footer>
+
+<div id="loading"><div class="spin"></div><div id="load-msg">Loading board data…</div>
+  <div id="start-box"><button id="start-voice">▶ Start with narration</button><button id="start-mute">Start without sound</button>
+  <div class="start-note">Voice narration with subtitles · about 2 minutes · press M to mute, T for subtitles</div></div></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

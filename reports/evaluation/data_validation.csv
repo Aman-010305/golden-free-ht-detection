@@ -1,0 +1,4 @@
+file,read,missing_value,bad_count,fault,mixed,duplicate,kept
+train.csv,4800,0,0,0,0,0,4800
+validation.csv,2400,0,0,0,0,0,2400
+test.csv,10400,0,0,0,0,0,10400

@@ -1,0 +1,15 @@
+Property                 Type     Read-only  Value
+CLASS                    string   true       design
+CONSTRSET                fileset  true       constrs_1
+DCP_VERSION              string   true       Vivado v2025.2 (64-bit) SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+ENABLE_AIE_NETLIST_VIEW  bool     false      1
+ENABLE_NOC_NETLIST_VIEW  bool     false      1
+IS_BLOCK                 bool     true       0
+MLO_VERSION_NUMBER       string   false      2025.2_9
+NAME                     string   true       impl_1
+NEEDS_REFRESH            bool     true       0
+NEEDS_SAVE               bool     true       0
+PART                     part     true       xc7z020clg400-1
+SRCSET                   fileset  true       sources_1
+TOP                      string   true       system_wrapper
+XLNX_PROJ_DIR            string   false      C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/bd_pynqz2_v2

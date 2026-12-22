@@ -1,0 +1,82 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Wed Dec  2 00:35:59 2026
+| Host         : AMAN running 64-bit major release  (build 9200)
+| Command      : report_methodology -file C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/reports/block_design_pynqz2_v2/methodology.rpt
+| Design       : system_wrapper
+| Device       : xc7z020clg400-1
+| Speed File   : -1
+| Design State : Fully Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Methodology
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: impl_1
+      Design limits: <entire design considered>
+             Max checks: <unlimited>
+             Checks found: 9
+             Checks waived: 16
++-----------+----------+--------------------------+--------+
+| Rule      | Severity | Description              | Checks |
++-----------+----------+--------------------------+--------+
+| TIMING-9  | Warning  | Unknown CDC Logic        | 1      |
+| TIMING-23 | Warning  | Combinational loop found | 8      |
++-----------+----------+--------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+TIMING-9#1 Warning
+Unknown CDC Logic  
+One or more asynchronous Clock Domain Crossing has been detected between 2 clock domains through a set_false_path or a set_clock_groups or set_max_delay -datapath_only constraint but no double-registers logic synchronizer has been found on the side of the capture clock. It is recommended to run report_cdc for a complete and detailed CDC coverage. Please consider using XPM_CDC to avoid Critical severities
+Related violations: <none>
+
+TIMING-23#1 Warning
+Combinational loop found  
+A timing loop has been detected on a combinational path. A timing arc has been disabled between system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/u_ro/g_inv[1].u_inv/I0 and system_i/ht_detect/inst/u_monitor/u_scan/g_s[0].u_sensor/u_ro/g_inv[1].u_inv/O to disable the timing loop
+Related violations: <none>
+
+TIMING-23#2 Warning
+Combinational loop found  
+A timing loop has been detected on a combinational path. A timing arc has been disabled between system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/u_ro/g_inv[1].u_inv/I0 and system_i/ht_detect/inst/u_monitor/u_scan/g_s[1].u_sensor/u_ro/g_inv[1].u_inv/O to disable the timing loop
+Related violations: <none>
+
+TIMING-23#3 Warning
+Combinational loop found  
+A timing loop has been detected on a combinational path. A timing arc has been disabled between system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/u_ro/g_inv[1].u_inv/I0 and system_i/ht_detect/inst/u_monitor/u_scan/g_s[2].u_sensor/u_ro/g_inv[1].u_inv/O to disable the timing loop
+Related violations: <none>
+
+TIMING-23#4 Warning
+Combinational loop found  
+A timing loop has been detected on a combinational path. A timing arc has been disabled between system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/u_ro/g_inv[1].u_inv/I0 and system_i/ht_detect/inst/u_monitor/u_scan/g_s[3].u_sensor/u_ro/g_inv[1].u_inv/O to disable the timing loop
+Related violations: <none>
+
+TIMING-23#5 Warning
+Combinational loop found  
+A timing loop has been detected on a combinational path. A timing arc has been disabled between system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/u_ro/g_inv[1].u_inv/I0 and system_i/ht_detect/inst/u_monitor/u_scan/g_s[4].u_sensor/u_ro/g_inv[1].u_inv/O to disable the timing loop
+Related violations: <none>
+
+TIMING-23#6 Warning
+Combinational loop found  
+A timing loop has been detected on a combinational path. A timing arc has been disabled between system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/u_ro/g_inv[1].u_inv/I0 and system_i/ht_detect/inst/u_monitor/u_scan/g_s[5].u_sensor/u_ro/g_inv[1].u_inv/O to disable the timing loop
+Related violations: <none>
+
+TIMING-23#7 Warning
+Combinational loop found  
+A timing loop has been detected on a combinational path. A timing arc has been disabled between system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/u_ro/g_inv[1].u_inv/I0 and system_i/ht_detect/inst/u_monitor/u_scan/g_s[6].u_sensor/u_ro/g_inv[1].u_inv/O to disable the timing loop
+Related violations: <none>
+
+TIMING-23#8 Warning
+Combinational loop found  
+A timing loop has been detected on a combinational path. A timing arc has been disabled between system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/u_ro/g_inv[1].u_inv/I0 and system_i/ht_detect/inst/u_monitor/u_scan/g_s[7].u_sensor/u_ro/g_inv[1].u_inv/O to disable the timing loop
+Related violations: <none>
+
+

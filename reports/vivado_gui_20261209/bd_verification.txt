@@ -1,0 +1,40 @@
+== project ==
+part: xc7z020clg400-1  board: tul.com.tw:pynq-z2:part0:1.0
+synth_1: synth_design Complete!  progress 100%  stats.elapsed 00:01:03
+impl_1: write_bitstream Complete!  progress 100%  stats.elapsed 00:01:52
+
+== block design cells ==
+axi_ic  xilinx.com:ip:axi_interconnect:2.1
+ht_detect  user.org:user:ht_detect_ip:1.0
+proc_reset  xilinx.com:ip:proc_sys_reset:5.0
+ps7  xilinx.com:ip:processing_system7:5.5
+
+== address map ==
+  off=  range=0x00001000
+  off=  range=0x00001000
+/ps7/Data/SEG_controller  off=0x43C00000  range=0x00001000
+/ps7/Data/SEG_monitor  off=0x43C10000  range=0x00001000
+
+== interface nets ==
+/axi_ic_M00_AXI : /axi_ic/M00_AXI /ht_detect/s00_axi
+/axi_ic_M01_AXI : /axi_ic/M01_AXI /ht_detect/s01_axi
+/ps7_DDR : /ps7/DDR
+/ps7_FIXED_IO : /ps7/FIXED_IO
+/ps7_M_AXI_GP0 : /ps7/M_AXI_GP0 /axi_ic/S00_AXI
+
+== key nets ==
+/proc_reset_interconnect_aresetn : /proc_reset/interconnect_aresetn /axi_ic/ARESETN
+/proc_reset_peripheral_aresetn : /proc_reset/peripheral_aresetn /axi_ic/S00_ARESETN /axi_ic/M00_ARESETN /axi_ic/M01_ARESETN /ht_detect/aresetn
+/ps7_FCLK_CLK0 : /ps7/FCLK_CLK0 /ps7/M_AXI_GP0_ACLK /axi_ic/ACLK /axi_ic/S00_ACLK /axi_ic/M00_ACLK /axi_ic/M01_ACLK /proc_reset/slowest_sync_clk /ht_detect/aclk
+/ps7_FCLK_RESET0_N : /ps7/FCLK_RESET0_N /proc_reset/ext_reset_in
+
+== ps7 UART/clock config ==
+CONFIG.PCW_UART0_PERIPHERAL_ENABLE = 1
+CONFIG.PCW_UART0_UART0_IO = MIO 14 .. 15
+CONFIG.PCW_UART0_BAUD_RATE = 115200
+CONFIG.PCW_FPGA0_PERIPHERAL_FREQMHZ = 100
+CONFIG.PCW_USE_M_AXI_GP0 = 1
+CONFIG.PCW_EN_CLK0_PORT = 1
+
+== validate ==
+validate: OK

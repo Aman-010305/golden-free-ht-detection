@@ -1,0 +1,139 @@
+{
+ "voice": "Microsoft Zira Desktop",
+ "rate": 1,
+ "lines": [
+  {
+   "t": 0.9,
+   "end": 9.318,
+   "dur": 8.418,
+   "file": "audio/n00.wav",
+   "text": "This is golden-free hardware Trojan detection on a PYNQ-Z2 board. Its Zynq chip has an ARM processor plus programmable logic."
+  },
+  {
+   "t": 10.4,
+   "end": 17.473,
+   "dur": 7.073,
+   "file": "audio/n01.wav",
+   "text": "Inside the chip, the ARM firmware drives our AXI4-Lite memory controller, with a register bank and a FIFO."
+  },
+  {
+   "t": 18.4,
+   "end": 24.778,
+   "dur": 6.378,
+   "file": "audio/n02.wav",
+   "text": "A write sends an address and data, and gets a response. Writing DIN pushes a byte into the FIFO."
+  },
+  {
+   "t": 25.5,
+   "end": 28.529,
+   "dur": 3.029,
+   "file": "audio/n03.wav",
+   "text": "Four hardware Trojans are hidden in this controller."
+  },
+  {
+   "t": 29.4,
+   "end": 37.543,
+   "dur": 8.143,
+   "file": "audio/n04.wav",
+   "text": "Each Trojan is a small state machine. It needs a secret key to arm, then waits for a rare trigger before its payload turns on."
+  },
+  {
+   "t": 40.4,
+   "end": 45.414,
+   "dur": 5.014,
+   "file": "audio/n05.wav",
+   "text": "Trojans one and two toggle four thousand flip-flops each, drawing extra current."
+  },
+  {
+   "t": 47.3,
+   "end": 50.264,
+   "dur": 2.964,
+   "file": "audio/n06.wav",
+   "text": "Trojan three hammers 32 block RAMs."
+  },
+  {
+   "t": 50.7,
+   "end": 54.854,
+   "dur": 4.154,
+   "file": "audio/n07.wav",
+   "text": "Trojan four flips data bits instead, using no extra power."
+  },
+  {
+   "t": 55.2,
+   "end": 58.109,
+   "dur": 2.909,
+   "file": "audio/n08.wav",
+   "text": "Each sensor is a ring of seven logic gates."
+  },
+  {
+   "t": 58.4,
+   "end": 61.559,
+   "dur": 3.159,
+   "file": "audio/n09.wav",
+   "text": "With Trojan one on, the ring slows down."
+  },
+  {
+   "t": 61.6,
+   "end": 69.128,
+   "dur": 7.528,
+   "file": "audio/n10.wav",
+   "text": "These are real board measurements. With Trojan one on, the nearest sensors drop by up to 165 counts."
+  },
+  {
+   "t": 70.4,
+   "end": 76.118,
+   "dur": 5.718,
+   "file": "audio/n11.wav",
+   "text": "Each set of eight counts goes over UART to the PC, where a Gaussian mixture model scores it."
+  },
+  {
+   "t": 80.4,
+   "end": 83.889,
+   "dur": 3.489,
+   "file": "audio/n12.wav",
+   "text": "The model learns only from clean samples of this same chip."
+  },
+  {
+   "t": 84.0,
+   "end": 89.329,
+   "dur": 5.329,
+   "file": "audio/n13.wav",
+   "text": "With Trojan one on, samples land far from the clean cluster, raising the alarm."
+  },
+  {
+   "t": 89.6,
+   "end": 94.574,
+   "dur": 4.974,
+   "file": "audio/n14.wav",
+   "text": "Trojan four does not change the sensors, but the FIFO read-back check catches it."
+  },
+  {
+   "t": 95.5,
+   "end": 104.778,
+   "dur": 9.278,
+   "file": "audio/n15.wav",
+   "text": "Both live runs replayed in Vivado: the Trojan chip on the left, a golden chip on the right. Only the Trojan chip's score drops."
+  },
+  {
+   "t": 106.7,
+   "end": 109.444,
+   "dur": 2.744,
+   "file": "audio/n16.wav",
+   "text": "Board and simulation agreed on every sample."
+  },
+  {
+   "t": 110.4,
+   "end": 118.793,
+   "dur": 8.393,
+   "file": "audio/n17.wav",
+   "text": "We also moved the Trojans to three regions of the chip. Detection stayed above 99 percent, and the strongest sensor followed the Trojan."
+  },
+  {
+   "t": 120.4,
+   "end": 127.163,
+   "dur": 6.763,
+   "file": "audio/n18.wav",
+   "text": "In summary: on-chip sensors and a model learned on the same chip detect active Trojans, with no golden chip needed."
+  }
+ ]
+}

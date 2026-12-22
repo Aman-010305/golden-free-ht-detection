@@ -1,0 +1,28 @@
+Same-day signature test (REAL FPGA DATA). Fit -> test on live run B (11:24, 2026-12-09), looked at once.
+Run A and B are the same day, board and firmware schedule: NOT independent of each other.
+
+live B per condition: {'T1': 400, 'T2': 358, 'T3': 400, 'T4': 400, 'normal': 200}
+  12-07 only (shipped-style): T1 P0.00 R0.00 F1 0.00  T2 P0.46 R0.97 F1 0.63  T3 P0.40 R1.00 F1 0.57  T4 P1.00 R1.00 F1 1.00
+     exact set match by condition: T1 0.00, T2 0.21, T3 1.00, T4 1.00, normal 1.00
+    confusion ['normal', 'T1', 'T2', 'T3', 'T4', 'other']
+      normal [200, 0, 0, 0, 0, 0]
+      T1 [0, 0, 72, 0, 0, 328]
+      T2 [12, 0, 75, 0, 0, 271]
+      T3 [0, 0, 0, 400, 0, 0]
+      T4 [0, 0, 0, 0, 400, 0]
+  12-07 + live A (same-day signature): T1 P0.98 R1.00 F1 0.99  T2 P1.00 R0.97 F1 0.98  T3 P0.59 R1.00 F1 0.74  T4 P1.00 R1.00 F1 1.00
+     exact set match by condition: T1 1.00, T2 0.16, T3 1.00, T4 1.00, normal 1.00
+    confusion ['normal', 'T1', 'T2', 'T3', 'T4', 'other']
+      normal [200, 0, 0, 0, 0, 0]
+      T1 [0, 399, 1, 0, 0, 0]
+      T2 [12, 0, 57, 0, 0, 289]
+      T3 [0, 0, 0, 400, 0, 0]
+      T4 [0, 0, 0, 0, 400, 0]
+  live A only: T1 P1.00 R1.00 F1 1.00  T2 P1.00 R0.10 F1 0.18  T3 P1.00 R1.00 F1 1.00  T4 P1.00 R1.00 F1 1.00
+     exact set match by condition: T1 1.00, T2 0.10, T3 1.00, T4 1.00, normal 1.00
+    confusion ['normal', 'T1', 'T2', 'T3', 'T4', 'other']
+      normal [200, 0, 0, 0, 0, 0]
+      T1 [0, 400, 0, 0, 0, 0]
+      T2 [320, 2, 36, 0, 0, 0]
+      T3 [0, 0, 0, 400, 0, 0]
+      T4 [0, 0, 0, 0, 400, 0]

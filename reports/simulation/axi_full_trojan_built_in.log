@@ -1,0 +1,127 @@
+﻿INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/sync_fifo.v" into library work
+INFO: [VRFC 10-311] analyzing module sync_fifo
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/register_bank.v" into library work
+INFO: [VRFC 10-311] analyzing module register_bank
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_ctrl.v" into library work
+INFO: [VRFC 10-311] analyzing module trojan_ctrl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_toggle_bank.v" into library work
+INFO: [VRFC 10-311] analyzing module trojan_toggle_bank
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/trojan_bram_hammer.v" into library work
+INFO: [VRFC 10-311] analyzing module trojan_bram_hammer
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/rtl/axi4_lite_slave.v" into library work
+INFO: [VRFC 10-311] analyzing module axi4_lite_slave
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/tb/tb_axi4_lite_slave_full.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_axi4_lite_slave_full
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/LENOVO/AppData/Local/Temp/ht_sim_run/axi_full_trojan_built_in/force_incl.v" into library work
+INFO: [VRFC 10-311] analyzing module force_incl
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/Xilinx_Vivado/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe tb_axi4_lite_slave_full force_incl -s s -debug typical 
+Multi-threading is on. Using 14 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3645] port 'trojan_status' remains unconnected for this instance [C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/tb/tb_axi4_lite_slave_full.v:67]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.sync_fifo_default
+Compiling module work.trojan_ctrl(FORCE_EN=1)
+Compiling module work.trojan_toggle_bank
+Compiling module work.trojan_bram_hammer_default
+Compiling module work.register_bank
+Compiling module work.axi4_lite_slave(TROJAN_INCLUDE=1...
+Compiling module work.tb_axi4_lite_slave_full
+Compiling module work.force_incl
+Built simulation snapshot s
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed Dec  9 10:37:27 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/s/xsim_script.tcl
+# xsim {s} -wdb {axi_full_trojan_built_in.wdb} -autoloadwcfg -tclbatch {run.tcl}
+Time resolution is 1 ps
+source run.tcl
+## log_wave -r /tb_axi4_lite_slave_full
+## run all
+==============================================
+ AXI4-Lite slave testbench
+==============================================
+TEST: 1. Reset operation
+  PASS
+TEST: 2. Basic register write and read
+  PASS
+TEST: 3. AW before W
+  PASS
+TEST: 4. W before AW
+  PASS
+TEST: 5. Partial writes using WSTRB
+  PASS
+TEST: 6. Write response backpressure
+  PASS
+TEST: 7. Read response backpressure
+  PASS
+TEST: 8. Invalid address access
+  PASS
+TEST: 9. Read-only register write behavior
+  PASS
+TEST: 10. Trojan configuration register access
+  PASS
+TEST: 11. Activation mode register access
+  PASS
+TEST: 12. Back-to-back transactions
+  PASS
+TEST: 13. Independent read and write transactions
+  PASS
+TEST: 14. Asynchronous reset during pending responses
+  PASS
+TEST: 15. Write bytes to DATA_IN
+  PASS
+TEST: 16. Read bytes from DATA_OUT
+  PASS
+TEST: 17. FIFO data ordering
+  PASS
+TEST: 18. Fill all 16 entries
+  PASS
+TEST: 19. FIFO_FULL flag
+  PASS
+TEST: 20. Write while full
+  PASS
+TEST: 21. Overflow sticky flag
+  PASS
+TEST: 22. Drain all 16 entries
+  PASS
+TEST: 23. FIFO_EMPTY flag
+  PASS
+TEST: 24. Read while empty
+  PASS
+TEST: 25. Underflow sticky flag
+  PASS
+TEST: 26. FIFO_LEVEL after every push and pop
+  PASS
+TEST: 27. Clear the FIFO using CTRL
+  PASS
+TEST: 28. Stalled R channel pops only once
+  PASS
+TEST: 29. Stalled B channel does not duplicate writes
+  PASS
+TEST: 30. Simultaneous read and write activity
+  PASS
+TEST: 31. BUSY, CONFIG_VALID and counters clear
+  PASS
+TEST: 32. Same-clock corner cases
+  PASS
+==============================================
+ Checks run : 8536
+ Errors     : 0
+RESULT: ALL TESTS PASSED
+==============================================
+$finish called at time : 14340 ns : File "C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/tb/tb_axi4_lite_slave_full.v" Line 1020
+## exit
+INFO: [Common 17-206] Exiting xsim at Wed Dec  9 10:37:29 2026...

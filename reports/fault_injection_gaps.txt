@@ -1,0 +1,17 @@
+﻿Gap fault injection run 2026-12-04 18:30
+toggle_intensity2_wrong (tb_gaps_trojan) : caught
+toggle_intensity0_wrong (tb_gaps_trojan) : caught
+bram_intensity_wrong (tb_gaps_trojan) : caught
+limit_min_clamp_removed (tb_gaps_trojan) : caught
+limit_default_ignored (tb_gaps_trojan) : caught
+t2_bit_clamp_removed (tb_gaps_trojan) : caught
+events_wrap (tb_gaps_trojan) : caught
+activations_wrap (tb_gaps_trojan) : caught
+mon_bvalid_drops_early (tb_gaps_monitor) : caught
+mon_rvalid_drops_early (tb_gaps_monitor) : caught
+mon_aw_accepted_while_b (tb_gaps_monitor) : caught
+mon_ar_accepted_while_r (tb_gaps_monitor) : caught
+sensor_overflow_never_set (tb_gaps_monitor) : caught
+overflow_missing_in_flags (tb_gaps_monitor) : caught
+overflow_no_fault_bit (tb_gaps_monitor) : caught
+Caught 15 of 15

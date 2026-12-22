@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="live.wdb" id="1">
+         <top_modules>
+            <top_module name="tb_live_replay" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000000 ms"></ZoomStartTime>
+      <ZoomEndTime time="14.144000001 ms"></ZoomEndTime>
+      <Cursor1Time time="14.144000000 ms"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="340"></NameColumnWidth>
+      <ValueColumnWidth column_width="155"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="22" />
+   <wvobject type="divider" fp_name="divider1">
+      <obj_property name="label">LIVE BOARD: what was commanded</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_live_replay/board_commanded_text" type="array">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">board_commanded_text[191:0]</obj_property>
+      <obj_property name="ObjectShortName">board_commanded_text[191:0]</obj_property>
+      <obj_property name="Radix">ASCIIRADIX</obj_property>
+      <obj_property name="label">commanded</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider5">
+      <obj_property name="label">LIVE BOARD: monitor verdict</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_live_replay/board_trojan_detected" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">board_trojan_detected</obj_property>
+      <obj_property name="ObjectShortName">board_trojan_detected</obj_property>
+      <obj_property name="label">TROJAN_DETECTED</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_live_replay/board_detected_text" type="array">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">board_detected_text[191:0]</obj_property>
+      <obj_property name="ObjectShortName">board_detected_text[191:0]</obj_property>
+      <obj_property name="Radix">ASCIIRADIX</obj_property>
+      <obj_property name="label">which_trojan</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_live_replay/board_alarm_3of5" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">board_alarm_3of5</obj_property>
+      <obj_property name="ObjectShortName">board_alarm_3of5</obj_property>
+      <obj_property name="label">alarm_3of5</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_live_replay/board_alarm_slow" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">board_alarm_slow</obj_property>
+      <obj_property name="ObjectShortName">board_alarm_slow</obj_property>
+      <obj_property name="label">alarm_slow_3of20</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_live_replay/board_fifo_alarm" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">board_fifo_alarm</obj_property>
+      <obj_property name="ObjectShortName">board_fifo_alarm</obj_property>
+      <obj_property name="label">fifo_data_alarm_T4</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider13">
+      <obj_property name="label">GMM MODEL OUTPUT (score x10, alarm when below threshold)</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_live_replay/gmm_score_view_x10" type="array">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">gmm_score_view_x10[31:0]</obj_property>
+      <obj_property name="ObjectShortName">gmm_score_view_x10[31:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      <obj_property name="label">GMM_score_x10</obj_property>
+      <obj_property name="CellHeight">130</obj_property>
+      <obj_property name="AnalogYRangeType">ANALOG_YRANGETYPE_FIXED</obj_property>
+      <obj_property name="AnalogYRangeMin">-620.000000</obj_property>
+      <obj_property name="AnalogYRRangeMax">0.000000</obj_property>
+      <obj_property name="AnalogInterpolation">ANALOG_INTERPOLATION_HOLD</obj_property>
+      <obj_property name="AnalogOffscale">ANALOG_OFFSCALE_CLIP</obj_property>
+      <obj_property name="AnalogHorizLine">-154.000000</obj_property>
+      <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_live_replay/gmm_threshold_x10" type="array">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">gmm_threshold_x10[31:0]</obj_property>
+      <obj_property name="ObjectShortName">gmm_threshold_x10[31:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      <obj_property name="label">GMM_threshold_x10</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_live_replay/gmm_below_threshold" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">gmm_below_threshold</obj_property>
+      <obj_property name="ObjectShortName">gmm_below_threshold</obj_property>
+      <obj_property name="label">GMM_below_threshold</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider18">
+      <obj_property name="label">LIVE BOARD: hardware Trojan status bits</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_live_replay/board_armed" type="array">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">board_armed[3:0]</obj_property>
+      <obj_property name="ObjectShortName">board_armed[3:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+      <obj_property name="label">board_armed</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider21">
+      <obj_property name="label">SIMULATED RTL (same commands)</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_live_replay/sim_armed" type="array">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">sim_armed[3:0]</obj_property>
+      <obj_property name="ObjectShortName">sim_armed[3:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+      <obj_property name="label">sim_armed</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_live_replay/sim_payload_on" type="array">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">sim_payload_on[3:0]</obj_property>
+      <obj_property name="ObjectShortName">sim_payload_on[3:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+      <obj_property name="label">sim_payload_on</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_live_replay/sim_t1_state" type="array">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">sim_t1_state[2:0]</obj_property>
+      <obj_property name="ObjectShortName">sim_t1_state[2:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      <obj_property name="label">sim_T1_state</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_live_replay/sim_t2_state" type="array">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">sim_t2_state[2:0]</obj_property>
+      <obj_property name="ObjectShortName">sim_t2_state[2:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      <obj_property name="label">sim_T2_state</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_live_replay/sim_t3_state" type="array">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">sim_t3_state[2:0]</obj_property>
+      <obj_property name="ObjectShortName">sim_t3_state[2:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      <obj_property name="label">sim_T3_state</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_live_replay/sim_t4_state" type="array">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">sim_t4_state[2:0]</obj_property>
+      <obj_property name="ObjectShortName">sim_t4_state[2:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      <obj_property name="label">sim_T4_state</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_live_replay/board_armed_match" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">board_armed_match</obj_property>
+      <obj_property name="ObjectShortName">board_armed_match</obj_property>
+      <obj_property name="label">armed_match_sim_vs_board</obj_property>
+   </wvobject>
+</wave_config>

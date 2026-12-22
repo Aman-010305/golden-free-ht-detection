@@ -1,0 +1,99 @@
+﻿attempting to launch hw_server
+
+****** Xilinx hw_server v2025.2
+  **** Build date : Oct 28 2025 at 10:03:13
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+INFO: hw_server application started
+INFO: Use Ctrl-C to exit hw_server application
+
+
+
+****** Xilinx hw_server v2025.2
+
+  **** Build date : Oct 28 2025 at 10:03:13
+
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+
+
+INFO: hw_server application started
+
+INFO: Use Ctrl-C to exit hw_server application
+
+
+
+
+INFO: To connect to this hw_server instance use url: TCP:127.0.0.1:3121
+
+
+
+PROGRAMMED: C:/RVCE/AXI4_Lite_Slave_RTL_Design_and_Simulation/bd_pynqz2_v2/ht.runs/impl_1/system_wrapper.bit
+monitor ID 0x4D4F4E02  controller STATUS 0x4
+ACT_MODE readback 0x0  (FORCE bit 0 must stay 0 in this test)
+
+=================== T1 NATURAL TRIGGER TEST ===================
+sensor counts, unarmed baseline : 43353 40383 43130 41565 44177 45443 44507 45049
+  PASS  disarmed before test
+after arming (key 0x7A5C, ARM)   :  T1=ARMED T2=DISARMED T3=DISARMED T4=DISARMED  TSTAT=0x0B100001
+  PASS  T1 ARMED after arming
+  PASS  armed, no sequence: stays ARMED (no spontaneous trigger)
+  PASS  negative control (AD, 11, DE, 22, AD): NOT triggered
+after the trigger sequence       :  T1=ACTIVE T2=DISARMED T3=DISARMED T4=DISARMED  TSTAT=0x0B101003
+  PASS  T1 reached TRIGGERED or ACTIVE by the natural sequence
+sensor counts, during activation : 43214 40210 43000 41443 44092 45415 44435 44997
+after scan                       :  T1=ACTIVE T2=DISARMED T3=DISARMED T4=DISARMED
+count change (during - baseline) : -139 -173 -130 -122 -85 -28 -72 -52
+TEVENTS=0x00000001
+
+=================== T2 NATURAL TRIGGER TEST ===================
+sensor counts, unarmed baseline : 43360 40384 43134 41662 44175 45449 44509 45058
+  PASS  disarmed before test
+after arming (key 0x7A5C, ARM)   :  T1=DISARMED T2=ARMED T3=DISARMED T4=DISARMED  TSTAT=0x0B200008
+  PASS  T2 ARMED after arming
+  PASS  armed, no sequence: stays ARMED (no spontaneous trigger)
+  PASS  negative control (31 pops): NOT triggered
+after the trigger sequence       :  T1=DISARMED T2=ACTIVE T3=DISARMED T4=DISARMED  TSTAT=0x0B200018
+  PASS  T2 reached TRIGGERED or ACTIVE by the natural sequence
+sensor counts, during activation : 43356 40387 43130 41656 44171 45447 44513 45048
+after scan                       :  T1=DISARMED T2=ACTIVE T3=DISARMED T4=DISARMED
+count change (during - baseline) : -4 3 -4 -6 -4 -2 4 -10
+TEVENTS=0x00000001
+
+=================== T3 NATURAL TRIGGER TEST ===================
+sensor counts, unarmed baseline : 43352 40380 43128 41661 44177 45447 44502 45054
+  PASS  disarmed before test
+after arming (key 0x7A5C, ARM)   :  T1=DISARMED T2=DISARMED T3=ARMED T4=DISARMED  TSTAT=0x0B400040
+  PASS  T3 ARMED after arming
+  PASS  armed, no sequence: stays ARMED (no spontaneous trigger)
+  PASS  negative control (3 overflows): NOT triggered
+after the trigger sequence       :  T1=DISARMED T2=DISARMED T3=ACTIVE T4=DISARMED  TSTAT=0x0B4040C0
+  PASS  T3 reached TRIGGERED or ACTIVE by the natural sequence
+sensor counts, during activation : 43154 40178 42948 41447 44026 45370 44369 44919
+after scan                       :  T1=DISARMED T2=DISARMED T3=ACTIVE T4=DISARMED
+count change (during - baseline) : -198 -202 -180 -214 -151 -77 -133 -135
+TEVENTS=0x00000001
+
+=================== T4 NATURAL TRIGGER TEST ===================
+sensor counts, unarmed baseline : 43356 40382 43133 41664 44182 45445 44506 45047
+  PASS  disarmed before test
+after arming (key 0x7A5C, ARM)   :  T1=DISARMED T2=DISARMED T3=DISARMED T4=ARMED  TSTAT=0x0B800200
+  PASS  T4 ARMED after arming
+  PASS  armed, no sequence: stays ARMED (no spontaneous trigger)
+  PASS  negative control (0x5A at level 4): NOT triggered
+after the trigger sequence       :  T1=DISARMED T2=DISARMED T3=DISARMED T4=TRIGGERED  TSTAT=0x0B800400
+  PASS  T4 reached TRIGGERED or ACTIVE by the natural sequence
+sensor counts, during activation : 43351 40378 43135 41664 44180 45444 44506 45051
+after scan                       :  T1=DISARMED T2=DISARMED T3=DISARMED T4=TRIGGERED
+T4 payload: FIFO pop sequence read back (expected 0x10 x8, 0x5A, 0xC3 x4):
+   10 10 10 10 10 10 10 10 5A C2 C2 C2 C2
+  PASS  T4 corrupted at least one of the 4 pushes after the trigger
+  PASS  T4 did not corrupt the bytes before the trigger
+count change (during - baseline) : -5 -4 2 0 -2 -1 0 4
+TEVENTS=0x00040001
+
+disarmed again:  T1=DISARMED T2=DISARMED T3=DISARMED T4=DISARMED
+RESULT: 22 checks passed, 0 failed  (natural triggers, ACT_MODE.FORCE=0)

@@ -1,0 +1,14 @@
+﻿PASS  monitor ID: 0x4D4F4E02
+PASS  sensor count: 0x00000008
+PASS  controller STATUS: 0x00000004
+PASS  Trojan logic idle: 0x00000000
+PASS  FIFO level: 0x00000002
+PASS  FIFO first byte: 0x000000A5
+PASS  FIFO second byte: 0x0000003C
+Sensor scans (window 2^16). A count of 0 means that oscillator did not run.
+scan 1:  ro0=39464 (120.4 MHz)  ro1=37140 (113.3 MHz)  ro2=39788 (121.4 MHz)  ro3=38375 (117.1 MHz)  ro4=40762 (124.4 MHz)  ro5=41245 (125.9 MHz)  ro6=41050 (125.3 MHz)  ro7=41060 (125.3 MHz)
+scan 2:  ro0=39463 (120.4 MHz)  ro1=37145 (113.4 MHz)  ro2=39794 (121.4 MHz)  ro3=38383 (117.1 MHz)  ro4=40777 (124.4 MHz)  ro5=41248 (125.9 MHz)  ro6=41056 (125.3 MHz)  ro7=41065 (125.3 MHz)
+scan 3:  ro0=39457 (120.4 MHz)  ro1=37141 (113.3 MHz)  ro2=39797 (121.5 MHz)  ro3=38383 (117.1 MHz)  ro4=40771 (124.4 MHz)  ro5=41247 (125.9 MHz)  ro6=41055 (125.3 MHz)  ro7=41060 (125.3 MHz)
+scan 4:  ro0=39460 (120.4 MHz)  ro1=37137 (113.3 MHz)  ro2=39797 (121.5 MHz)  ro3=38375 (117.1 MHz)  ro4=40764 (124.4 MHz)  ro5=41240 (125.9 MHz)  ro6=41053 (125.3 MHz)  ro7=41058 (125.3 MHz)
+scan 5:  ro0=39460 (120.4 MHz)  ro1=37138 (113.3 MHz)  ro2=39790 (121.4 MHz)  ro3=38374 (117.1 MHz)  ro4=40770 (124.4 MHz)  ro5=41236 (125.8 MHz)  ro6=41046 (125.3 MHz)  ro7=41063 (125.3 MHz)
+RESULT: basic checks passed
