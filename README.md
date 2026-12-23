@@ -7,7 +7,7 @@ trained only on clean data from the same chip scores every sample, and a FIFO re
 check covers the Trojan that changes data but not power.
 
 RV College of Engineering, Bengaluru, Department of ECE (Experiential Learning).
-Team: Aman Soni
+Author: Aman Soni
 Mentor: Dr. S. Praveen.
 
 ## Repository layout
